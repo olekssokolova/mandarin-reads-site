@@ -105,7 +105,7 @@ html:has(.bar){scroll-padding:12px 0 104px}body:has(.bar){padding-bottom:84px}
 @media(max-width:980px){.rd{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none}.sl{overflow:visible}.fl{display:flex;overflow-x:auto;margin:10px -20px 0;padding:0 20px 6px;scroll-snap-type:x proximity}.fs{flex:0 0 180px;scroll-snap-align:center}}
 @media(max-width:640px){.bar .w{grid-template-columns:auto 1fr;gap:8px;padding:0 12px;height:68px}.bt{display:none}.bc{gap:8px}#play{width:50px;height:50px;order:-1}#spd{min-width:52px;padding:8px}#tm{min-width:0;font-size:.82rem}.br{gap:6px}.br button{padding:9px 9px;font-size:.86rem}.fs{flex-basis:156px}}
 /* mandarins beside the story pages (English) */
-.gut{display:none}@media(min-width:1290px){.mr main:has(.lvl){position:relative}.mr .gut{display:block;position:absolute;top:0;bottom:0;left:6px;width:min(360px,calc((100vw - 1180px)/2 - 16px));background:url(/img/bits/side-l.webp) 0 24px/100% auto repeat-y;pointer-events:none}.mr .gut.r{left:auto;right:6px;background-image:url(/img/bits/side-r.webp)}}
+.gut{display:none}@media(min-width:1290px){.mr main:has(.lvl){position:relative}.mr .gut{display:block;position:absolute;top:0;bottom:0;left:6px;width:min(360px,calc((100vw - 1180px)/2 - 16px));background:url(/img/bits/side-l.webp?2) 0 24px/100% auto repeat-y;pointer-events:none}.mr .gut.r{left:auto;right:6px;background-image:url(/img/bits/side-r.webp?2)}}
 
 /* stronger text */
 .zh,.say{font-weight:700;color:#1A0B06}.zh{font-size:1.72rem}rt{font-size:.56em;font-weight:700;color:color-mix(in srgb,var(--mut) 55%,#1A0B06)}
