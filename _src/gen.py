@@ -118,8 +118,8 @@ def series(c):
 def sname(c,x):
   t=x['title_'+c['k']]
   return t if x['id']=='quarrel' else t.split(':')[0].strip()
-APPLE={'mr':'https://apps.apple.com/app/id6840886096','ck':None,'vi':'https://apps.apple.com/vn/app/%C4%91%E1%BB%8Dc-hoa/id6840551376','ko':'https://apps.apple.com/app/id6843564481'}  # App Store link once approved
-APT={'mr':('Coming soon on the App Store','Download on the App Store'),'ck':('Скоро в App Store','Скачать в App Store'),'vi':('Sắp có trên App Store','Tải trên App Store'),'ko':('','App Store에서 받기')}
+APPLE={'mr':'https://apps.apple.com/us/app/mandarin-reads/id6840886096','ck':None,'vi':'https://apps.apple.com/vn/app/%C4%91%E1%BB%8Dc-hoa/id6840551376','ko':'https://apps.apple.com/app/id6843564481'}  # App Store link once approved
+APT={'mr':('Coming soon on the App Store','Get it on the App Store'),'ck':('Скоро в App Store','Скачать в App Store'),'vi':('Sắp có trên App Store','Tải trên App Store'),'ko':('','App Store에서 받기')}
 ORD=['mr','vi','ko','ck']
 NAVN=dict(mr='HSK {}',ck='HSK {}',vi='HSK {}',ko='{}급')
 
