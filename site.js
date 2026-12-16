@@ -8,6 +8,9 @@ document.documentElement.classList.add('js');
     var rt=r.querySelector('rt').textContent,b=document.createElement('b');
     b.lang='zh-Hans';b.textContent=r.firstChild.textContent;
     box.append(b,rt+' · '+r.dataset.g);box.hidden=false;
+    var q=r.getBoundingClientRect(),W=document.documentElement.clientWidth,bw=box.offsetWidth,bh=box.offsetHeight;
+    var x=Math.max(8,Math.min(W-bw-8,q.left+q.width/2-bw/2)),below=q.bottom+10+bh<innerHeight;
+    box.style.left=x+scrollX+'px';box.style.top=(below?q.bottom+10:q.top-bh-26)+scrollY+'px';
   }
   document.addEventListener('click',function(e){
     var b=e.target.closest('button[data-t]');
