@@ -10,6 +10,8 @@ W=dict(ko=('1분 이야기 영상','천천히 읽어 주는 음성과 병음, �
 # YouTube Shorts already published: add an id here and the link appears
 YT=dict(mr=dict(wakeup01='rIKqQJaIhj0',soundtales02='oVpR3FamKrs',soundtales01='1OiylyYh0v0',firstaid02='UHEDCFQtf9g',firstaid01='rqqYqDbvmLQ',quarrel02='N5mOTubl6x0',quarrel01='7Tu0mMfvnbk',cooking='kbkI_SfRt0o',wakeup02='akCz6zfC6CU',animalminds01='rvotavTO9qI',animalminds02='LjiiOU4lAHw',sports01='p-8P8l0qgV8',sports02='9Zd5MvWEfII'),
  ck=dict(soundtales02='LoDM20TP-Lc',cooking='qmaPBiFpYRA',quarrel01='jl6z0wrmJKo',firstaid01='AEk5EEsGeAI',animalminds01='28uPanT7Nr0',soundtales01='bRhD17xcncs',firstaid02='uS-M8wMAsO0',sports01='NnKlcqNtM9Y',quarrel02='JzrpYO0EZx4',animalminds02='6J8Vo6y5k5U'))
+# long YouTube videos: (story id, YouTube id, title, thumbnail file)
+LONG=dict(mr=[('oldjobs01','iSXaUjw1WeM','The Corpse Driver'),('oldjobs02','Kju9W1Hr3dg','The Night Watchman'),('tea01','ru_tDcVFMBA',"The Tea Master's Student"),('modernzen01','I9kJlisx7oY','What is the sound of one hand?'),('redchamber01','9nKdggC0oVY','The Stone and the Flower'),('tales01','yfDxiUJ9VRw','Fairy tale or myth?'),('modernzen02','Bizitgnxj8U',"Bodhidharma: \"I don't know\""),('redchamber02','OfKXKPSw9ss','Daiyu arrives at the Jia mansion'),('tales02','5UiaaimxGz0','Every fairy tale has 31 parts')])
 YTT=dict(mr='Watch on YouTube',ck='Смотреть на YouTube',vi='Xem trên YouTube',ko='YouTube에서 보기')
 def items(key):
   if key in('vi','ko'):
@@ -35,5 +37,6 @@ def panel(key,ed):
   h,p,rd,pl=W[key]; e=lambda s:html.escape(s,quote=True)
   y=YT.get(key,{}); u=lambda i:f'https://www.youtube.com/shorts/{y[i]}'
   c=''.join(f'<li><button type="button" class="vc" data-v="/video/{key}/{i}.mp4" data-p="/video/{key}/{i}.jpg"'+(f' data-y="{u(i)}" data-yt="{YTT[key]}"' if i in y else '')+f' aria-label="{e(pl)}: {e(t)}"><span class="vt"><img src="/video/{key}/{i}.jpg" width="360" height="640" alt=""></span><b>{e(t)}</b></button><p>HSK {ed.T[i]["level"]} · <a href="{ed.url(i)}">{rd}</a>'+(f' · <a href="{u(i)}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}">YouTube</a>' if i in y else '')+'</p></li>' for i,f,t in items(key))
+  c+=''.join(f'<li class="vl"><a class="vc" href="https://youtu.be/{v}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}"><span class="vt"><img src="/video/{key}/long{n}.jpg" width="320" height="180" loading="lazy" alt=""></span><b>{e(t)}</b></a><p>HSK {ed.T[i]["level"]} · <a href="{ed.url(i)}">{rd}</a> · <a href="https://youtu.be/{v}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}">YouTube</a></p></li>' for n,(i,v,t) in enumerate(LONG.get(key,[]),1))
   return f'<section class="vpan" id="watch" aria-label="{e(h)}"><h2>{h}</h2><ul tabindex="0">{c}</ul></section>'
 if __name__=='__main__': build()

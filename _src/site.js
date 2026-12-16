@@ -19,7 +19,7 @@ document.documentElement.classList.add('js');
   });
   /* ---------- videos: open in a window ---------- */
   D.addEventListener('click',function(e){
-    var b=e.target.closest('.vc');if(!b)return;
+    var b=e.target.closest('.vc');if(!b||!b.dataset.v)return;
     var d=$('vdlg'),p=$('play'),v=D.createElement('video'),x;
     if(p&&p.closest('.on-air'))p.click();
     if(!d){d=D.createElement('dialog');d.id='vdlg';x=D.createElement('button');x.type='button';x.className='axx';x.textContent='×';x.setAttribute('aria-label','×');x.onclick=function(){d.close()};d.append(x);D.body.append(d);

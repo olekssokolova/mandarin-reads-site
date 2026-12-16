@@ -137,3 +137,5 @@ html:has(.bar){scroll-padding:12px 0 104px}body:has(.bar){padding-bottom:84px}
 @media(max-width:820px){.vi .hero.hv .phone{order:2}}
 #vdlg .yl{display:block;text-align:center;background:#C4000C;color:#fff;font-weight:700;text-decoration:none;padding:13px}#vdlg .yl:hover{background:#A0000A}#vdlg:has(.yl){width:min(440px,calc(100vw - 24px),calc((100dvh - 92px)*.5625))}
 .ko .hero.hv{background:linear-gradient(90deg,#FBF8F3 0 52%,var(--acc) 52%)}@media(max-width:820px){.ko .hero.hv{background:linear-gradient(#FBF8F3 0 62%,var(--acc) 62%)}}
+
+a.vc{text-decoration:none}a.vc:hover b{text-decoration:underline}.vl .vt img{margin-top:0;height:100%;object-fit:cover}
