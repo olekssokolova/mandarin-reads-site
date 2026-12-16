@@ -17,6 +17,13 @@ document.documentElement.classList.add('js');
     if(e.key==='Escape')show(null);
     if(e.key==='Enter'&&e.target.matches&&e.target.matches('ruby'))show(e.target);
   });
+  /* ---------- videos on the home page ---------- */
+  D.addEventListener('click',function(e){
+    var b=e.target.closest('.vp');if(!b)return;
+    var v=D.createElement('video');v.src=b.dataset.v;v.poster=b.querySelector('img').src;v.controls=true;v.playsInline=true;v.setAttribute('aria-label',b.getAttribute('aria-label'));
+    v.addEventListener('play',function(){D.querySelectorAll('.vs video').forEach(function(x){if(x!==v)x.pause()})});
+    b.replaceWith(v);v.focus();var p=v.play();if(p)p.catch(function(){});
+  });
   if(!$('bar'))return;
 
   /* ---------- reader ---------- */
