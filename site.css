@@ -16,7 +16,7 @@ a{color:var(--acc)}h1,h2,h3{line-height:1.22;text-wrap:balance;margin:0}h1,h2,.b
 .band{overflow-x:clip;position:relative;height:112px;margin-bottom:-20px;z-index:2;pointer-events:none}
 .band:before{content:"";position:absolute;inset:0 0 20px;background:url(/img/paper.webp?2) center/auto 100% repeat-x;box-shadow:0 5px 10px -3px rgba(70,30,20,.35)}
 .roll{z-index:3;position:absolute;left:0;top:0;height:112px;width:auto;filter:drop-shadow(2px 2px 3px rgba(60,20,15,.35))}.roll.r{left:auto;right:0}
-.on{position:absolute;inset:0 0 20px;z-index:1;pointer-events:auto;display:grid;grid-template-columns:1fr auto 1fr}
+.strip-in{position:absolute;inset:0 0 20px;z-index:1;pointer-events:auto;display:grid;grid-template-columns:1fr auto 1fr}
 .silk{margin:0;height:92px;min-width:0;display:flex;align-items:center;justify-content:center}
 .silk.l{padding:0 20px 0 48px}.silk.m{padding:0 48px 0 20px}
 .au{display:block;min-width:0}.au img{display:block;max-width:100%;width:auto;height:auto;max-height:52px}.silk.m .au img{max-height:57px}
