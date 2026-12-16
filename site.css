@@ -141,3 +141,4 @@ html:has(.bar){scroll-padding:12px 0 104px}body:has(.bar){padding-bottom:84px}
 a.vc{text-decoration:none}a.vc:hover b{text-decoration:underline}.vl .vt img{margin-top:0;height:100%;object-fit:cover}
 
 .hero h1 .bn{display:block;font-size:.62em;line-height:1.25;color:var(--acc);margin-bottom:.15em}
+@media(max-width:820px){.vpan li{flex-basis:306px}}
