@@ -27,7 +27,7 @@ S={
  lh1=lambda n:f'HSK {n} reading practice',llead='Read in Chinese first. Tap a word for its meaning, then open the translation to check yourself.',
  names=['First steps','Everyday life','Short stories','Longer stories','Real topics','Fluent reading'],
  pin='Hide pinyin',pin2='Show pinyin',tr='Show translation',tr2='Hide translation',chars='characters',note='Language note',more='Read more stories like these',morep='The app has many more stories at this level, every episode of each series, and flashcards for the words you save.',
- faq_h='Questions',faq=[('Is MandarIN Reads free?','The app is free to download. Five texts at every HSK level and the first two episodes of every series are free. A monthly or yearly subscription opens everything else.'),('Which level should I start with?','Open the first story in a level. If you understand most of it without tapping, go up one level. If you tap more than a few words in each sentence, go down one.'),('Can I read without pinyin?','Yes. You can hide the pinyin and still tap any word when you want to check it.'),('Which phones does it work on?','Android phones and tablets, through Google Play. The iPhone version is ready and will be on the App Store soon.'),('Is it an official HSK app?','No. MandarIN Reads is independent and is not connected with the organisers of the HSK exam. The levels are a guide to difficulty.')],
+ faq_h='Questions',faq=[('Is MandarIN Reads free?','The app is free to download. Five texts at every HSK level and the first two episodes of every series are free. A monthly or yearly subscription opens everything else.'),('Which level should I start with?','Open the first story in a level. If you understand most of it without tapping, go up one level. If you tap more than a few words in each sentence, go down one.'),('Can I read without pinyin?','Yes. You can hide the pinyin and still tap any word when you want to check it.'),('Which phones does it work on?','Android phones and tablets through Google Play, and iPhone through the App Store.'),('Is it an official HSK app?','No. MandarIN Reads is independent and is not connected with the organisers of the HSK exam. The levels are a guide to difficulty.')],
  other=('Учите китайский на русском?','Our Russian edition:','https://olekssokolova.github.io/chitay-kitay-pages/','Читай Китай'),
  ytl='Watch story videos on YouTube',priv='Privacy policy',dele='Delete your account',home='Home',contact='Contact',
  tryid=('driving',0),pick={1:('cafe','cat'),2:('trip','evcharge2'),3:('driving','cooking'),4:('midautumn','wechat'),5:('cooking5','pclexicon5'),6:('l6slang2','l6blogger1')}),
@@ -118,7 +118,7 @@ def series(c):
 def sname(c,x):
   t=x['title_'+c['k']]
   return t if x['id']=='quarrel' else t.split(':')[0].strip()
-APPLE={'mr':None,'ck':None,'vi':'https://apps.apple.com/vn/app/%C4%91%E1%BB%8Dc-hoa/id6840551376','ko':'https://apps.apple.com/app/id6843564481'}  # App Store link once approved
+APPLE={'mr':'https://apps.apple.com/app/id6840886096','ck':None,'vi':'https://apps.apple.com/vn/app/%C4%91%E1%BB%8Dc-hoa/id6840551376','ko':'https://apps.apple.com/app/id6843564481'}  # App Store link once approved
 APT={'mr':('Coming soon on the App Store','Download on the App Store'),'ck':('Скоро в App Store','Скачать в App Store'),'vi':('Sắp có trên App Store','Tải trên App Store'),'ko':('','App Store에서 받기')}
 ORD=['mr','vi','ko','ck']
 NAVN=dict(mr='HSK {}',ck='HSK {}',vi='HSK {}',ko='{}급')
