@@ -78,7 +78,7 @@ S['vi']=dict(repo='doc-hoa',out='mandarin-reads-site/vi',sub='vi/',k='vi',lang='
  lh1=lambda n:f'Bài đọc tiếng Trung HSK {n}',llead='Hãy đọc tiếng Trung trước. Chạm vào từ để xem nghĩa, rồi mở bản dịch để tự kiểm tra.',
  names=['Bước đầu','Đời sống hằng ngày','Truyện ngắn','Truyện dài hơn','Chủ đề thực tế','Đọc trôi chảy'],
  pin='Ẩn pinyin',pin2='Hiện pinyin',tr='Hiện bản dịch',tr2='Ẩn bản dịch',chars='chữ',note='Ghi chú cho người Việt',more='Đọc tiếp trong ứng dụng',morep='Ứng dụng có nhiều bài khác cùng cấp độ, đủ các tập của từng loạt truyện và thẻ ghi nhớ cho những từ bạn lưu.',
- faq_h='Câu hỏi thường gặp',faq=[('Đọc Hoa có miễn phí không?','Ứng dụng tải miễn phí. Năm bài ở mỗi cấp độ HSK và hai tập đầu của mỗi loạt truyện đều miễn phí. Gói đăng ký theo tháng hoặc theo năm mở khóa phần còn lại.'),('Tôi nên bắt đầu từ cấp độ nào?','Mở bài đầu tiên của một cấp độ. Nếu hiểu gần hết mà không cần chạm vào từ, hãy lên một cấp. Nếu câu nào cũng có nhiều từ lạ, hãy xuống một cấp.'),('Âm Hán Việt giúp gì cho tôi?','Rất nhiều từ tiếng Việt có gốc Hán. Khi thấy âm Hán Việt, bạn dễ đoán nghĩa và nhớ từ tiếng Trung lâu hơn.'),('Ứng dụng chạy trên điện thoại nào?','Điện thoại và máy tính bảng Android, tải qua Google Play. Bản cho iPhone đã sẵn sàng và sắp có trên App Store.'),('Đây có phải ứng dụng chính thức của HSK không?','Không. Đọc Hoa là ứng dụng độc lập, không liên kết với đơn vị tổ chức kỳ thi HSK. Cấp độ chỉ để tham khảo độ khó.')],
+ faq_h='Câu hỏi thường gặp',faq=[('Đọc Hoa có miễn phí không?','Ứng dụng tải miễn phí. Năm bài ở mỗi cấp độ HSK và hai tập đầu của mỗi loạt truyện đều miễn phí. Gói đăng ký theo tháng hoặc theo năm mở khóa phần còn lại.'),('Tôi nên bắt đầu từ cấp độ nào?','Mở bài đầu tiên của một cấp độ. Nếu hiểu gần hết mà không cần chạm vào từ, hãy lên một cấp. Nếu câu nào cũng có nhiều từ lạ, hãy xuống một cấp.'),('Âm Hán Việt giúp gì cho tôi?','Rất nhiều từ tiếng Việt có gốc Hán. Khi thấy âm Hán Việt, bạn dễ đoán nghĩa và nhớ từ tiếng Trung lâu hơn.'),('Ứng dụng chạy trên điện thoại nào?','Điện thoại và máy tính bảng Android (tải qua Google Play), iPhone và iPad (tải trên App Store).'),('Đây có phải ứng dụng chính thức của HSK không?','Không. Đọc Hoa là ứng dụng độc lập, không liên kết với đơn vị tổ chức kỳ thi HSK. Cấp độ chỉ để tham khảo độ khó.')],
  ytl=None,priv='Chính sách quyền riêng tư',dele='Xóa tài khoản',
  tryid=('campus',0),pick={1:('cafe','family'),2:('trip','hospital'),3:('driving','campus'),4:('wechat','chengyu_spear4'),5:('cooking5','pclexicon5'),6:('l6slang2','l6blogger1')})
 KS='/home/claude/chinese-reader-ko/store_graphics/screenshots/'
@@ -118,7 +118,7 @@ def series(c):
 def sname(c,x):
   t=x['title_'+c['k']]
   return t if x['id']=='quarrel' else t.split(':')[0].strip()
-APPLE={'mr':None,'ck':None,'vi':None,'ko':'https://apps.apple.com/app/id6843564481'}  # App Store link once approved
+APPLE={'mr':None,'ck':None,'vi':'https://apps.apple.com/vn/app/%C4%91%E1%BB%8Dc-hoa/id6840551376','ko':'https://apps.apple.com/app/id6843564481'}  # App Store link once approved
 APT={'mr':('Coming soon on the App Store','Download on the App Store'),'ck':('Скоро в App Store','Скачать в App Store'),'vi':('Sắp có trên App Store','Tải trên App Store'),'ko':('','App Store에서 받기')}
 ORD=['mr','vi','ko','ck']
 NAVN=dict(mr='HSK {}',ck='HSK {}',vi='HSK {}',ko='{}급')
@@ -198,7 +198,7 @@ for key,c in S.items():
   g=[]
   if key=='mr': g.append({"@type":"WebSite","@id":c['base']+'#site',"name":c['app'],"url":c['base'],"inLanguage":["en","ru","vi","ko"]})
   g.append({"@type":"WebPage","@id":c['base']+'#page',"name":c['title'],"description":c['desc'],"url":c['base'],"inLanguage":c['lang'],"isPartOf":{"@id":S['mr']['base']+'#site'}})
-  if c['pkg']: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"alternateName":{'ck':['Читай Китай','Chitay Kitay'],'mr':['MandarIN Reads','Mandarin Reads'],'vi':['Doc Hoa']}[key],"operatingSystem":"Android","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":P,"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[P]+([c['yt']] if c['yt'] else [])})
+  if c['pkg']: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"alternateName":{'ck':['Читай Китай','Chitay Kitay'],'mr':['MandarIN Reads','Mandarin Reads'],'vi':['Doc Hoa']}[key],"operatingSystem":"Android, iOS" if APPLE[key] else "Android","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":P,"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[P]+([c['yt']] if c['yt'] else [])})
   ld={"@context":"https://schema.org","@graph":g}
   ti,si=c['tryid']; tt=T(ti); s=tt['sentences'][si]
   cards=''
