@@ -200,6 +200,7 @@ for key,c in S.items():
   g=[]
   if key=='mr': g.append({"@type":"WebSite","@id":c['base']+'#site',"name":c['app'],"url":c['base'],"inLanguage":["en","ru","vi","ko"]})
   g.append({"@type":"WebPage","@id":c['base']+'#page',"name":c['title'],"description":c['desc'],"url":c['base'],"inLanguage":c['lang'],"isPartOf":{"@id":S['mr']['base']+'#site'}})
+  if not c['pkg'] and APPLE[key]: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"operatingSystem":"iOS","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":APPLE[key],"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[APPLE[key]]+([c['yt']] if c['yt'] else [])})
   if c['pkg']: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"alternateName":{'ck':['Читай Китай','Chitay Kitay'],'mr':['MandarIN Reads','Mandarin Reads'],'vi':['Doc Hoa']}[key],"operatingSystem":"Android, iOS" if APPLE[key] else "Android","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":P,"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[P]+([APPLE[key]] if APPLE[key] else [])+([c['yt']] if c['yt'] else [])})
   ld={"@context":"https://schema.org","@graph":g}
   ti,si=c['tryid']; tt=T(ti); s=tt['sentences'][si]
