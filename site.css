@@ -19,7 +19,11 @@ a{color:var(--acc)}h1,h2,h3{line-height:1.22;text-wrap:balance;margin:0}h1,h2,.b
 .ink{position:absolute;inset:0;container-type:inline-size;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .say{margin:0;display:flex;gap:3.4cqw;font-family:Brush,"KaiTi","STKaiti",serif;font-size:8.2cqw;line-height:1.08}
 .say b{display:flex;gap:.7cqw;font-weight:400}.say span{display:flex;flex-direction:column;align-items:center}
-.say u{text-decoration:none;color:#0A6C72;background:linear-gradient(105deg,#075A63 0 38%,#12B5AC 46%,#D9FFF8 50%,#12B5AC 54%,#075A63 62% 100%) 100% 0/320% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 5px #5FF7E3) drop-shadow(0 0 14px #1FD9CC);animation:shine 6s ease-in-out infinite;padding:0 .04em}
+.say u{text-decoration:none;color:var(--s1);background:linear-gradient(105deg,var(--s1) 0 38%,var(--s2) 46%,var(--s3) 50%,var(--s2) 54%,var(--s1) 62% 100%) 100% 0/320% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 1px #FFFDF2) drop-shadow(0 0 5px var(--g1)) drop-shadow(0 0 14px var(--g2));animation:shine 6s ease-in-out infinite;padding:0 .04em}
+body.mr{--s1:#A23A05;--s2:#F58A1F;--s3:#FFF3C9;--g1:#FFE08A;--g2:#FFAE3D}
+body.ck{--s1:#B50D2A;--s2:#F2405F;--s3:#FFF0E4;--g1:#FFD2C4;--g2:#FF7F8C}
+body.vi{--s1:#14694F;--s2:#E23D77;--s3:#FFF0F5;--g1:#FFD3E2;--g2:#FF93B9}
+body.ko{--s1:#741830;--s2:#C93030;--s3:#FFEFE0;--g1:#FFDCC6;--g2:#F59A8C}
 .say span:nth-child(2) u{animation-delay:.18s}.say span:nth-child(3) u{animation-delay:.36s}.say span:nth-child(4) u{animation-delay:.54s}.say b+b span:nth-child(1) u{animation-delay:.8s}.say b+b span:nth-child(2) u{animation-delay:.98s}.say b+b span:nth-child(3) u{animation-delay:1.16s}.say b+b span:nth-child(4) u{animation-delay:1.34s}
 @keyframes shine{0%,20%{background-position:100% 0}70%,100%{background-position:0 0}}
 .say i{font:600 max(1.5cqw,12px)/1.5 var(--sans);color:#5A2A1C}
