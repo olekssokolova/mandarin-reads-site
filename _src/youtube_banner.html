@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:O;src:url(/fonts/outfit.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0}body{width:2560px;height:1440px;position:relative;overflow:hidden;background:radial-gradient(1500px 900px at 50% 50%,#FFF3CF,#FFD37E 60%,#FFB545)}
+img{position:absolute;filter:drop-shadow(0 16px 18px rgba(170,80,0,.32))}
+.c{position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;justify-content:center;gap:54px}
+.c img{position:static;width:270px;border-radius:54px;filter:drop-shadow(0 12px 22px rgba(120,50,0,.35))}
+h1{font:700 138px/1 O;color:#33130A;letter-spacing:-3px}p{font:700 55px/1.2 O;color:#7A2C00;margin-top:20px}p+p{font-size:47px;color:#33130A;margin-top:12px}
+</style><body><script>
+const B='/img/bits/',P=[ // x,y centre, size, rotation
+['whole',150,720,330,-8],['seg',405,560,230,25],['slice',395,880,215,0],['leaf',60,480,170,40],['curve',215,1010,200,-30],
+['whole',2410,735,330,8],['curve',2160,560,215,15],['pair',2165,880,255,-10],['leaf',2500,480,170,-60],['slice',2330,1010,200,0],['seg',2330,500,190,160],['leaf',300,430,150,-20],
+['pair',700,240,330,12],['slice',1120,170,270,0],['seg',1500,300,290,-20],['whole',1900,190,330,6],['leaf',1310,340,190,30],['curve',330,170,280,40],['leaf',920,390,170,-50],['slice',2320,210,280,0],['curve',2090,360,210,80],['seg',60,250,230,-60],['leaf',1700,120,180,100],
+['seg',560,1190,310,14],['whole',960,1250,340,-6],['leaf',1230,1060,190,-30],['curve',1390,1260,290,-35],['pair',1780,1170,340,-8],['slice',2170,1270,290,0],['leaf',760,1050,170,70],['slice',240,1290,260,0],['curve',2480,1180,240,50],['leaf',1980,1030,170,10],['seg',1600,1400,260,170]];
+P.forEach(([n,x,y,s,r])=>{const i=new Image;i.src=B+n+'.webp';i.style.cssText=`left:${x}px;top:${y}px;width:${s}px;transform:translate(-50%,-50%) rotate(${r}deg)`;document.body.append(i)})
+</script><div class=c><img src="/img/icon512.png"><div><h1>MandarIN Reads</h1><p>Learn Chinese by reading stories</p><p>mandarinreads.com · HSK 1 to 6</p></div></div>

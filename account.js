@@ -38,13 +38,14 @@
         me={em:j.email,uid:j.localId,rt:j.refreshToken};idt=j.idToken;idx=Date.now()+(+j.expiresIn-120)*1000;save(me);prem=null;paint();check();
       }).catch(function(x){er.textContent=msg(x);go.disabled=false});
     });
-    var links=el('p',{class:'ar'},[el('button',{type:'button',class:'ln',text:reg?T.toin:T.toreg,on:function(){var v=em.value;mode=reg?'in':'up';body();D.getElementById('aem').value=v}}),
+    var links=el('p',{class:'ar'},[T.noreg?el('span',{text:T.noreg}):el('button',{type:'button',class:'ln',text:reg?T.toin:T.toreg,on:function(){var v=em.value;mode=reg?'in':'up';body();D.getElementById('aem').value=v}}),
       reg?null:el('button',{type:'button',class:'ln',text:T.forgot,on:function(){
         er.className='ax';if(!em.value.trim()||!em.checkValidity()){er.textContent=T.need;em.focus();return}
         post(ID+'sendOobCode?key='+C.key,{requestType:'PASSWORD_RESET',email:em.value.trim()}).then(function(){er.className='ax good';er.textContent=T.sent.replace('{}',em.value.trim())},function(x){
           if(/EMAIL_NOT_FOUND/.test(x)){er.className='ax good';er.textContent=T.sent.replace('{}',em.value.trim())}else er.textContent=msg(x)});
       }})]);
     b.append(el('h2',{text:reg?T.create:T.sin}),el('p',{class:'ai',text:T.intro}),f,links);
+    b.append(el('p',{class:'ah'},[el('a',{href:C.sp,text:C.spt})]));
     if(reg){var s=T.agree.split('{}'),g=el('p',{class:'ah'});g.append(s[0],el('a',{href:C.priv,text:T.pp}),s[1]);b.append(g)}
   }
   function open(){

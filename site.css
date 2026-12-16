@@ -120,3 +120,4 @@ html:has(.bar){scroll-padding:12px 0 104px}body:has(.bar){padding-bottom:84px}
 @media(max-width:640px){.top .w{gap:4px 10px}.acct{margin-left:auto;padding:9px 16px 9px 12px;font-size:1rem}.top nav{order:3}.brand{font-size:1.15rem;gap:8px}.ab{padding:24px 20px 20px}}
 @media(min-width:641px) and (max-width:900px){.top nav{order:3;margin-left:0}.acct{margin-left:auto}}
 @media(min-width:1000px){.top .w{max-width:none;padding-left:48px;padding-right:48px}.acct{font-size:1.2rem;padding:13px 28px 13px 20px}.acct svg{width:27px;height:27px}}
+.priv{max-width:760px;padding-top:36px;padding-bottom:56px}.priv h2{font-size:1.25rem;margin-top:28px;border:0!important}.priv p{margin:8px 0 0}
