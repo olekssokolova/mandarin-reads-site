@@ -32,7 +32,7 @@ S={
  ytl='Watch story videos on YouTube',priv='Privacy policy',dele='Delete your account',home='Home',contact='Contact',
  tryid=('driving',0),pick={1:('cafe','cat'),2:('trip','evcharge2'),3:('driving','cooking'),4:('midautumn','wechat'),5:('cooking5','pclexicon5'),6:('l6slang2','l6blogger1')}),
 'ck':dict(repo='chitay-kitay',out='mandarin-reads-site/ru',sub='ru/',k='ru',lang='ru',base='https://mandarinreads.com/ru/',
- app='Читай Китай',full='Читай Китай: китайский по HSK',pkg='com.chitaykitay.chitay_kitay',mail='chitaykitay.support@gmail.com',yt=None,
+ app='Читай Китай',full='Читай Китай: китайский по HSK',pkg='com.chitaykitay.chitay_kitay',mail='chitaykitay.support@gmail.com',yt='https://www.youtube.com/@chitaykitay',
  logo='store_graphics/icon_512.png',
  title='Читай Китай — приложение для изучения китайского через чтение, HSK 1–6',
  desc='«Читай Китай» (Chitay Kitay) — приложение для Android и iPhone: почти 1900 текстов на китайском по уровням HSK 1–6 с пиньинем, переводом на русский и озвучкой. Начать можно бесплатно.',
@@ -52,7 +52,7 @@ S={
  pin='Скрыть пиньинь',pin2='Показать пиньинь',tr='Показать перевод',tr2='Скрыть перевод',chars='знаков',note='Комментарий',more='Читайте дальше в приложении',morep='Там много других текстов этого уровня, все эпизоды каждой серии и карточки для сохранённых слов.',
  faq_h='Вопросы и ответы',faq=[('Приложение бесплатное?','Скачать его можно бесплатно. Бесплатные тексты есть на каждом уровне HSK, и у каждой серии открыты первые два эпизода. Остальное открывает подписка.'),('С какого уровня начать?','Откройте первый текст уровня. Если почти всё понятно без подсказок, переходите на уровень выше. Если в каждом предложении много незнакомых слов, вернитесь на уровень ниже.'),('Можно ли читать без пиньиня?','Да. Пиньинь можно скрыть, а перевод слова всё равно откроется по нажатию.'),('На каких телефонах оно работает?','На телефонах и планшетах Android, через Google Play. Версия для iPhone готова и скоро появится в App Store.'),('Это официальное приложение HSK?','Нет. «Читай Китай» — независимое приложение, не связанное с организаторами экзамена HSK. Уровни показывают примерную сложность.')],
  other=('Learning in English?','The English edition:','https://mandarinreads.com/','MandarIN Reads'),
- ytl=None,priv='Политика конфиденциальности',dele='Удаление аккаунта',home='Главная',contact='Связаться с нами',
+ ytl='Наши видео на YouTube',priv='Политика конфиденциальности',dele='Удаление аккаунта',home='Главная',contact='Связаться с нами',
  tryid=('campus',0),pick={1:('cafe','family'),2:('trip','hospital'),3:('campus','famoususy3'),4:('wechat','chengyu_spear4'),5:('cooking5','pclexicon5'),6:('l6slang1','l6colloc1')}),
 }
 
@@ -166,7 +166,7 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <meta property="og:url" content="{u}">
 <meta property="og:image" content="{c['base']}img/feature.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/site.css?v=40">
+<link rel="stylesheet" href="/site.css?v=41">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 </head>
 <body class="{key}">
@@ -179,8 +179,8 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <p class="links">{yt}<a href="{c['privu']}">{c['priv']}</a><a href="/{c['sub']}website-privacy.html">{SP[key][1]}</a><a href="{c['delu']}">{c['dele']}</a><a href="mailto:{c['mail']}">{c['mail']}</a></p></div></footer>
 {tail}<div id="gloss" role="status" hidden></div>
 <script type="application/json" id="acfg">{json.dumps(dict(ed=key,key=KEY[key],lang=c['lang'],priv=c['privu'],**{'del':c['delu']},sp='/'+c['sub']+'website-privacy.html',spt=SP[key][1],play=play(c['pkg'],'account').replace('&amp;','&') if c['pkg'] else None,t=AC[key]),ensure_ascii=False).replace('<','\\u003c')}</script>
-<script src="/site.js?v=40"></script>
-<script src="/account.js?v=40"></script>
+<script src="/site.js?v=41"></script>
+<script src="/account.js?v=41"></script>
 </body>
 </html>
 '''
@@ -237,7 +237,7 @@ for key,c in S.items():
     lv=ed.lv[n]; shutil.rmtree(O/f'hsk-{n}',ignore_errors=True); (O/f'hsk-{n}').mkdir()
     pl=play(c['pkg'],f'hsk{n}') if c['pkg'] else APPLE[key]
     (H/'mandarin-reads-site/lib').mkdir(exist_ok=True); (H/f'mandarin-reads-site/lib/{key}-{n}.json').write_text(json.dumps(ed.lib(n),ensure_ascii=False,separators=(',',':')))
-    rcfg='<script type="application/json" id="rcfg">'+json.dumps(dict(lib=f'/lib/{key}-{n}.json?v=40',gate=AUD[key][:-6],k=k,hv=c.get('hv') or '',ep=U[key]['ep'],chars=c['chars'],note=c['note']),ensure_ascii=False)+'</script>'
+    rcfg='<script type="application/json" id="rcfg">'+json.dumps(dict(lib=f'/lib/{key}-{n}.json?v=41',gate=AUD[key][:-6],k=k,hv=c.get('hv') or '',ep=U[key]['ep'],chars=c['chars'],note=c['note']),ensure_ascii=False)+'</script>'
     for q,i in enumerate(lv['seq']):
       t=ed.text(i); first=q==0; tt2=short(t['title_'+k]); p=ed.path(i); u_=U[key]
       hd,h2=('h1','h2') if first else ('p','h1')

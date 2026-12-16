@@ -8,7 +8,8 @@ VI='soundtales02 cooking quarrel01 firstaid01 animalminds01 soundtales01 firstai
 KO=[i for i in VI if i[:6]!='sports']
 W=dict(ko=('1분 이야기 영상','천천히 읽어 주는 음성과 병음, 한국어 번역이 있는 짧은 영상입니다.','이야기 읽기','영상 재생'),vi=('Xem truyện trong một phút','Video ngắn có giọng đọc chậm, pinyin và bản dịch tiếng Việt. Sau đó đọc cả truyện miễn phí ngay tại đây.','Đọc truyện','Phát video'),mr=('Watch a story in a minute','Short videos with slow audio, pinyin and English. Then read the whole story here for free.','Read story','Play video'),ck=('Истории за минуту: смотрите и слушайте','Короткие видео с медленной озвучкой, пиньинем и переводом. А потом прочитайте всю историю здесь бесплатно.','Читать историю','Смотреть видео'))
 # YouTube Shorts already published: add an id here and the link appears
-YT=dict(mr=dict(wakeup01='rIKqQJaIhj0',soundtales02='oVpR3FamKrs',soundtales01='1OiylyYh0v0',firstaid02='UHEDCFQtf9g',firstaid01='rqqYqDbvmLQ',quarrel02='N5mOTubl6x0',quarrel01='7Tu0mMfvnbk',cooking='kbkI_SfRt0o'))
+YT=dict(mr=dict(wakeup01='rIKqQJaIhj0',soundtales02='oVpR3FamKrs',soundtales01='1OiylyYh0v0',firstaid02='UHEDCFQtf9g',firstaid01='rqqYqDbvmLQ',quarrel02='N5mOTubl6x0',quarrel01='7Tu0mMfvnbk',cooking='kbkI_SfRt0o',wakeup02='akCz6zfC6CU',animalminds01='rvotavTO9qI',animalminds02='LjiiOU4lAHw',sports01='p-8P8l0qgV8',sports02='9Zd5MvWEfII'),
+ ck=dict(soundtales02='LoDM20TP-Lc',cooking='qmaPBiFpYRA',quarrel01='jl6z0wrmJKo',firstaid01='AEk5EEsGeAI',animalminds01='28uPanT7Nr0',soundtales01='bRhD17xcncs',firstaid02='uS-M8wMAsO0',sports01='NnKlcqNtM9Y',quarrel02='JzrpYO0EZx4',animalminds02='6J8Vo6y5k5U'))
 YTT=dict(mr='Watch on YouTube',ck='Смотреть на YouTube',vi='Xem trên YouTube',ko='YouTube에서 보기')
 def items(key):
   if key in('vi','ko'):
