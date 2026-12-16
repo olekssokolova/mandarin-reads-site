@@ -145,6 +145,8 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
   motto=f'<p class="silk l"><span class="au" style="--m:url(/img/gold/motto.webp?5)"><picture><source media="(min-width:641px) and (max-width:1100px)" srcset="/img/gold/motto2.webp?5"><img src="/img/gold/motto.webp?5" width="{mw}" height="{mh}" lang="zh-Hans" alt="读万卷书，行万里路"></picture></span></p>'
   mean=f'<p class="silk m"><span class="au"><img src="/img/gold/{gk}.webp?5" width="{gw}" height="{gh}" alt="{esc(c["saying"])}"></span></p>'
   others=''.join(f'<a lang="{x["lang"]}" href="/{x["sub"]}">{x["app"]} ({x["tab"]})</a>' for a,x in ((q,S[q]) for q in ORD) if a!=key)
+  _ai=__import__('re').search(r'id(\d+)',APPLE.get(key) or '')
+  banner=f'<meta name="apple-itunes-app" content="app-id={_ai.group(1)}">\n' if _ai else ''
   return f'''<!doctype html>
 <html lang="{c['lang']}">
 <head>
@@ -157,7 +159,7 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <link rel="icon" href="{r}img/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="{r}img/icon.png">
 <meta name="theme-color" content="#FBF1DE">
-<meta property="og:type" content="website">
+{banner}<meta property="og:type" content="website">
 <meta property="og:site_name" content="{c['app']}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
@@ -198,7 +200,7 @@ for key,c in S.items():
   g=[]
   if key=='mr': g.append({"@type":"WebSite","@id":c['base']+'#site',"name":c['app'],"url":c['base'],"inLanguage":["en","ru","vi","ko"]})
   g.append({"@type":"WebPage","@id":c['base']+'#page',"name":c['title'],"description":c['desc'],"url":c['base'],"inLanguage":c['lang'],"isPartOf":{"@id":S['mr']['base']+'#site'}})
-  if c['pkg']: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"alternateName":{'ck':['Читай Китай','Chitay Kitay'],'mr':['MandarIN Reads','Mandarin Reads'],'vi':['Doc Hoa']}[key],"operatingSystem":"Android, iOS" if APPLE[key] else "Android","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":P,"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[P]+([c['yt']] if c['yt'] else [])})
+  if c['pkg']: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"alternateName":{'ck':['Читай Китай','Chitay Kitay'],'mr':['MandarIN Reads','Mandarin Reads'],'vi':['Doc Hoa']}[key],"operatingSystem":"Android, iOS" if APPLE[key] else "Android","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":P,"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[P]+([APPLE[key]] if APPLE[key] else [])+([c['yt']] if c['yt'] else [])})
   ld={"@context":"https://schema.org","@graph":g}
   ti,si=c['tryid']; tt=T(ti); s=tt['sentences'][si]
   cards=''
