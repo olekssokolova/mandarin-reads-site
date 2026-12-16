@@ -2,7 +2,7 @@ import json,html,subprocess,os,shutil
 from reader import Ed,U,short,AUD
 from acct_text import A as AC,KEY
 from sitepriv import SP
-from videos import section as watch
+from videos import panel
 from pathlib import Path
 H=Path('/home/claude'); esc=lambda s:html.escape(s,quote=True)
 UP='/mnt/user-data/uploads/mandarin-reads/pics/appstore-screenshots/'
@@ -164,7 +164,7 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <meta property="og:url" content="{u}">
 <meta property="og:image" content="{c['base']}img/feature.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/site.css?v=35">
+<link rel="stylesheet" href="/site.css?v=39">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 </head>
 <body class="{key}">
@@ -177,8 +177,8 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <p class="links">{yt}<a href="{c['privu']}">{c['priv']}</a><a href="/{c['sub']}website-privacy.html">{SP[key][1]}</a><a href="{c['delu']}">{c['dele']}</a><a href="mailto:{c['mail']}">{c['mail']}</a></p></div></footer>
 {tail}<div id="gloss" role="status" hidden></div>
 <script type="application/json" id="acfg">{json.dumps(dict(ed=key,key=KEY[key],lang=c['lang'],priv=c['privu'],**{'del':c['delu']},sp='/'+c['sub']+'website-privacy.html',spt=SP[key][1],play=play(c['pkg'],'account').replace('&amp;','&') if c['pkg'] else None,t=AC[key]),ensure_ascii=False).replace('<','\\u003c')}</script>
-<script src="/site.js?v=35"></script>
-<script src="/account.js?v=35"></script>
+<script src="/site.js?v=39"></script>
+<script src="/account.js?v=39"></script>
 </body>
 </html>
 '''
@@ -214,11 +214,10 @@ for key,c in S.items():
   grid=''.join(f'<li><a href="{ed.url(i)}"><img src="/img/s/{i}.jpg" width="600" height="338" loading="lazy" alt=""><div><h3>{esc(sname(c,se[sid(i)]))}</h3><p><span lang="zh-Hans">{se[sid(i)]["title_zh"]}</span> · HSK {se[sid(i)]["level"]}</p></div></a></li>' for i in c['grid'])
   bits=''.join(f'<img class="bit b{i}" src="/img/bits/{b}.webp" loading="lazy" alt="">' for i,b in enumerate(['leaf','curve','leaf','pair','leaf'],1)) if key=='mr' else ''
   hi=c['hero']; hw,hh2=map(int,subprocess.check_output(['identify','-format','%w %h',str(O/f'img/screen-{hi}.jpg')]).split())
-  body=f'''<section class="hero"><div class="w"><div class="txt"><h1>{c['h1']}</h1><p class="lead">{c['lead']}</p>{btn('hero')}<p class="small">{c['under']}</p></div>
-<div class="phone"><img src="{r}img/screen-{hi}.jpg?3" width="{hw}" height="{hh2}" alt="{esc(c['shots'][hi-1][1])}"></div></div></section>
+  body=f'''<section class="hero{' hv' if panel(key,ed) else ''}"><div class="w"><div class="txt"><h1>{c['h1']}</h1><p class="lead">{c['lead']}</p>{btn('hero')}<p class="small">{c['under']}</p></div>
+<div class="phone"><img src="{r}img/screen-{hi}.jpg?3" width="{hw}" height="{hh2}" alt="{esc(c['shots'][hi-1][1])}"></div>{panel(key,ed)}</div></section>
 <div class="strip" tabindex="0" role="region" aria-label="{esc(c['ser_h'])}"><div class="run">{strip}</div></div>
 <section class="levels">{bits}<div class="w"><h2>{c['lev_h']}</h2><p>{c['lev_p']}</p><div class="lvs">{cards}</div></div></section>
-{watch(key,ed)}
 <section class="tint"><div class="w how"><div><h2>{c['feat_h']}</h2><div class="feat">{''.join(f'<div><h3>{a}</h3><p>{b}</p></div>' for a,b in c['feat'])}</div></div>
 <div class="try"><img src="{r}img/{ti}.jpg" width="1200" height="520" loading="lazy" alt=""><h2>{c['try_h']}</h2><p class="small">{c['try_p']}</p><p class="zh" lang="zh-Hans">{words(s,c)}</p><p class="en">{esc(s[k])}</p><p class="small"><a href="{ed.url(ti)}">{esc(tt['title_'+k])} · HSK {tt['level']}</a></p></div></div></section>
 <section><div class="w"><h2>{c['ser_h']}</h2><p class="read">{c['ser_p']}</p><ul class="grid">{grid}</ul></div></section>
@@ -235,7 +234,7 @@ for key,c in S.items():
     lv=ed.lv[n]; shutil.rmtree(O/f'hsk-{n}',ignore_errors=True); (O/f'hsk-{n}').mkdir()
     pl=play(c['pkg'],f'hsk{n}') if c['pkg'] else None
     (H/'mandarin-reads-site/lib').mkdir(exist_ok=True); (H/f'mandarin-reads-site/lib/{key}-{n}.json').write_text(json.dumps(ed.lib(n),ensure_ascii=False,separators=(',',':')))
-    rcfg='<script type="application/json" id="rcfg">'+json.dumps(dict(lib=f'/lib/{key}-{n}.json?v=35',gate=AUD[key][:-6],k=k,hv=c.get('hv') or '',ep=U[key]['ep'],chars=c['chars'],note=c['note']),ensure_ascii=False)+'</script>'
+    rcfg='<script type="application/json" id="rcfg">'+json.dumps(dict(lib=f'/lib/{key}-{n}.json?v=39',gate=AUD[key][:-6],k=k,hv=c.get('hv') or '',ep=U[key]['ep'],chars=c['chars'],note=c['note']),ensure_ascii=False)+'</script>'
     for q,i in enumerate(lv['seq']):
       t=ed.text(i); first=q==0; tt2=short(t['title_'+k]); p=ed.path(i); u_=U[key]
       hd,h2=('h1','h2') if first else ('p','h1')

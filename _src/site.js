@@ -17,12 +17,14 @@ document.documentElement.classList.add('js');
     if(e.key==='Escape')show(null);
     if(e.key==='Enter'&&e.target.matches&&e.target.matches('ruby'))show(e.target);
   });
-  /* ---------- videos on the home page ---------- */
+  /* ---------- videos: open in a window ---------- */
   D.addEventListener('click',function(e){
-    var b=e.target.closest('.vp');if(!b)return;
-    var v=D.createElement('video');v.src=b.dataset.v;v.poster=b.querySelector('img').src;v.controls=true;v.playsInline=true;v.setAttribute('aria-label',b.getAttribute('aria-label'));
-    v.addEventListener('play',function(){D.querySelectorAll('.vs video').forEach(function(x){if(x!==v)x.pause()})});
-    b.replaceWith(v);v.focus();var p=v.play();if(p)p.catch(function(){});
+    var b=e.target.closest('.vc');if(!b)return;
+    var d=$('vdlg'),p=$('play'),v=D.createElement('video'),x;
+    if(p&&p.closest('.on-air'))p.click();
+    if(!d){d=D.createElement('dialog');d.id='vdlg';x=D.createElement('button');x.type='button';x.className='axx';x.textContent='×';x.setAttribute('aria-label','×');x.onclick=function(){d.close()};d.append(x);D.body.append(d);
+      d.addEventListener('click',function(q){if(q.target===d)d.close()});d.addEventListener('close',function(){var o=d.querySelector('video');if(o){o.pause();o.remove()}})}
+    v.src=b.dataset.v;v.poster=b.dataset.p;v.controls=true;v.playsInline=true;v.setAttribute('aria-label',b.getAttribute('aria-label'));d.append(v);d.showModal();x=v.play();if(x)x.catch(function(){});
   });
   if(!$('bar'))return;
 
