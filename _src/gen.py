@@ -164,7 +164,7 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{u}">
-<meta property="og:image" content="{c['base']}img/feature.png">
+<meta property="og:image" content="{c['base']}img/{'og.jpg' if key=='mr' else 'feature.png'}">{'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="MandarIN Reads: learn Chinese by reading, HSK 1 to 6">' if key=='mr' else ''}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/site.css?v=46">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
@@ -188,6 +188,7 @@ ED={a:Ed(a,c) for a,c in S.items()}; PAGES=[]
 for key,c in S.items():
   ed=ED[key]; r='/'+c['sub']; R=H/c['repo']; O=H/c['out']; (O/'img').mkdir(parents=True,exist_ok=True); k=c['k']; T=lambda i:json.load(open(R/f'assets/content/texts/{i}.json'))
   sh('convert',str(R/c['logo']),'-resize','192x192',str(O/'img/icon.png')); sh('cp',str(R/'store_graphics/feature_graphic.png'),str(O/'img/feature.png'))
+  if key=='mr': sh('cp',str(Path(__file__).resolve().parent/'og_mr.jpg'),str(O/'img/og.jpg'))
   shots=''
   for n,(f,alt) in enumerate(c['shots'],1):
     src=f if f[0]!='@' else str(R/'store_graphics'/f[1:])
