@@ -13,7 +13,7 @@ _h=lambda p:hashlib.md5(p.read_bytes()).hexdigest()
 def short(t): # episode title without "Series (n/m): "
   m=re.match(r'^.*?\(\d+/\d+\)\s*[:：]\s*(.+)$',t); return m.group(1) if m else t
 # free episodes after the second one that also get a page (they have a video): edition -> series -> episodes
-MOREP={'mr':{'firstaid':(3,)},'ck':{'firstaid':(3,)}}
+MOREP={'mr':{'firstaid':(3,4,5)},'ck':{'firstaid':(3,4,5)}}
 class Ed:
   def fe(s,sid): return (1,2)+MOREP.get(s.key,{}).get(sid,())
   def __init__(s,key,c):
