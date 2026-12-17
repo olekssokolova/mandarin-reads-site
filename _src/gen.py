@@ -3,6 +3,7 @@ from reader import Ed,U,short,AUD
 from acct_text import A as AC,KEY
 from sitepriv import SP
 from videos import panel
+import articles as AT
 from pathlib import Path
 H=Path('/home/claude'); esc=lambda s:html.escape(s,quote=True)
 UP='/mnt/user-data/uploads/mandarin-reads/pics/appstore-screenshots/'
@@ -123,7 +124,7 @@ APT={'mr':('Coming soon on the App Store','Get it on the App Store'),'ck':('Ск
 ORD=['mr','vi','ko','ck']
 NAVN=dict(mr='HSK {}',ck='HSK {}',vi='HSK {}',ko='{}급')
 
-CSS=open('site.css').read(); JS=open('site.js').read()
+CSS=open('site.css').read()+AT.CSS; JS=open('site.js').read()
 def sh(*a): subprocess.run(a,check=True)
 def words(s,c):
   o=[]; hv=c.get('hv')
@@ -137,7 +138,8 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
   nav=''.join(f'<a href="{r}hsk-{n}.html"{" aria-current=page" if path.startswith(f"hsk-{n}") else ""}>{NAVN[key].format(n)}</a>' for n in range(1,7))
   al=alts or {a:path for a in S}
   alt=''.join(f'<link rel="alternate" hreflang="{S[a]["lang"]}" href="{S[a]["base"]}{p}">\n' for a,p in al.items())+f'<link rel="alternate" hreflang="x-default" href="{S["mr" if "mr" in al else key]["base"]}{al.get("mr",path)}">'
-  lvp=path.split('/')[0].replace('.html','')+'.html' if path else ''
+  lvp=path.split('/')[0].replace('.html','')+'.html' if path and path not in [x['path'] for x in AT.ART.values()] else ''
+  art=f'<a href="{r}{AT.ART[key]["path"]}">{AT.ART[key]["foot"]}</a>' if key in AT.ART else ''
   tabs=''.join(f'<a class="t-{a}" lang="{x["lang"]}" href="/{x["sub"]}{al.get(a,lvp)}"{" aria-current=true" if a==key else ""}><img src="/{x["sub"]}img/icon.png" width="48" height="48" alt=""><span>{x["tab"]}</span></a>' for a,x in ((q,S[q]) for q in ORD))
   yt=f'<a href="{c["yt"]}">{c["ytl"]}</a>' if c['yt'] else ''
   gk={'mr':'en','ck':'ru'}.get(key,key); gw,gh=map(int,subprocess.check_output(['identify','-format','%w %h',f'g_{gk}.png']).split())
@@ -166,7 +168,7 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <meta property="og:url" content="{u}">
 <meta property="og:image" content="{c['base']}img/{'og.jpg?2' if key=='mr' else 'feature.png'}">{'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="MandarIN Reads: learn Chinese by reading, HSK 1 to 6">' if key=='mr' else ''}
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/site.css?v=46">
+<link rel="stylesheet" href="/site.css?v=48">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 </head>
 <body class="{key}">
@@ -176,11 +178,11 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 {body}
 </main>
 <footer><div class="w"><p class="links">{others}</p>
-<p class="links">{yt}<a href="{c['privu']}">{c['priv']}</a><a href="/{c['sub']}website-privacy.html">{SP[key][1]}</a><a href="{c['delu']}">{c['dele']}</a><a href="mailto:{c['mail']}">{c['mail']}</a></p></div></footer>
+<p class="links">{art}{yt}<a href="{c['privu']}">{c['priv']}</a><a href="/{c['sub']}website-privacy.html">{SP[key][1]}</a><a href="{c['delu']}">{c['dele']}</a><a href="mailto:{c['mail']}">{c['mail']}</a></p></div></footer>
 {tail}<div id="gloss" role="status" hidden></div>
 <script type="application/json" id="acfg">{json.dumps(dict(ed=key,key=KEY[key],lang=c['lang'],priv=c['privu'],**{'del':c['delu']},sp='/'+c['sub']+'website-privacy.html',spt=SP[key][1],play=play(c['pkg'],'account').replace('&amp;','&') if c['pkg'] else None,t=AC[key]),ensure_ascii=False).replace('<','\\u003c')}</script>
-<script src="/site.js?v=46"></script>
-<script src="/account.js?v=46"></script>
+<script src="/site.js?v=48"></script>
+<script src="/account.js?v=48"></script>
 </body>
 </html>
 '''
@@ -238,7 +240,7 @@ for key,c in S.items():
     lv=ed.lv[n]; shutil.rmtree(O/f'hsk-{n}',ignore_errors=True); (O/f'hsk-{n}').mkdir()
     pl=play(c['pkg'],f'hsk{n}') if c['pkg'] else APPLE[key]
     (H/'mandarin-reads-site/lib').mkdir(exist_ok=True); (H/f'mandarin-reads-site/lib/{key}-{n}.json').write_text(json.dumps(ed.lib(n),ensure_ascii=False,separators=(',',':')))
-    rcfg='<script type="application/json" id="rcfg">'+json.dumps(dict(lib=f'/lib/{key}-{n}.json?v=46',gate=AUD[key][:-6],k=k,hv=c.get('hv') or '',ep=U[key]['ep'],chars=c['chars'],note=c['note']),ensure_ascii=False)+'</script>'
+    rcfg='<script type="application/json" id="rcfg">'+json.dumps(dict(lib=f'/lib/{key}-{n}.json?v=48',gate=AUD[key][:-6],k=k,hv=c.get('hv') or '',ep=U[key]['ep'],chars=c['chars'],note=c['note']),ensure_ascii=False)+'</script>'
     for q,i in enumerate(lv['seq']):
       t=ed.text(i); first=q==0; tt2=short(t['title_'+k]); p=ed.path(i); u_=U[key]
       hd,h2=('h1','h2') if first else ('p','h1')
@@ -253,10 +255,12 @@ for key,c in S.items():
         al={a:e.path(i) for a,e in ED.items() if i in e.ids and '/' in e.path(i)}
       l={"@context":"https://schema.org","@type":"LearningResource","name":nm,"url":c['base']+p,"inLanguage":["zh-Hans",c['lang']],"educationalLevel":f"HSK {n}","learningResourceType":"Reading","isAccessibleForFree":True,"isPartOf":{"@id":S['mr']['base']+'#site'}}
       (O/p).write_text(page(c,p,ttl,dsc,body,l,al,ed.bar(i)+rcfg)); PAGES.append(c['base']+p)
+for a_,x_ in AT.ART.items():
+  c=S[a_]; (H/c['out']/x_['path']).write_text(page(c,x_['path'],x_['title'],x_['desc'],AT.body(a_,c),AT.ld(a_,c),{b:y['path'] for b,y in AT.ART.items()})); PAGES.append(c['base']+x_['path'])
 O=H/'mandarin-reads-site'
 (O/'img/s').mkdir(exist_ok=True)
 for i in sorted({i for c in S.values() for i in c['strip']+c['grid']}):
   sh('convert',str(H/f'mandarin-reads/assets/content/images/{i}.jpg'),'-resize','600x338^','-gravity','center','-extent','600x338','-quality','80','-strip',str(O/f'img/s/{i}.jpg'))
 (O/'site.css').write_text(CSS); (O/'site.js').write_text(JS); (O/'account.js').write_text(open('account.js').read())
 us=[c['base'] for c in S.values()]+PAGES
-(O/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>2026-12-16</lastmod></url>\n' for u in us)+'</urlset>\n')
+(O/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>2026-12-17</lastmod></url>\n' for u in us)+'</urlset>\n')
