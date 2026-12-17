@@ -174,12 +174,21 @@ def size(f):
   return Image.open('/home/claude/mandarin-reads-site'+f).size
 SLUG={'The Chairman’s Bao':'chairmansbao','Du Chinese':'duchinese'}
 def icon(x,r,n): return f'<img class="ic" src="'+(f'{r}img/icon.png' if x[2]=='OWN' else f'/img/apps/{SLUG.get(x[0],x[0].lower())}-icon.webp')+f'" width="{n}" height="{n}" alt="">'
+# the top 5 video at the start of each list: files in /video, 'yt' is the YouTube id ('' until published)
+VID=dict(mr=dict(t='Top 5 apps to learn Chinese',d='Five of these apps compared in under four minutes, with prices.',up='2026-12-17',dur='PT3M47S',yt='',w='Watch on YouTube',lang='en',ln='English'),
+ ck=dict(t='Топ-5 приложений для изучения китайского',d='Пять приложений из этого списка за четыре минуты: что умеют и сколько стоят.',up='2026-12-17',dur='PT3M43S',yt='',w='Смотреть на YouTube',lang='ru',ln='Русский'))
+def vid(key):
+  v=VID[key]; b=f'/video/{key}/top5-apps'
+  return f'<figure class="vf"><video controls preload="none" playsinline width="1280" height="720" poster="{b}.jpg" aria-label="{e(v["t"])}"><source src="{b}.mp4" type="video/mp4"><track kind="subtitles" src="{b}.vtt" srclang="{v["lang"]}" label="{v["ln"]}"></video><figcaption>{v["t"]}. {v["d"]}'+(f' <a href="https://youtu.be/{v["yt"]}">{v["w"]}</a>' if v['yt'] else '')+'</figcaption></figure>'
+def vld(key):
+  v=VID[key]; b=f'https://mandarinreads.com/video/{key}/top5-apps'
+  return {"@type":"VideoObject","name":v['t'],"description":v['d'],"thumbnailUrl":b+'.jpg',"uploadDate":v['up']+'T10:40:00+08:00',"duration":v['dur'],"contentUrl":b+'.mp4',**({"embedUrl":f"https://www.youtube.com/embed/{v['yt']}"} if v['yt'] else {})}
 def body(key,c):
   a=ART[key]; r='/'+c['sub']; ids=[x[0].lower().replace(' ','-').replace('’','') if key=='mr' else f'app-{n}' for n,x in enumerate(a['apps'],1)]
   cols=(lambda x:(x[1],x[6],x[7])) if key=='mr' else (lambda x:(x[1],x[6],x[7],PRICE[x[0]]))
   rows=''.join((f'<tr class="gr{RD(START[key][x[0]])}"><th scope="colgroup" colspan="{len(cols(x))+1}">{START[key][x[0]]}</th></tr>' if x[0] in START[key] else '')+f'<tr><th scope="row"><a href="#{i}">{icon(x,r,32)}{x[0]}</a></th>'+''.join(f'<td>{v}</td>' for v in cols(x))+'</tr>' for i,x in zip(ids,a['apps']))
   top=''.join(f'<a href="#{i}" title="{e(x[0])}">'+icon(x,r,64).replace('class="ic"','').replace('alt=""',f'alt="{e(x[0])}"')+'</a>' for i,x in zip(ids,a['apps']))
-  o=f'<article class="w art"><p class="crumb"><a href="{r}">{c["app"]}</a> / {a["foot"]}</p><h1>{a["h1"]}</h1><p class="small">{a["date"]}</p><div class="row">{top}</div><p class="lead">{a["lead"]}</p><p class="own">{a["own"]}</p>'
+  o=f'<article class="w art"><p class="crumb"><a href="{r}">{c["app"]}</a> / {a["foot"]}</p><h1>{a["h1"]}</h1><p class="small">{a["date"]}</p><div class="row">{top}</div><p class="lead">{a["lead"]}</p><p class="own">{a["own"]}</p>'+vid(key)
   o+='<div class="tw" tabindex="0"><table><thead><tr>'+''.join(f'<th scope="col">{t}</th>' for t in a['th'])+f'</tr></thead><tbody>{rows}</tbody></table></div>'
   for n,(i,x) in enumerate(zip(ids,a['apps']),1):
     own=x[2]=='OWN'; b='/img/apps/'+{'The Chairman’s Bao':'chairmansbao','Du Chinese':'duchinese'}.get(x[0],x[0].lower())+('-ru' if x[0]=='HelloChinese' and key=='ck' else '')
@@ -193,8 +202,9 @@ def body(key,c):
   return o
 def ld(key,c):
   a=ART[key]; u=c['base']+a['path']; org={"@type":"Organization","name":c['app'],"url":c['base']}
-  return {"@context":"https://schema.org","@type":"Article","headline":a['h1'],"description":a['desc'],"url":u,"mainEntityOfPage":u,"inLanguage":c['lang'],"datePublished":"2026-12-17","dateModified":"2026-12-17","image":"https://mandarinreads.com/img/og.jpg" if key=="mr" else c['base']+'img/feature.png',"author":org,"publisher":org}
+  return {"@context":"https://schema.org","@type":"Article","headline":a['h1'],"description":a['desc'],"url":u,"mainEntityOfPage":u,"inLanguage":c['lang'],"datePublished":"2026-12-17","dateModified":"2026-12-17","image":"https://mandarinreads.com/img/og.jpg" if key=="mr" else c['base']+'img/feature.png',"author":org,"publisher":org,"video":vld(key)}
 CSS='''
+.art figure.vf{float:none;width:100%;margin:0 0 26px;display:block}.art figure.vf video{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);display:block;background:#000}.art figure.vf figcaption{margin-top:8px;font-size:.95rem}
 .art{max-width:880px;padding-top:24px;padding-bottom:56px}.art h1{font-size:clamp(1.8rem,4.4vw,2.6rem);line-height:1.18;margin:10px 0 0}.art h2{font-size:1.4rem;line-height:1.3;margin:0 0 10px}.art h3{margin:20px 0 4px;font-size:1.08rem}.art section{padding:0;margin:38px 0 0;scroll-margin-top:90px}.art p{margin:0 0 12px}.art .lead{margin:14px 0 18px;max-width:none}
 .art .own{background:var(--tint);border-radius:var(--r);padding:14px 18px;margin:0 0 24px}.art dl{margin:14px 0 10px;display:grid;grid-template-columns:1fr;gap:2px}.art dt{font-weight:700}.art dd{margin:0 0 10px}.art .gl{font-weight:600}.art section{display:flow-root}.art figure{float:right;width:330px;margin:4px 0 14px 26px;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start}.art figure img{width:calc(50% - 5px);height:auto;border-radius:10px;border:1px solid var(--line);display:block}.art figcaption{flex-basis:100%;font-size:.86rem;color:var(--mut)}body.mr .art .own{background:#FFC72E}
 .art ul{margin:0 0 14px;padding-left:22px}.art li{margin:6px 0}.tw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}.tw table{border-collapse:collapse;width:100%;min-width:620px;font-size:.96rem;line-height:1.4}.tw th,.tw td{text-align:left;vertical-align:top;padding:10px 14px;border-top:1px solid var(--line)}.tw thead th{border-top:0}

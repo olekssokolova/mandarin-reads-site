@@ -155,3 +155,4 @@ body.mr .art h2.grp{background:#FFE08A}
 body.mr .art .gr th{background:#FFEDB8}
 .art .gr.rdgrp th,body.mr .art .gr.rdgrp th{background:#D62839;color:#fff}.art .ic{border-radius:22%;flex:none;display:block}.tw th a{display:flex;align-items:center;gap:9px}.tw td{vertical-align:middle}.tw tbody th{vertical-align:middle}.art .row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}.art .row img{border-radius:22%;display:block}
 @media(max-width:640px){.art .row{display:grid;grid-template-columns:repeat(5,1fr)}.art .row img{width:100%;height:auto}.art figure{float:none;width:100%;margin:6px 0 16px}}
+.art figure.vf{float:none;width:100%;margin:0 0 26px;display:block}.art figure.vf video{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);display:block;background:#000}.art figure.vf figcaption{margin-top:8px;font-size:.95rem}
