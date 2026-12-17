@@ -179,7 +179,7 @@ VID=dict(mr=dict(t='Top 5 apps to learn Chinese',d='Five of these apps compared 
  ck=dict(t='Топ-5 приложений для изучения китайского',d='Пять приложений из этого списка за четыре минуты: что умеют и сколько стоят.',up='2026-12-17',dur='PT3M43S',yt='',w='Смотреть на YouTube',lang='ru',ln='Русский'))
 def vid(key):
   v=VID[key]; b=f'/video/{key}/top5-apps'
-  return f'<figure class="vf"><video controls preload="none" playsinline width="1280" height="720" poster="{b}.jpg" aria-label="{e(v["t"])}"><source src="{b}.mp4" type="video/mp4"><track kind="subtitles" src="{b}.vtt" srclang="{v["lang"]}" label="{v["ln"]}"></video><figcaption>{v["t"]}. {v["d"]}'+(f' <a href="https://youtu.be/{v["yt"]}">{v["w"]}</a>' if v['yt'] else '')+'</figcaption></figure>'
+  return f'<figure class="vf" id="video" style="scroll-margin-top:90px"><video controls preload="none" playsinline width="1280" height="720" poster="{b}.jpg" aria-label="{e(v["t"])}"><source src="{b}.mp4" type="video/mp4"><track kind="subtitles" src="{b}.vtt" srclang="{v["lang"]}" label="{v["ln"]}"></video><figcaption>{v["t"]}. {v["d"]}'+(f' <a href="https://youtu.be/{v["yt"]}">{v["w"]}</a>' if v['yt'] else '')+'</figcaption></figure>'
 def vld(key):
   v=VID[key]; b=f'https://mandarinreads.com/video/{key}/top5-apps'
   return {"@type":"VideoObject","name":v['t'],"description":v['d'],"thumbnailUrl":b+'.jpg',"uploadDate":v['up']+'T10:40:00+08:00',"duration":v['dur'],"contentUrl":b+'.mp4',**({"embedUrl":f"https://www.youtube.com/embed/{v['yt']}"} if v['yt'] else {})}
