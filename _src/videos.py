@@ -37,14 +37,12 @@ TOP={'mr': ('/best-apps-to-learn-chinese.html#video', 'Top 5 apps to learn Chine
 def top(k):
   if k not in TOP: return ''
   u,t,r=TOP[k]; return f'<li class="vl"><a class="vc" href="{u}"><span class="vt"><img src="/video/{k}/top5-apps-s.jpg" width="320" height="180" alt=""></span><b>{t}</b></a><p><a href="{u}">{r}</a></p></li>'
-# firstaid03 is free in the app; the site carries episodes 1 and 2, so its link opens episode 1
-LINK={'firstaid03':'firstaid01'}
 def panel(key,ed):
   """list of videos beside the phone on the home page"""
   if key not in W: return ''
   h,p,rd,pl=W[key]; e=lambda s:html.escape(s,quote=True)
   y=YT.get(key,{}); u=lambda i:f'https://www.youtube.com/shorts/{y[i]}'
-  c=top(key)+''.join(f'<li><button type="button" class="vc" data-v="/video/{key}/{i}.mp4" data-p="/video/{key}/{i}.jpg"'+(f' data-y="{u(i)}" data-yt="{YTT[key]}"' if i in y else '')+f' aria-label="{e(pl)}: {e(t)}"><span class="vt"><img src="/video/{key}/{i}.jpg" width="360" height="640" alt=""></span><b>{e(t)}</b></button><p>HSK {ed.T[i]["level"]} · <a href="{ed.url(LINK.get(i,i))}">{rd}</a>'+(f' · <a href="{u(i)}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}">YouTube</a>' if i in y else '')+'</p></li>' for i,f,t in items(key)[13 if key in('mr','ck') else 0:]+(items(key)[:13] if key in('mr','ck') else []))
+  c=top(key)+''.join(f'<li><button type="button" class="vc" data-v="/video/{key}/{i}.mp4" data-p="/video/{key}/{i}.jpg"'+(f' data-y="{u(i)}" data-yt="{YTT[key]}"' if i in y else '')+f' aria-label="{e(pl)}: {e(t)}"><span class="vt"><img src="/video/{key}/{i}.jpg" width="360" height="640" alt=""></span><b>{e(t)}</b></button><p>HSK {ed.T[i]["level"]} · <a href="{ed.url(i)}">{rd}</a>'+(f' · <a href="{u(i)}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}">YouTube</a>' if i in y else '')+'</p></li>' for i,f,t in items(key)[13 if key in('mr','ck') else 0:]+(items(key)[:13] if key in('mr','ck') else []))
   c+=''.join(f'<li class="vl"><a class="vc" href="https://youtu.be/{v}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}"><span class="vt"><img src="/video/{key}/long{n}.jpg" width="320" height="180" loading="lazy" alt=""></span><b>{e(t)}</b></a><p>HSK {ed.T[i]["level"]} · <a href="{ed.url(i)}">{rd}</a> · <a href="https://youtu.be/{v}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}">YouTube</a></p></li>' for n,(i,v,t) in enumerate(LONG.get(key,[]),1))
   return f'<section class="vpan" id="watch" aria-label="{e(h)}"><h2>{h}</h2><ul tabindex="0">{c}</ul></section>'
 if __name__=='__main__': build()
