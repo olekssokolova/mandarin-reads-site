@@ -175,7 +175,7 @@ def size(f):
 SLUG={'The Chairman’s Bao':'chairmansbao','Du Chinese':'duchinese'}
 def icon(x,r,n): return f'<img class="ic" src="'+(f'{r}img/icon.png' if x[2]=='OWN' else f'/img/apps/{SLUG.get(x[0],x[0].lower())}-icon.webp')+f'" width="{n}" height="{n}" alt="">'
 # the top 5 video at the start of each list: files in /video, 'yt' is the YouTube id ('' until published)
-VID=dict(mr=dict(t='Top 5 apps to learn Chinese',d='Five of these apps compared in under four minutes, with prices.',up='2026-12-17',dur='PT3M47S',yt='',w='Watch on YouTube',lang='en',ln='English'),
+VID=dict(mr=dict(t='Top 5 apps to learn Chinese',d='Five of these apps compared in under four minutes, with prices.',up='2026-12-17',dur='PT3M47S',yt='GzybiFpMQX0',w='Watch on YouTube',lang='en',ln='English'),
  ck=dict(t='Топ-5 приложений для изучения китайского',d='Пять приложений из этого списка за четыре минуты: что умеют и сколько стоят.',up='2026-12-17',dur='PT3M43S',yt='',w='Смотреть на YouTube',lang='ru',ln='Русский'))
 def vid(key):
   v=VID[key]; b=f'/video/{key}/top5-apps'
