@@ -10,7 +10,7 @@ EN=dict(path='best-apps-to-learn-chinese.html',
  h1='10 best apps to learn Chinese in 2027',
  date='Updated 17 December 2026',
  lead='No single app teaches you all of Chinese. One is good at getting you started, another at reading, another at looking up the word on a menu. So this list is sorted by job. Find the thing you need now, pick that app, and add a second one later.',
- own='<b>Before you read:</b> we make one of these apps, MandarIN Reads (number 3). Nobody paid to be on this list, and there are no affiliate links. The order follows what a learner usually needs first. It is not a score.',
+ own='<b>Before you read:</b> we make one of these apps, MandarIN Reads (number 4). Nobody paid to be on this list, and there are no affiliate links. The apps are grouped by type, and their order is not a score.',
  th=('App','Best for','Free part','Price (US App Store, December 2026)'),
  forl='Good for',plus='What it does well',minus='The weak side',cost='Price',
  apps=[
@@ -87,7 +87,7 @@ RU=dict(path='prilozheniya-dlya-izucheniya-kitayskogo.html',
  h1='10 лучших приложений для изучения китайского в 2027 году',
  date='Обновлено 17 декабря 2026 года',
  lead='Одного приложения, которое научит всему китайскому, нет. Одно хорошо для старта, другое для чтения, третье выручает, когда нужно найти слово из меню. Поэтому здесь приложения разложены по задачам. И отдельно отмечено главное: где есть русский язык, а где без английского не обойтись.',
- own='<b>Сразу предупредим:</b> одно из приложений, «Читай Китай» (номер 3), сделали мы сами. За место в списке никто не платил, партнёрских ссылок здесь нет. Порядок показывает, что обычно нужно ученику сначала, а что потом. Это не оценки.',
+ own='<b>Сразу предупредим:</b> одно из приложений, «Читай Китай» (номер 4), сделали мы сами. За место в списке никто не платил, партнёрских ссылок здесь нет. Приложения сгруппированы по типам, порядок не означает оценку.',
  th=('Приложение','Для чего','Русский язык','Что бесплатно','Цена, декабрь 2026'),
  forl='Подойдёт',plus='Что хорошо',minus='Что не очень',cost='Цена',
  apps=[
@@ -161,7 +161,13 @@ RU=dict(path='prilozheniya-dlya-izucheniya-kitayskogo.html',
  end='Прочитайте первую историю',endp='Выберите свой уровень. Истории бесплатные и открываются в браузере.',foot='10 приложений для изучения китайского')
 
 PRICE={'HelloChinese': '529\xa0₽ в месяц, 2990\xa0₽ в год', 'Du Chinese': '1290\xa0₽ в месяц, 10\xa0490\xa0₽ в год', 'Читай Китай': '500\xa0₽ в месяц, 3340\xa0₽ в год', 'trainchinese': '830\xa0₽ в месяц, 4170\xa0₽ в год', 'Skritter': '899\xa0₽ в месяц, 7790\xa0₽ в год', 'ChineseSkill': '499\xa0₽ в месяц, 2490\xa0₽ в год', 'LingoDeer': '1290\xa0₽ в месяц, 7990\xa0₽ в год', 'SuperTest': '1460\xa0₽ в месяц, 6030\xa0₽ в год', 'Tandem': '999\xa0₽ в месяц, 5990\xa0₽ в год', 'Pleco': 'один раз: 2490 или 4990\xa0₽'}
+GRP={'mr':[('Courses (from zero to about HSK 3)',['HelloChinese','Duolingo','SuperChinese']),('Reader apps (HSK 1–6)',['MandarIN Reads','Du Chinese','The Chairman’s Bao']),('Dictionary',['Pleco']),('Writing and remembering characters',['Skritter','Anki']),('Talking to people (from about HSK 2)',['HelloTalk'])],
+ 'ck':[('Курсы (с нуля примерно до HSK 3)',['HelloChinese','ChineseSkill','LingoDeer']),('Приложения для чтения (HSK 1–6)',['Читай Китай','Du Chinese']),('Словари',['trainchinese','Pleco']),('Иероглифы от руки',['Skritter']),('Подготовка к экзамену HSK',['SuperTest']),('Общение с носителями (примерно с HSK 2)',['Tandem'])]}
 ART={'mr':EN,'ck':RU}
+START={}
+for k,a in ART.items():
+  d={x[0]:x for x in a['apps']}; o=[n for _,g in GRP[k] for n in g]; assert sorted(o)==sorted(d)
+  a['apps']=[d[n] for n in o]; START[k]={g[0]:t for t,g in GRP[k]}
 def size(f):
   from PIL import Image
   return Image.open('/home/claude/mandarin-reads-site'+f).size
@@ -170,7 +176,7 @@ def icon(x,r,n): return f'<img class="ic" src="'+(f'{r}img/icon.png' if x[2]=='O
 def body(key,c):
   a=ART[key]; r='/'+c['sub']; ids=[x[0].lower().replace(' ','-').replace('’','') if key=='mr' else f'app-{n}' for n,x in enumerate(a['apps'],1)]
   cols=(lambda x:(x[1],x[6],x[7])) if key=='mr' else (lambda x:(x[1],x[6],x[7],PRICE[x[0]]))
-  rows=''.join(f'<tr><th scope="row"><a href="#{i}">{icon(x,r,32)}{x[0]}</a></th>'+''.join(f'<td>{v}</td>' for v in cols(x))+'</tr>' for i,x in zip(ids,a['apps']))
+  rows=''.join((f'<tr class="gr"><th scope="colgroup" colspan="{len(cols(x))+1}">{START[key][x[0]]}</th></tr>' if x[0] in START[key] else '')+f'<tr><th scope="row"><a href="#{i}">{icon(x,r,32)}{x[0]}</a></th>'+''.join(f'<td>{v}</td>' for v in cols(x))+'</tr>' for i,x in zip(ids,a['apps']))
   top=''.join(f'<a href="#{i}" title="{e(x[0])}">'+icon(x,r,64).replace('class="ic"','').replace('alt=""',f'alt="{e(x[0])}"')+'</a>' for i,x in zip(ids,a['apps']))
   o=f'<article class="w art"><p class="crumb"><a href="{r}">{c["app"]}</a> / {a["foot"]}</p><h1>{a["h1"]}</h1><p class="small">{a["date"]}</p><div class="row">{top}</div><p class="lead">{a["lead"]}</p><p class="own">{a["own"]}</p>'
   o+='<div class="tw" tabindex="0"><table><thead><tr>'+''.join(f'<th scope="col">{t}</th>' for t in a['th'])+f'</tr></thead><tbody>{rows}</tbody></table></div>'
@@ -179,7 +185,8 @@ def body(key,c):
     fs=[f'{r}img/screen-{q}.jpg' for q in (1,2)] if own else [f'{b}-{q}.webp' for q in (1,2)]
     cp=dict(mr='Screenshots',ck='Снимки экрана')[key]; src=x[0]+('' if own else ', Google Play')
     pic='<figure>'+''.join('<img src="%s" width="%d" height="%d" loading="lazy" alt="%s">'%(f,*size(f),e(f'{x[0]}: {x[1]}')) for f in fs)+f'<figcaption>{cp}: {src}</figcaption></figure>'
-    o+=f'<section id="{i}"><h2>{icon(x,r,52)}<span>{n}. {x[0]}: {x[1]}</span></h2>{pic}<p>{a["ownt"] if own else x[2]}</p><dl><dt>{a["plus"]}</dt><dd>{x[3]}</dd><dt>{a["minus"]}</dt><dd>{x[4]}</dd><dt>{a["cost"]}</dt><dd>{x[5]}</dd></dl><p class="gl">{lk(*x[8])}</p></section>'
+    if x[0] in START[key]: o+=f'<h2 class="grp">{START[key][x[0]]}</h2>'
+    o+=f'<section id="{i}"><h3 class="an">{icon(x,r,52)}<span>{n}. {x[0]}: {x[1]}</span></h3>{pic}<p>{a["ownt"] if own else x[2]}</p><dl><dt>{a["plus"]}</dt><dd>{x[3]}</dd><dt>{a["minus"]}</dt><dd>{x[4]}</dd><dt>{a["cost"]}</dt><dd>{x[5]}</dd></dl><p class="gl">{lk(*x[8])}</p></section>'
   for h,t in a['rest']: o+=f'<section><h2>{h}</h2>{t}</section>'
   o+=f'<section class="pick"><h2>{a["end"]}</h2><p>{a["endp"]}</p><p>'+' '.join(f'<a class="btn" href="{r}hsk-{n}.html">HSK {n}</a>' for n in range(1,7))+'</p></section></article>'
   return o
@@ -190,6 +197,11 @@ CSS='''
 .art{max-width:880px;padding-top:24px;padding-bottom:56px}.art h1{font-size:clamp(1.8rem,4.4vw,2.6rem);line-height:1.18;margin:10px 0 0}.art h2{font-size:1.4rem;line-height:1.3;margin:0 0 10px}.art h3{margin:20px 0 4px;font-size:1.08rem}.art section{padding:0;margin:38px 0 0;scroll-margin-top:90px}.art p{margin:0 0 12px}.art .lead{margin:14px 0 18px;max-width:none}
 .art .own{background:var(--tint);border-radius:var(--r);padding:14px 18px;margin:0 0 24px}.art dl{margin:14px 0 10px;display:grid;grid-template-columns:1fr;gap:2px}.art dt{font-weight:700}.art dd{margin:0 0 10px}.art .gl{font-weight:600}.art section{display:flow-root}.art figure{float:right;width:330px;margin:4px 0 14px 26px;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start}.art figure img{width:calc(50% - 5px);height:auto;border-radius:10px;border:1px solid var(--line);display:block}.art figcaption{flex-basis:100%;font-size:.86rem;color:var(--mut)}body.mr .art .own{background:#FFC72E}
 .art ul{margin:0 0 14px;padding-left:22px}.art li{margin:6px 0}.tw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}.tw table{border-collapse:collapse;width:100%;min-width:620px;font-size:.96rem;line-height:1.4}.tw th,.tw td{text-align:left;vertical-align:top;padding:10px 14px;border-top:1px solid var(--line)}.tw thead th{border-top:0}
-.art .pick .btn{margin:0 6px 10px 0;padding:11px 18px}.art h2{display:flex;align-items:center;gap:12px}.art .ic{border-radius:22%;flex:none;display:block}.tw th a{display:flex;align-items:center;gap:9px}.tw td{vertical-align:middle}.tw tbody th{vertical-align:middle}.art .row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}.art .row img{border-radius:22%;display:block}
+.art .pick .btn{margin:0 6px 10px 0;padding:11px 18px}.art h2,.art h3.an{display:flex;align-items:center;gap:12px}
+.art h3.an{font-size:1.4rem;line-height:1.3;margin:0 0 10px}
+.art h2.grp{font-size:clamp(1.5rem,3.4vw,1.95rem);font-weight:800;margin:52px 0 -8px;padding:12px 18px;background:var(--tint);border-radius:var(--r)}
+body.mr .art h2.grp{background:#FFC72E}
+.art .gr th{font-weight:800;font-size:1.02rem;background:var(--tint)}
+body.mr .art .gr th{background:#FFE08A}.art .ic{border-radius:22%;flex:none;display:block}.tw th a{display:flex;align-items:center;gap:9px}.tw td{vertical-align:middle}.tw tbody th{vertical-align:middle}.art .row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}.art .row img{border-radius:22%;display:block}
 @media(max-width:640px){.art .row{display:grid;grid-template-columns:repeat(5,1fr)}.art .row img{width:100%;height:auto}.art figure{float:none;width:100%;margin:6px 0 16px}}
 '''

@@ -168,7 +168,7 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <meta property="og:url" content="{u}">
 <meta property="og:image" content="{c['base']}img/{'og.jpg?2' if key=='mr' else 'feature.png'}">{'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="MandarIN Reads: learn Chinese by reading, HSK 1 to 6">' if key=='mr' else ''}
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/site.css?v=50">
+<link rel="stylesheet" href="/site.css?v=51">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 </head>
 <body class="{key}">
@@ -181,8 +181,8 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <p class="links">{art}{yt}<a href="{c['privu']}">{c['priv']}</a><a href="/{c['sub']}website-privacy.html">{SP[key][1]}</a><a href="{c['delu']}">{c['dele']}</a><a href="mailto:{c['mail']}">{c['mail']}</a></p></div></footer>
 {tail}<div id="gloss" role="status" hidden></div>
 <script type="application/json" id="acfg">{json.dumps(dict(ed=key,key=KEY[key],lang=c['lang'],priv=c['privu'],**{'del':c['delu']},sp='/'+c['sub']+'website-privacy.html',spt=SP[key][1],play=play(c['pkg'],'account').replace('&amp;','&') if c['pkg'] else None,t=AC[key]),ensure_ascii=False).replace('<','\\u003c')}</script>
-<script src="/site.js?v=50"></script>
-<script src="/account.js?v=50"></script>
+<script src="/site.js?v=51"></script>
+<script src="/account.js?v=51"></script>
 </body>
 </html>
 '''
@@ -240,7 +240,7 @@ for key,c in S.items():
     lv=ed.lv[n]; shutil.rmtree(O/f'hsk-{n}',ignore_errors=True); (O/f'hsk-{n}').mkdir()
     pl=play(c['pkg'],f'hsk{n}') if c['pkg'] else APPLE[key]
     (H/'mandarin-reads-site/lib').mkdir(exist_ok=True); (H/f'mandarin-reads-site/lib/{key}-{n}.json').write_text(json.dumps(ed.lib(n),ensure_ascii=False,separators=(',',':')))
-    rcfg='<script type="application/json" id="rcfg">'+json.dumps(dict(lib=f'/lib/{key}-{n}.json?v=50',gate=AUD[key][:-6],k=k,hv=c.get('hv') or '',ep=U[key]['ep'],chars=c['chars'],note=c['note']),ensure_ascii=False)+'</script>'
+    rcfg='<script type="application/json" id="rcfg">'+json.dumps(dict(lib=f'/lib/{key}-{n}.json?v=51',gate=AUD[key][:-6],k=k,hv=c.get('hv') or '',ep=U[key]['ep'],chars=c['chars'],note=c['note']),ensure_ascii=False)+'</script>'
     for q,i in enumerate(lv['seq']):
       t=ed.text(i); first=q==0; tt2=short(t['title_'+k]); p=ed.path(i); u_=U[key]
       hd,h2=('h1','h2') if first else ('p','h1')
