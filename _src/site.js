@@ -26,6 +26,9 @@ document.documentElement.classList.add('js');
       d.addEventListener('click',function(q){if(q.target===d)d.close()});d.addEventListener('close',function(){var o=d.querySelector('video');if(o){o.pause();o.remove()}o=d.querySelector('.yl');if(o)o.remove()})}
     v.src=b.dataset.v;v.poster=b.dataset.p;v.controls=true;v.playsInline=true;v.setAttribute('aria-label',b.getAttribute('aria-label'));d.append(v);if(b.dataset.y){x=D.createElement('a');x.className='yl';x.href=b.dataset.y;x.target='_blank';x.rel='noopener';x.textContent=b.dataset.yt;x.onclick=function(){v.pause()};d.append(x)}d.showModal();x=v.play();if(x)x.catch(function(){});
   });
+  /* entries with a release time: shown from that minute on */
+  function due(){D.querySelectorAll('[data-d]').forEach(function(x){if(Date.now()>=Date.parse(x.dataset.d)){x.hidden=false;x.removeAttribute('data-d')}})}
+  due();
   if(!$('bar'))return;
 
   /* ---------- reader ---------- */
@@ -45,7 +48,7 @@ document.documentElement.classList.add('js');
   }
   function fmt(s){s=Math.floor(s||0);return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
   function init(){
-    art=$('reader');ws=art.querySelectorAll('.zh ruby');st=art.dataset.w.split(',').map(Number);end=+art.dataset.e;k=1;cur=-1;
+    due();art=$('reader');ws=art.querySelectorAll('.zh ruby');st=art.dataset.w.split(',').map(Number);end=+art.dataset.e;k=1;cur=-1;
     A.pause();loaded='';bar.querySelector('.er').hidden=true;$('tm').textContent=fmt(end/100);bar.querySelector('.pg i').style.width=0;ticks();view();
   }
   /* some recordings were slowed after the word times were made: stretch the times to fit */

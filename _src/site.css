@@ -142,3 +142,5 @@ a.vc{text-decoration:none}a.vc:hover b{text-decoration:underline}.vl .vt img{mar
 
 .hero h1 .bn{display:block;font-size:.62em;line-height:1.25;color:var(--acc);margin-bottom:.15em}
 @media(max-width:820px){.vpan li{flex-basis:322px}}
+
+.wv{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:14px 0 4px}.wv[hidden],.vpan li[hidden]{display:none}.wv .vc{width:auto;min-height:0;align-items:center;gap:12px;padding:6px 16px 6px 6px;border:1px solid var(--line);border-radius:14px;background:var(--tint)!important;font-size:1rem;font-weight:700}.wv img{width:44px;height:58px;object-fit:cover;border-radius:9px;display:block}.wv a{font-weight:600}

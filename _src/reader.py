@@ -1,5 +1,6 @@
 """Story reader pages: 5 free stories on top, series down the side, audio bar."""
 import json,re,hashlib,subprocess,html
+from videos import watch
 from pathlib import Path
 esc=lambda s:html.escape(s,quote=True)
 H=Path('/home/claude'); SITE=H/'mandarin-reads-site'
@@ -77,7 +78,7 @@ class Ed:
       sid=s.T[i]['series']; par=f'<p class="ser">{esc(next(x for x in s.order if x["id"]==sid)["title_zh"])} · {u["ep"].format(s.T[i]["episode"])}</p>'
     nav=(f'<a rel="prev" href="{s.url(seq[p-1])}">← {u["prev"]}</a>' if p else '<span></span>')+(f'<a rel="next" href="{s.url(seq[p+1])}">{u["next"]} →</a>' if p<len(seq)-1 else '<span></span>')
     nt=t.get('note_'+k); nt=f'<aside><h3>{c["note"]}</h3><p>{esc(nt)}</p></aside>' if nt else ''
-    return f'''<article id="reader" data-id="{i}" data-a="{AUD[s.key]}{key}.m4a" data-e="{end}" data-w="{','.join(map(str,st))}"><img class="cover" src="{s.img(i)}.webp" width="1000" height="433" alt="">{par}<{h} class="tt" lang="zh-Hans">{esc(t['title_zh'])}</{h}><p class="sub">{esc(short(t['title_'+k]))} · {nn} {c['chars']}</p>
+    return f'''<article id="reader" data-id="{i}" data-a="{AUD[s.key]}{key}.m4a" data-e="{end}" data-w="{','.join(map(str,st))}"><img class="cover" src="{s.img(i)}.webp" width="1000" height="433" alt="">{par}<{h} class="tt" lang="zh-Hans">{esc(t['title_zh'])}</{h}><p class="sub">{esc(short(t['title_'+k]))} · {nn} {c['chars']}</p>{watch(s.key,i)}
 '''+''.join(f'<div class="s"><p class="zh" lang="zh-Hans">{words(x,c)}</p><p class="en">{esc(x[k])}</p></div>' for x in t['sentences'])+f'''{nt}<p class="done"><button type="button" id="mark" aria-pressed="false" data-a="{u['mark']}" data-b="{u['marked']}">{u['mark']}</button></p><nav class="pn">{nav}</nav></article>'''
   def bar(s,i):
     u=U[s.key]; t=s.T[i]
