@@ -176,7 +176,7 @@ SLUG={'The Chairman’s Bao':'chairmansbao','Du Chinese':'duchinese'}
 def icon(x,r,n): return f'<img class="ic" src="'+(f'{r}img/icon.png' if x[2]=='OWN' else f'/img/apps/{SLUG.get(x[0],x[0].lower())}-icon.webp')+f'" width="{n}" height="{n}" alt="">'
 # the top 5 video at the start of each list: files in /video, 'yt' is the YouTube id ('' until published)
 VID=dict(mr=dict(t='Top 5 apps to learn Chinese',d='Five of these apps compared in under four minutes, with prices.',up='2026-12-17',dur='PT3M47S',yt='GzybiFpMQX0',w='Watch on YouTube',lang='en',ln='English'),
- ck=dict(t='Топ-5 приложений для изучения китайского',d='Пять приложений из этого списка за четыре минуты: что умеют и сколько стоят.',up='2026-12-17',dur='PT3M43S',yt='',w='Смотреть на YouTube',lang='ru',ln='Русский'))
+ ck=dict(t='Топ-5 приложений для изучения китайского',d='Пять приложений из этого списка за четыре минуты: что умеют и сколько стоят.',up='2026-12-17',dur='PT3M43S',yt='ETfn0UqfQSI',w='Смотреть на YouTube',lang='ru',ln='Русский'))
 def vid(key):
   v=VID[key]; b=f'/video/{key}/top5-apps'
   return f'<figure class="vf" id="video" style="scroll-margin-top:90px"><video controls preload="none" playsinline width="1280" height="720" poster="{b}.jpg" aria-label="{e(v["t"])}"><source src="{b}.mp4" type="video/mp4"><track kind="subtitles" src="{b}.vtt" srclang="{v["lang"]}" label="{v["ln"]}"></video><figcaption>{v["t"]}. {v["d"]}'+(f' <a href="https://youtu.be/{v["yt"]}">{v["w"]}</a>' if v['yt'] else '')+'</figcaption></figure>'
