@@ -28,7 +28,7 @@ EN=dict(path='best-apps-to-learn-chinese.html',
   [('Website','https://www.duchinese.net'),('Google Play',G+'org.sinamon.duchinese'),('App Store','https://apps.apple.com/us/app/id1052961520')]),
  ('MandarIN Reads','graded stories in series','OWN',
   'A free part at every level: more than 170 texts, including the first two episodes of every series.',
-  'A young app with almost no ratings yet. It will not teach you to speak or write by hand.',
+  'It focuses on reading and listening. For speaking or writing by hand, add another app.',
   'Free texts. $5.99 a month or $39.99 a year.','170+ texts','$5.99 a month, $39.99 a year',
   [('Read in your browser','/'),('Google Play',G+'com.mandarinreads.app&referrer=utm_source%3Dwebsite%26utm_medium%3Dtop10'),('App Store','https://apps.apple.com/us/app/mandarin-reads/id6840886096')]),
  ('Pleco','looking up any word',
@@ -105,7 +105,7 @@ RU=dict(path='prilozheniya-dlya-izucheniya-kitayskogo.html',
   [('Сайт','https://www.duchinese.net'),('Google Play',G+'org.sinamon.duchinese'),('App Store','https://apps.apple.com/ru/app/id1052961520')]),
  ('Читай Китай','истории с переводом на русский','OWN',
   'Весь перевод на русском. Больше 170 текстов бесплатны, в том числе две первые истории каждой серии.',
-  'Приложение молодое, оценок в магазине пока нет. Говорить и писать от руки оно не учит.',
+  'Оно для чтения и аудирования. Для разговора и письма от руки добавьте другое приложение.',
   'Есть бесплатные тексты. Подписка стоит 500 ₽ в месяц или 3340 ₽ в год.','Есть','Больше 170 текстов',
   [('Читать в браузере','/ru/'),('Google Play',G+'com.chitaykitay.chitay_kitay&referrer=utm_source%3Dwebsite%26utm_medium%3Dtop10')]),
  ('trainchinese','китайско-русский словарь',
@@ -165,6 +165,7 @@ GRP={'mr':[('Courses (from zero to about HSK 3)',['HelloChinese','Duolingo','Sup
  'ck':[('Курсы (с нуля примерно до HSK 3)',['HelloChinese','ChineseSkill','LingoDeer']),('Приложения для чтения (HSK 1–6)',['Читай Китай','Du Chinese']),('Словари',['trainchinese','Pleco']),('Иероглифы от руки',['Skritter']),('Подготовка к экзамену HSK',['SuperTest']),('Общение с носителями (примерно с HSK 2)',['Tandem'])]}
 ART={'mr':EN,'ck':RU}
 START={}
+RD=lambda t:' rdgrp' if t.startswith(('Reader','Приложения для чтения')) else ''
 for k,a in ART.items():
   d={x[0]:x for x in a['apps']}; o=[n for _,g in GRP[k] for n in g]; assert sorted(o)==sorted(d)
   a['apps']=[d[n] for n in o]; START[k]={g[0]:t for t,g in GRP[k]}
@@ -176,7 +177,7 @@ def icon(x,r,n): return f'<img class="ic" src="'+(f'{r}img/icon.png' if x[2]=='O
 def body(key,c):
   a=ART[key]; r='/'+c['sub']; ids=[x[0].lower().replace(' ','-').replace('’','') if key=='mr' else f'app-{n}' for n,x in enumerate(a['apps'],1)]
   cols=(lambda x:(x[1],x[6],x[7])) if key=='mr' else (lambda x:(x[1],x[6],x[7],PRICE[x[0]]))
-  rows=''.join((f'<tr class="gr"><th scope="colgroup" colspan="{len(cols(x))+1}">{START[key][x[0]]}</th></tr>' if x[0] in START[key] else '')+f'<tr><th scope="row"><a href="#{i}">{icon(x,r,32)}{x[0]}</a></th>'+''.join(f'<td>{v}</td>' for v in cols(x))+'</tr>' for i,x in zip(ids,a['apps']))
+  rows=''.join((f'<tr class="gr{RD(START[key][x[0]])}"><th scope="colgroup" colspan="{len(cols(x))+1}">{START[key][x[0]]}</th></tr>' if x[0] in START[key] else '')+f'<tr><th scope="row"><a href="#{i}">{icon(x,r,32)}{x[0]}</a></th>'+''.join(f'<td>{v}</td>' for v in cols(x))+'</tr>' for i,x in zip(ids,a['apps']))
   top=''.join(f'<a href="#{i}" title="{e(x[0])}">'+icon(x,r,64).replace('class="ic"','').replace('alt=""',f'alt="{e(x[0])}"')+'</a>' for i,x in zip(ids,a['apps']))
   o=f'<article class="w art"><p class="crumb"><a href="{r}">{c["app"]}</a> / {a["foot"]}</p><h1>{a["h1"]}</h1><p class="small">{a["date"]}</p><div class="row">{top}</div><p class="lead">{a["lead"]}</p><p class="own">{a["own"]}</p>'
   o+='<div class="tw" tabindex="0"><table><thead><tr>'+''.join(f'<th scope="col">{t}</th>' for t in a['th'])+f'</tr></thead><tbody>{rows}</tbody></table></div>'
@@ -185,7 +186,7 @@ def body(key,c):
     fs=[f'{r}img/screen-{q}.jpg' for q in (1,2)] if own else [f'{b}-{q}.webp' for q in (1,2)]
     cp=dict(mr='Screenshots',ck='Снимки экрана')[key]; src=x[0]+('' if own else ', Google Play')
     pic='<figure>'+''.join('<img src="%s" width="%d" height="%d" loading="lazy" alt="%s">'%(f,*size(f),e(f'{x[0]}: {x[1]}')) for f in fs)+f'<figcaption>{cp}: {src}</figcaption></figure>'
-    if x[0] in START[key]: o+=f'<h2 class="grp">{START[key][x[0]]}</h2>'
+    if x[0] in START[key]: o+=f'<h2 class="grp{RD(START[key][x[0]])}">{START[key][x[0]]}</h2>'
     o+=f'<section id="{i}"><h3 class="an">{icon(x,r,52)}<span>{n}. {x[0]}: {x[1]}</span></h3>{pic}<p>{a["ownt"] if own else x[2]}</p><dl><dt>{a["plus"]}</dt><dd>{x[3]}</dd><dt>{a["minus"]}</dt><dd>{x[4]}</dd><dt>{a["cost"]}</dt><dd>{x[5]}</dd></dl><p class="gl">{lk(*x[8])}</p></section>'
   for h,t in a['rest']: o+=f'<section><h2>{h}</h2>{t}</section>'
   o+=f'<section class="pick"><h2>{a["end"]}</h2><p>{a["endp"]}</p><p>'+' '.join(f'<a class="btn" href="{r}hsk-{n}.html">HSK {n}</a>' for n in range(1,7))+'</p></section></article>'
@@ -200,8 +201,10 @@ CSS='''
 .art .pick .btn{margin:0 6px 10px 0;padding:11px 18px}.art h2,.art h3.an{display:flex;align-items:center;gap:12px}
 .art h3.an{font-size:1.4rem;line-height:1.3;margin:0 0 10px}
 .art h2.grp{font-size:clamp(1.5rem,3.4vw,1.95rem);font-weight:800;margin:52px 0 -8px;padding:12px 18px;background:var(--tint);border-radius:var(--r)}
-body.mr .art h2.grp{background:#FFC72E}
+body.mr .art h2.grp{background:#FFE08A}
+.art h2.grp.rd,body.mr .art h2.grp.rdgrp{background:#FF8FBF}
 .art .gr th{font-weight:800;font-size:1.02rem;background:var(--tint)}
-body.mr .art .gr th{background:#FFE08A}.art .ic{border-radius:22%;flex:none;display:block}.tw th a{display:flex;align-items:center;gap:9px}.tw td{vertical-align:middle}.tw tbody th{vertical-align:middle}.art .row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}.art .row img{border-radius:22%;display:block}
+body.mr .art .gr th{background:#FFEDB8}
+.art .gr.rdgrp th,body.mr .art .gr.rdgrp th{background:#FFB3D3}.art .ic{border-radius:22%;flex:none;display:block}.tw th a{display:flex;align-items:center;gap:9px}.tw td{vertical-align:middle}.tw tbody th{vertical-align:middle}.art .row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}.art .row img{border-radius:22%;display:block}
 @media(max-width:640px){.art .row{display:grid;grid-template-columns:repeat(5,1fr)}.art .row img{width:100%;height:auto}.art figure{float:none;width:100%;margin:6px 0 16px}}
 '''
