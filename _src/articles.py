@@ -11,7 +11,7 @@ EN=dict(path='best-apps-to-learn-chinese.html',
  date='Updated 17 December 2026',
  lead='No single app teaches you all of Chinese. One is good at getting you started, another at reading, another at looking up the word on a menu. So this list is sorted by job. Find the thing you need now, pick that app, and add a second one later.',
  own='<b>Before you read:</b> we make one of these apps, MandarIN Reads (number 3). Nobody paid to be on this list, and there are no affiliate links. The order follows what a learner usually needs first. It is not a score.',
- th=('App','Best for','Free part','Paid plans (US App Store)'),
+ th=('App','Best for','Free part','Price (US App Store, December 2026)'),
  forl='Good for',plus='What it does well',minus='The weak side',cost='Price',
  apps=[
  ('HelloChinese','a full course from zero',
@@ -27,7 +27,7 @@ EN=dict(path='best-apps-to-learn-chinese.html',
   'Free selection. $14.99 a month, $79.99 for six months or $119.99 a year.','A selection of stories','$14.99 a month, $119.99 a year',
   [('Website','https://www.duchinese.net'),('Google Play',G+'org.sinamon.duchinese'),('App Store','https://apps.apple.com/us/app/id1052961520')]),
  ('MandarIN Reads','stories in series, with plenty to read for free','OWN',
-  'Nearly 2,000 texts for HSK 1 to 6, and 70 series. More than 170 texts are free: at least five at every HSK level and the first two episodes of every series.',
+  'It has the lowest subscription price on this list, both monthly and yearly. The library grows fast: it doubled between mid-October and mid-December 2026, from 957 to more than 1,900 texts in 70 series. More than 170 texts are free: at least five at every HSK level and the first two episodes of every series.',
   'It is a young app with almost no ratings yet. It trains reading and listening, so it will not teach you to speak or write by hand.',
   'Free texts with no time limit. $5.99 a month or $39.99 a year.','170+ texts','$5.99 a month, $39.99 a year',
   [('Read in your browser','/'),('Google Play',G+'com.mandarinreads.app&referrer=utm_source%3Dwebsite%26utm_medium%3Dtop10'),('App Store','https://apps.apple.com/us/app/mandarin-reads/id6840886096')]),
@@ -88,7 +88,7 @@ RU=dict(path='prilozheniya-dlya-izucheniya-kitayskogo.html',
  date='Обновлено 17 декабря 2026 года',
  lead='Одного приложения, которое научит всему китайскому, нет. Одно хорошо для старта, другое для чтения, третье выручает, когда нужно найти слово из меню. Поэтому здесь приложения разложены по задачам. И отдельно отмечено главное: где есть русский язык, а где без английского не обойтись.',
  own='<b>Сразу предупредим:</b> одно из приложений, «Читай Китай» (номер 3), сделали мы сами. За место в списке никто не платил, партнёрских ссылок здесь нет. Порядок показывает, что обычно нужно ученику сначала, а что потом. Это не оценки.',
- th=('Приложение','Для чего','Русский язык','Что бесплатно'),
+ th=('Приложение','Для чего','Русский язык','Что бесплатно','Цена, декабрь 2026'),
  forl='Подойдёт',plus='Что хорошо',minus='Что не очень',cost='Цена',
  apps=[
  ('HelloChinese','курс с нуля',
@@ -104,7 +104,7 @@ RU=dict(path='prilozheniya-dlya-izucheniya-kitayskogo.html',
   'В российском App Store подписки стоят 1290, 6990 и 10 490 ₽: за месяц, полгода и год.','Нет','Подборка рассказов',
   [('Сайт','https://www.duchinese.net'),('Google Play',G+'org.sinamon.duchinese'),('App Store','https://apps.apple.com/ru/app/id1052961520')]),
  ('Читай Китай','истории с переводом на русский','OWN',
-  'Почти 1900 текстов от HSK 1 до HSK 6 и 70 серий. Больше 170 текстов бесплатны: не меньше пяти на каждом уровне и две первые истории каждой серии.',
+  'Библиотека быстро растёт: с середины октября до середины декабря 2026 года она выросла вдвое, с 957 текстов почти до 1900. Подписка примерно втрое дешевле, чем у Du Chinese. Больше 170 текстов бесплатны: не меньше пяти на каждом уровне и две первые истории каждой серии.',
   'Приложение молодое, оценок в магазине пока нет. Сейчас оно есть только для Android, версия для iPhone готовится. Говорить и писать от руки оно не учит.',
   'Бесплатные тексты без ограничения по времени. Подписка стоит примерно 515 ₽ в месяц или 3460 ₽ в год. Это пересчёт с другой валюты, точную цену покажет приложение.','Есть, весь перевод на русском','Больше 170 текстов',
   [('Читать в браузере','/ru/'),('Google Play',G+'com.chitaykitay.chitay_kitay&referrer=utm_source%3Dwebsite%26utm_medium%3Dtop10')]),
@@ -160,6 +160,7 @@ RU=dict(path='prilozheniya-dlya-izucheniya-kitayskogo.html',
  ('Вопросы','<h3>Какое приложение для китайского самое хорошее из бесплатных?</h3><p>Для словаря trainchinese, для первых уроков HelloChinese. Для чтения в «Читай Китай» открыто больше 170 текстов, а часть историй можно читать <a href="/ru/">прямо на сайте</a>.</p><h3>Можно ли выучить китайский только по приложениям?</h3><p>Научиться читать, многое понимать и поддерживать простой разговор можно. Чтобы говорить свободно, нужны живые собеседники.</p><h3>Учить иероглифы или хватит пиньиня?</h3><p>Пиньинь помогает с произношением, но меню, сообщения и вывески в Китае написаны иероглифами. Учите и то и другое с самого начала. Короткие истории здесь помогают: одни и те же иероглифы встречаются снова и снова.</p>')],
  end='Прочитайте первую историю',endp='Выберите свой уровень. Истории бесплатные и открываются в браузере.',foot='10 приложений для изучения китайского')
 
+PRICE={'HelloChinese': '529\xa0₽ в месяц, 2990\xa0₽ в год', 'Du Chinese': '1290\xa0₽ в месяц, 10\xa0490\xa0₽ в год', 'Читай Китай': 'около 515\xa0₽ в месяц, 3460\xa0₽ в год', 'trainchinese': '$9,99 в месяц, $49,99 в год', 'Skritter': '899–1290\xa0₽ в месяц, 7790–9990\xa0₽ в год', 'ChineseSkill': '499\xa0₽ в месяц, 2490\xa0₽ в год', 'LingoDeer': '1290\xa0₽ в месяц, 7990\xa0₽ в год', 'SuperTest': '118 юаней в месяц', 'Tandem': '5990\xa0₽ в год', 'Pleco': 'один раз: 2490 или 4990\xa0₽'}
 ART={'mr':EN,'ck':RU}
 def size(f):
   from PIL import Image
@@ -168,7 +169,7 @@ SLUG={'The Chairman’s Bao':'chairmansbao','Du Chinese':'duchinese'}
 def icon(x,r,n): return f'<img class="ic" src="'+(f'{r}img/icon.png' if x[2]=='OWN' else f'/img/apps/{SLUG.get(x[0],x[0].lower())}-icon.webp')+f'" width="{n}" height="{n}" alt="">'
 def body(key,c):
   a=ART[key]; r='/'+c['sub']; ids=[x[0].lower().replace(' ','-').replace('’','') if key=='mr' else f'app-{n}' for n,x in enumerate(a['apps'],1)]
-  cols=(lambda x:(x[1],x[6],x[7])) if key=='mr' else (lambda x:(x[1],x[6],x[7]))
+  cols=(lambda x:(x[1],x[6],x[7])) if key=='mr' else (lambda x:(x[1],x[6],x[7],PRICE[x[0]]))
   rows=''.join(f'<tr><th scope="row"><a href="#{i}">{icon(x,r,32)}{x[0]}</a></th>'+''.join(f'<td>{v}</td>' for v in cols(x))+'</tr>' for i,x in zip(ids,a['apps']))
   top=''.join(f'<a href="#{i}" title="{e(x[0])}">'+icon(x,r,64).replace('class="ic"','').replace('alt=""',f'alt="{e(x[0])}"')+'</a>' for i,x in zip(ids,a['apps']))
   o=f'<article class="w art"><p class="crumb"><a href="{r}">{c["app"]}</a> / {a["foot"]}</p><h1>{a["h1"]}</h1><p class="small">{a["date"]}</p><div class="row">{top}</div><p class="lead">{a["lead"]}</p><p class="own">{a["own"]}</p>'
