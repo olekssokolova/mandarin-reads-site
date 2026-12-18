@@ -22,6 +22,18 @@ def due(i):
   if i not in DUE or datetime.fromisoformat(DUE[i])<=datetime.now(timezone.utc): return ''
   return f' hidden data-d="{DUE[i]}"'
 YTT=dict(mr='Watch on YouTube',ck='Смотреть на YouTube',vi='Xem trên YouTube',ko='YouTube에서 보기')
+# batch 5 (Shorts 44-63 and the full-length story videos): ids, release times, titles
+B5=json.load(open('/home/claude/sites/_b5.json')) if Path('/home/claude/sites/_b5.json').exists() else None
+if B5:
+  MR+=B5['order'];CK+=B5['order']
+  for k in('mr','ck'):
+    TT[k].update(B5['tt'][k]);YT[k].update(B5['yt'][k]);LONG[k]+=[tuple(x) for x in B5['long'][k]]
+  DUE.update({i:t+':00+08:00' for i,t in B5['due'].items()})
+LDUE={v:t+':00+08:00' for k in(B5['ldue'] if B5 else {}) for v,t in [(k,B5['ldue'][k])]} if B5 else {}
+def ldue(v):
+  if v not in LDUE or datetime.fromisoformat(LDUE[v])<=datetime.now(timezone.utc): return ''
+  return f' hidden data-d="{LDUE[v]}"'
+def surl(ed,i): return ed.url(i) if i in ed.ids else '/'+ed.c['sub']+f"hsk-{ed.T[i]['level']}.html"
 def items(key):
   if key in('vi','ko'):
     return [(i,None,dict(vi='Muối hay đường?',ko='소금? 설탕?')[key] if i=='cooking' else json.load(open(f'/home/claude/short/{key}/{i}.json'))['hook']) for i in dict(vi=VI,ko=KO)[key]]
@@ -51,8 +63,9 @@ def panel(key,ed):
   h,p,rd,pl=W[key]; e=lambda s:html.escape(s,quote=True)
   y=YT.get(key,{}); u=lambda i:f'https://www.youtube.com/shorts/{y[i]}'
   c=top(key)+''.join(f'<li{due(i) if key in ("mr","ck") else ""}><button type="button" class="vc" data-v="/video/{key}/{i}.mp4" data-p="/video/{key}/{i}.jpg"'+(f' data-y="{u(i)}" data-yt="{YTT[key]}"' if i in y else '')+f' aria-label="{e(pl)}: {e(t)}"><span class="vt"><img src="/video/{key}/{i}.jpg" width="360" height="640" alt=""></span><b>{e(t)}</b></button><p>HSK {ed.T[i]["level"]} · <a href="{ed.url(i)}">{rd}</a>'+(f' · <a href="{u(i)}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}">YouTube</a>' if i in y else '')+'</p></li>' for i,f,t in (items(key)[:22:-1]+items(key)[13:23]+items(key)[:13] if key in('mr','ck') else items(key)))
-  c+=''.join(f'<li class="vl"><a class="vc" href="https://youtu.be/{v}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}"><span class="vt"><img src="/video/{key}/long{n}.jpg" width="320" height="180" loading="lazy" alt=""></span><b>{e(t)}</b></a><p>HSK {ed.T[i]["level"]} · <a href="{ed.url(i)}">{rd}</a> · <a href="https://youtu.be/{v}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}">YouTube</a></p></li>' for n,(i,v,t) in enumerate(LONG.get(key,[]),1))
+  c+=''.join(f'<li class="vl"{ldue(v)}><a class="vc" href="https://youtu.be/{v}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}"><span class="vt"><img src="/video/{key}/long{n}.jpg" width="320" height="180" loading="lazy" alt=""></span><b>{e(t)}</b></a><p>HSK {ed.T[i]["level"]} · <a href="{surl(ed,i)}">{rd}</a> · <a href="https://youtu.be/{v}" target="_blank" rel="noopener" aria-label="{YTT[key]}: {e(t)}">YouTube</a></p></li>' for n,(i,v,t) in enumerate(LONG.get(key,[]),1))
   return f'<section class="vpan" id="watch" aria-label="{e(h)}"><h2>{h}</h2><ul tabindex="0">{c}</ul></section>'
+LW=dict(mr='Full video with key words',ck='Полное видео с ключевыми словами',vi='Video đầy đủ',ko='전체 영상')
 WA=dict(mr='Watch the one-minute video',ck='Видео за минуту',vi='Xem video một phút',ko='1분 영상 보기')
 _IT={}
 def watch(key,i):
@@ -60,5 +73,5 @@ def watch(key,i):
   if key not in _IT: _IT[key]={x[0]:x[2] for x in items(key)}
   if i not in _IT[key]: return ''
   e=lambda s:html.escape(s,quote=True); t=_IT[key][i]; v=YT.get(key,{}).get(i); y=f'https://www.youtube.com/shorts/{v}'
-  return f'<p class="wv"{due(i) if key in ("mr","ck") else ""}><button type="button" class="vc" data-v="/video/{key}/{i}.mp4" data-p="/video/{key}/{i}.jpg"'+(f' data-y="{y}" data-yt="{YTT[key]}"' if v else '')+f' aria-label="{W[key][3]}: {e(t)}"><img src="/video/{key}/{i}.jpg" width="360" height="640" loading="lazy" alt=""><span>▶ {WA[key]}</span></button>'+(f'<a href="{y}" target="_blank" rel="noopener">YouTube</a>' if v else '')+'</p>'
+  return f'<p class="wv"{due(i) if key in ("mr","ck") else ""}><button type="button" class="vc" data-v="/video/{key}/{i}.mp4" data-p="/video/{key}/{i}.jpg"'+(f' data-y="{y}" data-yt="{YTT[key]}"' if v else '')+f' aria-label="{W[key][3]}: {e(t)}"><img src="/video/{key}/{i}.jpg" width="360" height="640" loading="lazy" alt=""><span>▶ {WA[key]}</span></button>'+(f'<a href="{y}" target="_blank" rel="noopener">YouTube</a>' if v else '')+''.join(f'<a href="https://youtu.be/{lv}" target="_blank" rel="noopener"{ldue(lv)}>{LW[key]}</a>' for li,lv,lt in LONG.get(key,[]) if li==i or (B5 and i in B5['lin'].get(lv,[])))+'</p>'
 if __name__=='__main__': build()

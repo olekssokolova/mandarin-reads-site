@@ -14,7 +14,9 @@ _h=lambda p:hashlib.md5(p.read_bytes()).hexdigest()
 def short(t): # episode title without "Series (n/m): "
   m=re.match(r'^.*?\(\d+/\d+\)\s*[:：]\s*(.+)$',t); return m.group(1) if m else t
 # free episodes after the second one that also get a page (they have a video): edition -> series -> episodes
-MOREP={'mr':{'firstaid':(3,4,5)},'ck':{'firstaid':(3,4,5)}}
+MOREP={'mr':{'firstaid':(3,4,5),'artfamily':(3,4,5)},'ck':{'firstaid':(3,4,5),'artfamily':(3,4,5)}}
+# free standalone stories beyond the top five that also get a page (they have a video)
+MORES={'mr':{3:['driving']}}
 class Ed:
   def fe(s,sid): return (1,2)+MOREP.get(s.key,{}).get(sid,())
   def __init__(s,key,c):
@@ -31,7 +33,7 @@ class Ed:
       top=one[:5]
       for x in ser:
         if len(top)<5: top.append(s.eps[x['id']][1]['id'])
-      seq=top+[s.eps[x['id']][e]['id'] for x in ser for e in s.fe(x['id'])]; seq=list(dict.fromkeys(seq))
+      seq=top+[s.eps[x['id']][e]['id'] for x in ser for e in s.fe(x['id'])]+MORES.get(key,{}).get(n,[]); seq=list(dict.fromkeys(seq))
       for i in seq: assert s.T[i]['free'] and s.T[i]['level']==n,(key,i)
       s.lv[n]=dict(top=top,ser=ser,seq=seq)
     s.ids={i for v in s.lv.values() for i in v['seq']}
