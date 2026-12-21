@@ -264,3 +264,6 @@ for i in sorted({i for c in S.values() for i in c['strip']+c['grid']}):
 (O/'site.css').write_text(CSS); (O/'site.js').write_text(JS); (O/'account.js').write_text(open('account.js').read())
 us=[c['base'] for c in S.values()]+PAGES
 (O/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>2026-12-17</lastmod></url>\n' for u in us)+'</urlset>\n')
+
+# Audio lessons (audio-lessons.html, home section, menu link): added to the finished pages.
+import lessons; lessons.build(json.load(open(H/'mandarin-reads/assets/content/lessons.json'))['lessons'])
