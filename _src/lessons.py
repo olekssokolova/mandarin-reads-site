@@ -20,8 +20,8 @@ CSS_V = '56'
 esc = lambda s: html.escape(s, quote=True)
 HP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h4v-8H5v-1a7 7 0 0 1 14 0v1h-4v8h4a2 2 0 0 0 2-2v-7a9 9 0 0 0-9-9z"/></svg>'
 
-TITLE = 'Free Chinese audio lessons for HSK 3 and 4: learn Mandarin on the go | MandarIN Reads'
-DESC = ('Free Chinese audio lessons built on short HSK 3 and HSK 4 stories. Two hosts go through the key words, every sentence '
+TITLE = 'Free Chinese audio lessons for HSK 3 to 5: learn Mandarin on the go | MandarIN Reads'
+DESC = ('Free Chinese audio lessons built on short HSK 3, HSK 4 and HSK 5 stories. Two hosts go through the key words, every sentence '
         'and one grammar point. Listen online, no sign-up needed.')
 
 
@@ -73,7 +73,7 @@ def build(lessons):
     get = f'<div class="get"><a class="btn" href="{PLAY}">Get it on Google Play</a><a class="btn" href="{IOS}">Get it on the App Store</a></div>'
     body = f'''<section class="alh"><div class="w"><p class="crumb"><a href="/">MandarIN Reads</a> / Audio lessons</p><h1>{HP}Chinese audio lessons</h1>
 <p class="lead">Learn on the go. Xiaoyu from Chengdu and Ethan from Toronto take one short story at a time: first the key words, then every sentence, one grammar point and a quick review. You hear the whole story twice.</p>
-<p class="small">{n} lessons for HSK 3 and HSK 4, free to listen to. More are on the way.</p></div></section>
+<p class="small">{n} lessons for HSK 3, HSK 4 and HSK 5, free to listen to. More are on the way.</p></div></section>
 <section class="als"><div class="w"><ol class="all">{''.join(card(l) for l in lessons)}</ol></div></section>
 <section class="tint"><div class="w"><h2>Take the lessons with you</h2><p class="read">From version 1.0.6 of the MandarIN Reads app, each lesson sits next to its story, with pinyin, word meanings and translation. You can save a lesson for offline and keep listening with your phone locked.</p>{get}
 <p class="small">Music: “Imperial China Cinematic” by Shane Ivers, <a href="https://www.silvermansound.com">silvermansound.com</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, shortened. The hosts’ voices are computer-generated.</p></div></section>'''
