@@ -166,7 +166,7 @@ def page(c,path,title,desc,body,ld,alts=None,tail=''):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{u}">
-<meta property="og:image" content="{c['base']}img/{'og.jpg?3' if key=='mr' else 'feature.png'}">{'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="MandarIN Reads: learn Chinese by reading, HSK 1 to 6">' if key=='mr' else ''}
+<meta property="og:image" content="{c['base']}img/{'og.jpg?4' if key=='mr' else 'feature.png'}">{'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="MandarIN Reads: learn Chinese by reading, HSK 1 to 6">' if key=='mr' else ''}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/site.css?v=55">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
