@@ -10,13 +10,13 @@ import re
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parents[1]
-CSS_V, JS_V = '57', '56'
+CSS_V, JS_V = '58', '56'
 SHOWS = {
     'mr': dict(id='6i1E32YKoNFbkqdgUf1OBL', live=True, pkg='com.mandarinreads.app', icon='/img/icon.png', btn='Listen on Spotify',
                h='Audio lessons on Spotify', p='Tap to open the player here', players=('index.html', 'audio-lessons.html'), privacy='website-privacy.html', date='23.12.2026',
                priv=('Spotify player', 'If you tap the Spotify player on our pages, it is loaded from Spotify, which then receives your IP address and may set its own cookies. Nothing is loaded from Spotify before you tap.'), before='Who runs the servers'),
     'ck': dict(id='12G7rwsWzr07n6qSK34ioj', live=True, pkg='com.chitaykitay.chitay_kitay', icon='/ru/img/icon.png', btn='Слушать в Spotify',
-               h='Аудиоуроки в Spotify', p='Нажмите, чтобы открыть плеер здесь', players=('ru/index.html',), privacy='ru/website-privacy.html', date='23.12.2026',
+               h='Аудиоуроки в Spotify', p='Нажмите, чтобы открыть плеер здесь', players=('ru/index.html', 'ru/audiouroki.html'), privacy='ru/website-privacy.html', date='23.12.2026',
                priv=('Плеер Spotify', 'Если вы нажмёте на плеер Spotify на наших страницах, он загрузится с сайта Spotify. Тогда Spotify получит ваш IP-адрес и может сохранить свои cookie. До нажатия ничего с сайта Spotify не загружается.'), before='Где работает сайт'),
 }
 

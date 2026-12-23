@@ -8,5 +8,10 @@
 .als1{margin:0 0 16px}
 @media(max-width:820px){.alts{display:flex;overflow-x:auto;margin:0 -20px;padding:3px 20px 8px;scroll-snap-type:x proximity}.alt{flex:0 0 210px;scroll-snap-align:center}.all{grid-template-columns:1fr}}
 @media(max-width:640px){.top nav:has(.aln1){flex-wrap:wrap}.mr .top nav a.aln1{flex:1 0 100%;text-align:center;margin-bottom:6px;font-size:1.05rem;padding:10px}.all li>div{padding:14px 16px 16px}}
+/* Аудиоуроки, Russian section */
+.ck .top nav a.aln1{background:#C8102E;color:#fff}.ck .top nav a.aln1:hover,.ck .top nav a.aln1[aria-current]{background:#9E0C24}
+.ck .alhome{background:linear-gradient(120deg,#8E0F2E,#C8102E)}.ck .alhome .btn{background:#fff;color:#9E0C24}.ck .alhome .btn:hover{background:#FFE3E7}.ck .alt{background:#FFFAF7;color:#26141A}.ck .alt i{background:#C8102E}.ck .alt:hover{box-shadow:0 0 0 3px #FFC9D2}
+.ck .alh{background:linear-gradient(120deg,#FFC9D2,#FFE3E7 60%,#FFD3DA)}.ck .alh h1 svg{color:#C8102E}.ck .aln{color:#9E0C24}.ck .all li:target{box-shadow:0 0 0 4px #DB193E}
+@media(max-width:640px){.ck .top nav a.aln1{flex:1 0 100%;text-align:center;margin-bottom:6px;font-size:1.05rem;padding:10px}}
 /* Spotify player, loaded on tap */
 .spl{display:flex;align-items:center;gap:16px;width:100%;max-width:520px;margin-top:16px;padding:12px 18px 12px 12px;border:0;border-radius:16px;background:#8E0F2E;color:#fff;font:inherit;font-size:1rem;text-align:left;cursor:pointer}.spl:hover{background:#73071F}.spl img{border-radius:10px;background:#fff;flex:none}.spl b{display:block;font-size:1.15rem}.spf{display:block;width:100%;max-width:520px;height:152px;margin-top:16px;border:0;border-radius:12px}

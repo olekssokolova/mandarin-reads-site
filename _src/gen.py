@@ -267,3 +267,4 @@ us=[c['base'] for c in S.values()]+PAGES
 
 # Audio lessons (audio-lessons.html, home section, menu link): added to the finished pages.
 import lessons; lessons.build(json.load(open(H/'mandarin-reads/assets/content/lessons.json'))['lessons'])
+import lessons_ru; lessons_ru.build(json.load(open(H/'mandarin-reads-site/_src/lessons-ru.json'))['lessons'])
