@@ -16,7 +16,7 @@ PLAY = 'https://play.google.com/store/apps/details?id=com.mandarinreads.app&amp;
 IOS = 'https://apps.apple.com/us/app/mandarin-reads/id6840886096'
 URL = 'https://mandarinreads.com/audio-lessons.html'
 PATH = 'audio-lessons.html'
-CSS_V = '56'
+CSS_V = '57'
 esc = lambda s: html.escape(s, quote=True)
 HP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h4v-8H5v-1a7 7 0 0 1 14 0v1h-4v8h4a2 2 0 0 0 2-2v-7a9 9 0 0 0-9-9z"/></svg>'
 
@@ -121,6 +121,7 @@ def build(lessons):
     css = (Path(__file__).parent / 'lessons.css').read_text()
     c = SITE / 'site.css'; c.write_text(re.sub(r'\n/\* audio lessons \*/.*', '', c.read_text(), flags=re.S).rstrip('\n') + '\n' + css)
     print(f'{n} lessons on the site')
+    import spotify; spotify.apply()  # Spotify buttons and player
 
 
 if __name__ == '__main__':

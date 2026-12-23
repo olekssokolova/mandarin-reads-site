@@ -17,6 +17,13 @@ document.documentElement.classList.add('js');
     if(e.key==='Escape')show(null);
     if(e.key==='Enter'&&e.target.matches&&e.target.matches('ruby'))show(e.target);
   });
+  /* ---------- Spotify player: loaded only when tapped ---------- */
+  D.addEventListener('click',function(e){
+    var b=e.target.closest('.spl');if(!b)return;
+    var f=D.createElement('iframe');f.className='spf';f.title=b.querySelector('b').textContent;
+    f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+    f.src='https://open.spotify.com/embed/show/'+b.dataset.sp;b.replaceWith(f);f.focus();
+  });
   /* ---------- videos: open in a window ---------- */
   D.addEventListener('click',function(e){
     var b=e.target.closest('.vc');if(!b||!b.dataset.v)return;
