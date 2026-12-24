@@ -41,6 +41,7 @@ def main():
       new=''.join(f'<div class="s"><p class="zh" lang="zh-Hans">{words(s)}</p><p class="en">{esc(s["ko"])}</p></div>' for s in t['sentences'])
       st,e=starts(t); x=x[:ms[0].start()]+new+x[ms[-1].end():]
       x=re.sub(r'data-e="\d+" data-w="[\d,]*"',f'data-e="{e}" data-w="{st}"',x,count=1)
+      if t.get('audio_key'): x=re.sub(r'(data-a="[^"]*/audio/)[^"]*?(\.m4a")',lambda q:q[1]+t['audio_key']+q[2],x,count=1)
       nn=sum('一'<=c<='鿿' for s in t['sentences'] for q in s['phrases'] for w in q['words'] if w.get('py') for c in w['h'])
       x=re.sub(r'(<p class="sub">.*? · )\d+( 자)',lambda m:m[1]+str(nn)+m[2],x,count=1)
     else:
