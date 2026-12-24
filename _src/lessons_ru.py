@@ -16,8 +16,8 @@ PATH = 'ru/audiouroki.html'
 URL = 'https://mandarinreads.com/' + PATH
 EN = 'https://mandarinreads.com/audio-lessons.html'
 PLAY = 'https://play.google.com/store/apps/details?id=com.chitaykitay.chitay_kitay&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlessons'
-TITLE = 'Китайский на слух: бесплатные аудиоуроки HSK 3 и HSK 4 с переводом | Читай Китай'
-DESC = ('Китайский на слух: бесплатные аудиоуроки по коротким историям HSK 3 и HSK 4. Двое ведущих разбирают новые слова, '
+TITLE = 'Китайский на слух: бесплатные аудиоуроки HSK 3–5 с переводом | Читай Китай'
+DESC = ('Китайский на слух: бесплатные аудиоуроки по коротким историям HSK 3, HSK 4 и HSK 5. Двое ведущих разбирают новые слова, '
         'каждое предложение с переводом и грамматику. Слушайте онлайн, без регистрации.')
 mins = lambda l: max(1, round(l['seconds'] / 60))
 
@@ -52,7 +52,7 @@ def build(ls):
     n = len(ls)
     body = f'''<section class="alh"><div class="w"><p class="crumb"><a href="/ru/">Читай Китай</a> / Аудиоуроки</p><h1>{HP}Китайский на слух: аудиоуроки</h1>
 <p class="lead">Сяоюй из Чэнду и Иван из Хабаровска берут одну короткую историю и разбирают её вместе с вами: сначала новые слова, потом каждое предложение с переводом, минутка грамматики и быстрое повторение. Весь рассказ звучит дважды.</p>
-<p class="small">{n} {uroki(n)} для HSK 3 и HSK 4, слушать можно бесплатно. Скоро будут новые.</p></div></section>
+<p class="small">{n} {uroki(n)} для HSK 3, HSK 4 и HSK 5, слушать можно бесплатно. Скоро будут новые.</p></div></section>
 <section class="als"><div class="w"><ol class="all">{''.join(card(l) for l in ls)}</ol></div></section>
 <section class="tint"><div class="w"><h2>Читайте и слушайте</h2><p class="read">Истории из уроков есть в приложении «Читай Китай»: с пиньинем, переводом слов и предложений и озвучкой.</p><div class="get"><a class="btn" href="{PLAY}">Скачать в Google Play</a><span class="soon ios">Скоро в App Store</span></div>
 <p class="small">Музыка: “Imperial China Cinematic”, Shane Ivers, <a href="https://www.silvermansound.com">silvermansound.com</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, сокращена. Голоса ведущих созданы ИИ.</p></div></section>'''
