@@ -83,15 +83,15 @@ S['vi']=dict(repo='doc-hoa',out='mandarin-reads-site/vi',sub='vi/',k='vi',lang='
  ytl=None,priv='Chính sách quyền riêng tư',dele='Xóa tài khoản',
  tryid=('campus',0),pick={1:('cafe','family'),2:('trip','hospital'),3:('driving','campus'),4:('wechat','chengyu_spear4'),5:('cooking5','pclexicon5'),6:('l6slang2','l6blogger1')})
 KS='/home/claude/chinese-reader-ko/store_graphics/screenshots/'
-S['ko']=dict(repo='chinese-reader-ko',out='mandarin-reads-site/ko',sub='ko/',k='ko',lang='ko',base='https://mandarinreads.com/ko/',tab='한국어',hv='hj',soon=True,
- app='독서한어',full='독서한어',pkg=None,mail='dokseohaneo.support@gmail.com',yt=None,logo='store_graphics/icon_512.png',
+S['ko']=dict(repo='chinese-reader-ko',out='mandarin-reads-site/ko',sub='ko/',k='ko',lang='ko',base='https://mandarinreads.com/ko/',tab='한국어',hv='hj',soon=False,
+ app='독서한어',full='독서한어',pkg='com.dokseohaneo.dokseo_haneo',mail='dokseohaneo.support@gmail.com',yt=None,logo='store_graphics/icon_512.png',
  privu='https://olekssokolova.github.io/Korean-Mandarin/privacy.html',delu='https://olekssokolova.github.io/Korean-Mandarin/delete-account.html',
  saying='만 권의 책을 읽고 만 리 길을 걷는다.',
  title='독서한어: 읽으면서 배우는 중국어, HSK 1~6급',
- desc='독서한어는 한국인을 위한 중국어 읽기 앱입니다. HSK 1~6급 수준별 글을 병음, 한자음, 한국어 번역과 함께 읽습니다. iPhone 앱은 App Store에서 받을 수 있고, 무료 글은 지금 바로 읽어 볼 수 있습니다.',
+ desc='독서한어는 한국인을 위한 중국어 읽기 앱입니다. HSK 1~6급 수준별 글을 병음, 한자음, 한국어 번역과 함께 읽습니다. Android 앱은 Google Play에서, iPhone 앱은 App Store에서 받을 수 있고, 무료 글은 지금 바로 읽어 볼 수 있습니다.',
  h1='읽으면서 배우는 중국어',
  lead='독서한어는 HSK 급수에 맞춘 중국어 이야기를 읽는 Android·iPhone 앱입니다. 단어를 누르면 병음과 한자음, 한국어 뜻이 바로 나오고, 글을 들으면서 읽을 수 있습니다.',
- cta='Android 버전은 곧 출시됩니다',under='iPhone 앱은 지금 App Store에서 받을 수 있습니다. 아래에서 무료 글을 먼저 읽어 보세요.',
+ cta='Google Play에서 받기',under='Android 앱은 Google Play, iPhone 앱은 App Store에서 받을 수 있습니다. 아래에서 무료 글을 먼저 읽어 보세요.',
  try_h='한 문장 읽어 보기',try_p='아무 단어나 눌러 보세요.',
  shots_h='앱 미리 보기',shots=[(KS+'dokseo2_1_library.png','HSK 급수별로 글을 고르는 서재'),(KS+'dokseo2_3_reader_honglou.png','병음과 한자음이 함께 나오는 「홍루몽」'),(KS+'dokseo2_4_word_popup.png','단어를 누르면 나오는 뜻과 한자음'),(KS+'dokseo2_5_review.png','저장한 단어를 카드로 복습')],crop=0,
  feat_h='이렇게 배웁니다',
@@ -102,8 +102,8 @@ S['ko']=dict(repo='chinese-reader-ko',out='mandarin-reads-site/ko',sub='ko/',k='
  ldesc=lambda n,a,b:f'HSK {n}급 무료 중국어 읽기 글 ‘{a}’, ‘{b}’ 등. 듣기, 병음, 한자음, 단어 뜻, 한국어 번역이 함께 있습니다.',
  lh1=lambda n:f'HSK {n}급 중국어 읽기 연습',llead='먼저 중국어로 읽어 보세요. 모르는 단어는 눌러서 뜻을 보고, 번역을 열어 확인하면 됩니다.',
  names=['첫걸음','일상생활','짧은 이야기','조금 더 긴 이야기','다양한 주제','유창하게 읽기'],
- pin='병음 숨기기',pin2='병음 보기',tr='번역 보기',tr2='번역 숨기기',chars='자',note='한국인 학습자를 위한 노트',more='앱에서 더 많은 글을 만나 보세요',morep='독서한어 iPhone 앱이 App Store에 나왔습니다. 앱에는 급수마다 더 많은 글과 시리즈의 모든 화, 단어 카드가 있습니다.',
- faq_h='자주 묻는 질문',faq=[('어디에서 받을 수 있나요?','iPhone 앱은 App Store에서 받을 수 있습니다. Android 앱은 준비 중이며, Google Play에 공개되면 이 페이지에 다운로드 버튼이 생깁니다.'),('무료인가요?','다운로드는 무료입니다. HSK 급수마다 글 다섯 편과 모든 시리즈의 1~2화를 무료로 읽을 수 있고, 나머지는 구독으로 이용합니다.'),('한자음이 왜 도움이 되나요?','한국어에는 한자어가 많아서, 한자음을 보면 중국어 단어의 뜻을 짐작하고 기억하기가 쉬워집니다.'),('어떤 급수부터 시작하면 좋을까요?','한 급수의 첫 글을 읽어 보세요. 단어를 거의 누르지 않고 이해된다면 한 급수 올리고, 문장마다 모르는 단어가 많다면 한 급수 내리세요.'),('HSK 공식 앱인가요?','아니요. 독서한어는 HSK 시험 주관 기관과 관계없는 독립 앱입니다. 급수는 난이도를 보여 주는 기준입니다.')],
+ pin='병음 숨기기',pin2='병음 보기',tr='번역 보기',tr2='번역 숨기기',chars='자',note='한국인 학습자를 위한 노트',more='앱에서 더 많은 글을 만나 보세요',morep='독서한어 앱이 Google Play와 App Store에 나왔습니다. 앱에는 급수마다 더 많은 글과 시리즈의 모든 화, 단어 카드가 있습니다.',
+ faq_h='자주 묻는 질문',faq=[('어디에서 받을 수 있나요?','Android 앱은 Google Play에서, iPhone 앱은 App Store에서 받을 수 있습니다. 이 페이지의 버튼을 누르면 바로 열립니다.'),('무료인가요?','다운로드는 무료입니다. HSK 급수마다 글 다섯 편과 모든 시리즈의 1~2화를 무료로 읽을 수 있고, 나머지는 구독으로 이용합니다.'),('한자음이 왜 도움이 되나요?','한국어에는 한자어가 많아서, 한자음을 보면 중국어 단어의 뜻을 짐작하고 기억하기가 쉬워집니다.'),('어떤 급수부터 시작하면 좋을까요?','한 급수의 첫 글을 읽어 보세요. 단어를 거의 누르지 않고 이해된다면 한 급수 올리고, 문장마다 모르는 단어가 많다면 한 급수 내리세요.'),('HSK 공식 앱인가요?','아니요. 독서한어는 HSK 시험 주관 기관과 관계없는 독립 앱입니다. 급수는 난이도를 보여 주는 기준입니다.')],
  ytl=None,priv='개인정보처리방침',dele='계정 삭제',
  tryid=('campus',0),pick={1:('cafe','cat'),2:('trip','weatherapp2'),3:('famoususy3','campus'),4:('wechat','midautumn'),5:('cooking5','travel5'),6:('l6slang2','l6colloc1')})
 SC='mandarin-reads'
@@ -204,7 +204,7 @@ for key,c in S.items():
   if key=='mr': g.append({"@type":"WebSite","@id":c['base']+'#site',"name":c['app'],"url":c['base'],"inLanguage":["en","ru","vi","ko"]})
   g.append({"@type":"WebPage","@id":c['base']+'#page',"name":c['title'],"description":c['desc'],"url":c['base'],"inLanguage":c['lang'],"isPartOf":{"@id":S['mr']['base']+'#site'}})
   if not c['pkg'] and APPLE[key]: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"operatingSystem":"iOS","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":APPLE[key],"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[APPLE[key]]+([c['yt']] if c['yt'] else [])})
-  if c['pkg']: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"alternateName":{'ck':['Читай Китай','Chitay Kitay'],'mr':['MandarIN Reads','Mandarin Reads'],'vi':['Doc Hoa']}[key],"operatingSystem":"Android, iOS" if APPLE[key] else "Android","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":P,"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[P]+([APPLE[key]] if APPLE[key] else [])+([c['yt']] if c['yt'] else [])})
+  if c['pkg']: g.append({"@type":"MobileApplication","@id":c['base']+'#app',"name":c['full'],"alternateName":{'ck':['Читай Китай','Chitay Kitay'],'mr':['MandarIN Reads','Mandarin Reads'],'vi':['Doc Hoa'],'ko':['독서한어','DokseoHaneo']}[key],"operatingSystem":"Android, iOS" if APPLE[key] else "Android","applicationCategory":"EducationalApplication","inLanguage":[c['lang'],'zh-Hans'],"description":c['desc'],"url":c['base'],"installUrl":P,"image":c['base']+'img/icon.png',"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":[P]+([APPLE[key]] if APPLE[key] else [])+([c['yt']] if c['yt'] else [])})
   ld={"@context":"https://schema.org","@graph":g}
   ti,si=c['tryid']; tt=T(ti); s=tt['sentences'][si]
   cards=''

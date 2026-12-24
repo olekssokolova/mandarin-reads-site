@@ -17,7 +17,7 @@ vi=dict(sin='Đăng nhập',acc='Tài khoản',create='Tạo tài khoản',em='E
  as_='Đã đăng nhập bằng',out='Đăng xuất',agree='Khi tạo tài khoản, bạn đồng ý với {}. Chúng tôi chỉ lưu email và thông tin gói đăng ký của bạn.',pp='Chính sách quyền riêng tư',dele='Xóa tài khoản',app='Tải ứng dụng',close='Đóng',
  sent='Chúng tôi đã gửi liên kết đặt lại mật khẩu đến {}. Hãy xem cả thư mục thư rác.',need='Hãy nhập email, chúng tôi sẽ gửi cho bạn liên kết đặt lại mật khẩu.',more='Thêm bài đọc ở cấp độ này',load='Không mở được bài đọc. Vui lòng thử lại.',
  err=dict(INVALID_EMAIL='Địa chỉ email có vẻ không hợp lệ. Vui lòng kiểm tra lại.',BAD='Sai email hoặc mật khẩu.',EMAIL_EXISTS='Email này đã có tài khoản. Hãy thử đăng nhập.',WEAK_PASSWORD='Mật khẩu quá yếu: hãy dùng ít nhất 6 ký tự.',USER_DISABLED='Tài khoản này đã bị vô hiệu hóa. Vui lòng liên hệ bộ phận hỗ trợ.',TOO_MANY='Quá nhiều lần thử. Vui lòng đợi một lát rồi thử lại.',NET='Không có kết nối Internet.',X='Đã xảy ra lỗi. Vui lòng thử lại.')),
-ko=dict(sin='로그인',acc='계정',create='회원가입',em='이메일',pw='비밀번호',min='6자 이상',forgot='비밀번호를 잊으셨나요?',noreg='계정이 없나요? 앱이 출시되면 앱에서 가입할 수 있어요.',toreg='',toin='이미 계정이 있나요? 로그인',
+ko=dict(sin='로그인',acc='계정',create='회원가입',em='이메일',pw='비밀번호',min='6자 이상',forgot='비밀번호를 잊으셨나요?',noreg='계정이 없나요? 앱에서 가입할 수 있어요.',toreg='',toin='이미 계정이 있나요? 로그인',
  intro='독서한어 앱과 같은 계정으로 로그인하세요. 구독 중이면 이 사이트에서도 모든 글을 읽을 수 있어요. 무료 글은 계정 없이도 읽을 수 있어요.',
  prem='프리미엄 이용 중이에요. 이 사이트의 모든 글을 읽을 수 있어요.',free='무료 플랜이에요. 앱에서 구독한 뒤 같은 이메일로 로그인하면 모든 글이 열려요.',wait='구독 상태를 확인하고 있어요…',unk='구독 상태를 확인하지 못했어요. 잠시 후 다시 시도해 주세요.',
  as_='로그인 계정',out='로그아웃',agree='회원가입하면 {}에 동의하게 돼요. 저희는 이메일과 구독 정보만 저장해요.',pp='개인정보처리방침',dele='계정 삭제',app='앱 받기',close='닫기',
