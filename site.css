@@ -175,3 +175,7 @@ body.mr .art .gr th{background:#FFEDB8}
 @media(max-width:640px){.ck .top nav a.aln1{flex:1 0 100%;text-align:center;margin-bottom:6px;font-size:1.05rem;padding:10px}}
 /* Spotify player, loaded on tap */
 .spl{display:flex;align-items:center;gap:16px;width:100%;max-width:520px;margin-top:16px;padding:12px 18px 12px 12px;border:0;border-radius:16px;background:#8E0F2E;color:#fff;font:inherit;font-size:1rem;text-align:left;cursor:pointer}.spl:hover{background:#73071F}.spl img{border-radius:10px;background:#fff;flex:none}.spl b{display:block;font-size:1.15rem}.spf{display:block;width:100%;max-width:520px;height:152px;margin-top:16px;border:0;border-radius:12px}
+
+/* English menu with two buttons, Courses and Audio lessons: one row on phones and on smaller laptops */
+@media(max-width:640px){.mr .top nav a.aln1{flex:1 0 calc(50% - 6px);margin-left:3px;margin-right:3px;padding:10px 4px;font-size:.98rem}}
+@media(min-width:901px) and (max-width:1340px){.mr .top .w{padding-left:20px;padding-right:20px;column-gap:12px}.mr .top nav a{padding:7px 9px;margin-left:2px;font-size:.88rem}.mr .top .brand{font-size:1.1rem}.mr .top .acct{font-size:1rem;padding:9px 16px 9px 12px}}
