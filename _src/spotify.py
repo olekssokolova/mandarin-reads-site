@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parents[1]
-CSS_V, JS_V = '58', '56'
+CSS_V, JS_V = '61', '56'
 SHOWS = {
     'mr': dict(id='6i1E32YKoNFbkqdgUf1OBL', live=True, pkg='com.mandarinreads.app', icon='/img/icon.png', btn='Listen on Spotify',
                h='Audio lessons on Spotify', p='Tap to open the player here', players=('index.html', 'audio-lessons.html'), privacy='website-privacy.html', date='23.12.2026',

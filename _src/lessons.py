@@ -16,7 +16,7 @@ PLAY = 'https://play.google.com/store/apps/details?id=com.mandarinreads.app&amp;
 IOS = 'https://apps.apple.com/us/app/mandarin-reads/id6840886096'
 URL = 'https://mandarinreads.com/audio-lessons.html'
 PATH = 'audio-lessons.html'
-CSS_V = '58'
+CSS_V = '61'  # raise it whenever site.css changes; rules added to the end of site.css must ALSO go into _src/lessons.css, or this script removes them
 esc = lambda s: html.escape(s, quote=True)
 HP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h4v-8H5v-1a7 7 0 0 1 14 0v1h-4v8h4a2 2 0 0 0 2-2v-7a9 9 0 0 0-9-9z"/></svg>'
 
