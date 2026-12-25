@@ -20,8 +20,8 @@ CSS_V = '58'
 esc = lambda s: html.escape(s, quote=True)
 HP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h4v-8H5v-1a7 7 0 0 1 14 0v1h-4v8h4a2 2 0 0 0 2-2v-7a9 9 0 0 0-9-9z"/></svg>'
 
-TITLE = 'Free Chinese audio lessons for HSK 3 to 5: learn Mandarin on the go | MandarIN Reads'
-DESC = ('Free Chinese audio lessons built on short HSK 3, HSK 4 and HSK 5 stories. Two hosts go through the key words, every sentence '
+TITLE = 'Free Chinese audio lessons for HSK 3 to 6: learn Mandarin on the go | MandarIN Reads'
+DESC = ('Free Chinese audio lessons built on HSK 3 to HSK 6 stories. Two hosts go through the key words, every sentence '
         'and one grammar point. Listen online, no sign-up needed.')
 
 
@@ -72,8 +72,8 @@ def build(lessons):
     n = len(lessons)
     get = f'<div class="get"><a class="btn" href="{PLAY}">Get it on Google Play</a><a class="btn" href="{IOS}">Get it on the App Store</a></div>'
     body = f'''<section class="alh"><div class="w"><p class="crumb"><a href="/">MandarIN Reads</a> / Audio lessons</p><h1>{HP}Chinese audio lessons</h1>
-<p class="lead">Learn on the go. Xiaoyu from Chengdu and Ethan from Toronto take one short story at a time: first the key words, then every sentence, one grammar point and a quick review. You hear the whole story twice.</p>
-<p class="small">{n} lessons for HSK 3, HSK 4 and HSK 5, free to listen to. More are on the way.</p></div></section>
+<p class="lead">Learn on the go. Two hosts, Xiaoyu from Chengdu and Ethan from Toronto, or Lin Na from Hangzhou and Ryan from Vancouver, take one story at a time: first the key words, then every sentence, one grammar point and a quick review. You hear the whole story twice.</p>
+<p class="small">{n} lessons for HSK 3 to HSK 6, free to listen to. More are on the way.</p></div></section>
 <section class="als"><div class="w"><ol class="all">{''.join(card(l) for l in lessons)}</ol></div></section>
 <section class="tint"><div class="w"><h2>Take the lessons with you</h2><p class="read">From version 1.0.6 of the MandarIN Reads app, each lesson sits next to its story, with pinyin, word meanings and translation. You can save a lesson for offline and keep listening with your phone locked.</p>{get}
 <p class="small">Music: “Imperial China Cinematic” by Shane Ivers, <a href="https://www.silvermansound.com">silvermansound.com</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, shortened. The hosts’ voices are computer-generated.</p></div></section>'''
@@ -97,7 +97,7 @@ def build(lessons):
 
     tiles = ''.join(f'<a class="alt" href="/{PATH}#{l["text_id"]}"><img src="{pic(l, True)}" width="320" height="180" loading="lazy" alt=""><b lang="zh-Hans">{esc(l["title_zh"])}</b><span>{esc(l["title_en"])}</span><i>{mins(l)} min</i></a>' for l in lessons[:5])
     home = (f'<section class="alhome"><div class="w"><div class="alx"><h2>{HP}Audio lessons: learn on the go</h2><a class="btn" href="/{PATH}">Listen to all {n} lessons</a></div>'
-            f'<p>Two hosts talk a story through with you, word by word. Free, 10 to 20 minutes each.</p><div class="alts">{tiles}</div></div></section>')
+            f'<p>Two hosts talk a story through with you, word by word. Free, 10 to 30 minutes each.</p><div class="alts">{tiles}</div></div></section>')
     by = {l['text_id']: l for l in lessons}
     for f in [SITE / 'index.html', SITE / PATH] + sorted(SITE.glob('hsk-*.html')) + sorted(SITE.glob('hsk-*/*.html')) + [
             SITE / x for x in ('best-apps-to-learn-chinese.html', 'website-privacy.html')]:
