@@ -15,7 +15,7 @@ PATH = 'courses.html'; URL = 'https://mandarinreads.com/' + PATH
 PLAY = 'https://play.google.com/store/apps/details?id=com.mandarinreads.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dcourses'
 TITLE = 'Chinese courses built on stories: HSK 1 to 6, lesson by lesson | MandarIN Reads'
 DESC = 'Learn Chinese with short stories: five courses of 40 lessons for HSK 1 to 4, and topics to choose from for HSK 5 and 6. Meet people, order food, get around, work, travel in China.'
-CSS = '<link rel="stylesheet" href="/courses.css?v=1">'
+CSS = '<link rel="stylesheet" href="/courses.css?v=2">'
 
 
 def pl(n, one):
@@ -83,7 +83,7 @@ def course(c, i):
 def build(cs):
     main = [c for c in cs if c['id'][0] == 'c']; free = [c for c in cs if c not in main]
     tiles = lambda l, base='': ''.join(tile(c, cs.index(c) + 1, base) for c in l)
-    body = f'''<section class="alh"><div class="w"><p class="crumb"><a href="/">MandarIN Reads</a> / Courses</p><h1>Chinese courses built on stories</h1>
+    body = f'''<div class="gut"></div><div class="gut r"></div><section class="alh korange"><div class="w"><p class="crumb"><a href="/">MandarIN Reads</a> / Courses</p><h1>Chinese courses built on stories</h1>
 <p class="lead">All the stories in the app, arranged in courses. Each lesson teaches one thing: say hello, order a meal, rent an apartment, win an argument. Follow the lessons in order, then read the series and other stories on the same theme.</p>
 <h2 class="kg">Five courses, 40 lessons each</h2><div class="kts">{tiles(main)}</div><h2 class="kg">Reading by topic for HSK 5 and 6</h2><div class="kts">{tiles(free)}</div></div></section>
 {''.join(course(c, i) for i, c in enumerate(cs, 1))}
