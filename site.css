@@ -179,3 +179,4 @@ body.mr .art .gr th{background:#FFEDB8}
 /* English menu with two buttons, Courses and Audio lessons: one row on phones and on smaller laptops */
 @media(max-width:640px){.mr .top nav a.aln1{flex:1 0 calc(50% - 6px);margin-left:3px;margin-right:3px;padding:10px 4px;font-size:.98rem}}
 @media(min-width:901px) and (max-width:1340px){.mr .top .w{padding-left:20px;padding-right:20px;column-gap:12px}.mr .top nav a{padding:7px 9px;margin-left:2px;font-size:.88rem}.mr .top .brand{font-size:1.1rem}.mr .top .acct{font-size:1rem;padding:9px 16px 9px 12px}}
+@media(max-width:380px){.mr .top nav a:not(.aln1){padding:7px 6px;margin-left:0;font-size:.8rem}}
