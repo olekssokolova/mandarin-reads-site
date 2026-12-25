@@ -93,7 +93,7 @@ def build(cs):
 <p class="lead">Mọi bài đọc trong ứng dụng được xếp thành khóa học. Mỗi bài dạy một việc: chào hỏi, gọi món, thuê nhà, tranh luận. Bạn cứ học theo thứ tự; chủ đề nào cũng có thêm loạt truyện hoặc truyện khác để đọc.</p>
 <h2 class="kg">Năm khóa, mỗi khóa 40 bài</h2><div class="kts">{tiles(main)}</div><h2 class="kg">Đọc theo chủ đề cho HSK 5 và 6</h2><div class="kts">{tiles(free)}</div></div></section>
 {''.join(course(c, i) for i, c in enumerate(cs, 1))}
-<section class="tint"><div class="w"><h2>Học trọn khóa trong ứng dụng</h2><p class="read">Trong Đọc Hoa, truyện nào cũng có bài nghe, pinyin, âm Hán Việt và nghĩa của từng từ.</p><div class="get"><a class="btn" href="{PLAY}">Tải trên Google Play</a><a class="btn" href="{APPLE}">Tải trên App Store</a></div></div></section>'''
+<section class="tint"><div class="w"><h2>Học trọn khóa trong ứng dụng</h2><p class="read">Trong Đọc Hoa, truyện nào cũng có giọng đọc, pinyin, âm Hán Việt và nghĩa của từng từ.</p><div class="get"><a class="btn" href="{PLAY}">Tải trên Google Play</a><a class="btn" href="{APPLE}">Tải trên App Store</a></div></div></section>'''
     ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Khóa học tiếng Trung qua truyện', 'url': URL, 'itemListElement': [
         {'@type': 'ListItem', 'position': i, 'url': f'{URL}#{c["id"]}', 'name': f'{c["title_vi"]} (HSK {c["hsk"]})'} for i, c in enumerate(cs, 1)]}
     home = SITE / 'vi/index.html'; h = home.read_text()
