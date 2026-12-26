@@ -5,3 +5,7 @@ Sources of mandarinreads.com. Run gen.py from a folder next to the app repositor
 `courses_ru.py`: course blocks of the Russian section (ru/kursy.html, home section, menu link «Курсы»), from the app's courses.json. LIVE since 25 Dec 2026. Run it again after new Russian pages are built: `python3 _src/courses_ru.py <chitay-kitay repo>`.
 
 `courses_en.py`: course blocks of the English section (courses.html, home section, menu link "Courses"), from the app's courses.json. Run again on the current pages after the app's courses.json changes. Published 25 Dec 2026.
+
+`courses_vi.py`: course blocks of the Vietnamese section (vi/khoa-hoc.html, home section, menu link «Khóa học»), from Đọc Hoa's courses.json; twin of `courses_ru.py`. LIVE since 26 Dec 2026. Run it again after new Vietnamese pages are built: `python3 _src/courses_vi.py <doc-hoa repo>`.
+
+`courses_ko.py`: course blocks of the Korean section (ko/courses.html, home section, menu link «코스»), from 독서한어's courses.json. LIVE since 26 Dec 2026. Run it again after new Korean pages are built: `python3 _src/courses_ko.py <chinese-reader-ko repo>`. A course title with a new syllable needs it added to fonts/myeongjo-courses.woff2 and to `unicode-range` in ko/courses.css.

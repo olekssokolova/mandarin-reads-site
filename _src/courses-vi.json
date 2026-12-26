@@ -1,0 +1,2035 @@
+[
+{
+"id": "c1",
+"hsk": 1,
+"title_vi": "Những cuộc trò chuyện đầu tiên",
+"subtitle_vi": "Làm quen, gọi món, hỏi đường: bốn mươi tình huống đơn giản",
+"cover_id": "cafe",
+"modules": [
+{
+"title_vi": "Làm quen",
+"texts": 28,
+"lessons": [
+{
+"id": "intro",
+"zh": "你好吗？",
+"goal": "Chào hỏi, nói tên và nước của mình",
+"vi": "Giới thiệu bản thân"
+},
+{
+"id": "intro",
+"zh": "我住在北京",
+"goal": "Nói tuổi, nơi ở và sở thích",
+"vi": "Giới thiệu bản thân"
+},
+{
+"id": "family",
+"zh": "你家有几口人？",
+"goal": "Kể về gia đình",
+"vi": "Gia đình tôi"
+},
+{
+"id": "friend",
+"zh": "她是谁？",
+"goal": "Giới thiệu một người bạn",
+"vi": "Bạn của tôi"
+},
+{
+"id": "papa",
+"zh": "他在哪儿工作？",
+"goal": "Nói ai đó làm việc ở đâu",
+"vi": "Bố tôi"
+},
+{
+"id": "cat",
+"zh": "它叫什么名字？",
+"goal": "Kể về con vật nuôi",
+"vi": "Mèo con của tôi"
+},
+{
+"id": "clock",
+"zh": "现在几点？",
+"goal": "Hỏi giờ và nói giờ",
+"vi": "Bây giờ là mấy giờ?"
+},
+{
+"id": "learnzh",
+"zh": "你会说汉语吗？",
+"goal": "Nói mình biết làm gì",
+"vi": "Học tiếng Trung"
+},
+{
+"id": "phone",
+"zh": "你今天有时间吗？",
+"goal": "Gọi điện rủ bạn",
+"vi": "Gọi điện thoại"
+},
+{
+"id": "flat01",
+"zh": "没问题！",
+"goal": "Ôn tập phần này",
+"vi": "Ba người bạn cùng nhà (1/15): Bạn cùng nhà mới"
+}
+],
+"series": []
+},
+{
+"title_vi": "Ăn uống, mua sắm, đi lại",
+"texts": 33,
+"lessons": [
+{
+"id": "cafe",
+"zh": "我想喝咖啡",
+"goal": "Gọi đồ uống và trả tiền",
+"vi": "Ở quán cà phê"
+},
+{
+"id": "breakfast",
+"zh": "你早上吃什么？",
+"goal": "Nói mình ăn gì, uống gì",
+"vi": "Bữa sáng"
+},
+{
+"id": "fruit",
+"zh": "苹果多少钱一斤？",
+"goal": "Mua theo cân, hiểu tiền thối lại",
+"vi": "Mua hoa quả"
+},
+{
+"id": "shop",
+"zh": "太贵了！",
+"goal": "Hỏi giá và xin giảm giá",
+"vi": "Ở cửa hàng"
+},
+{
+"id": "week01",
+"zh": "扫一扫",
+"goal": "Trả tiền bằng điện thoại",
+"vi": "Một tuần ở Thành Đô (1/7): Thứ Hai: Quét mã"
+},
+{
+"id": "week02",
+"zh": "微辣，谢谢",
+"goal": "Nói mình ăn cay đến mức nào",
+"vi": "Một tuần ở Thành Đô (2/7): Thứ Ba: Cay quá"
+},
+{
+"id": "week03",
+"zh": "慢慢喝",
+"goal": "Ngồi chơi ở quán trà",
+"vi": "Một tuần ở Thành Đô (3/7): Thứ Tư: Quán trà"
+},
+{
+"id": "bus",
+"zh": "这是几路车？",
+"goal": "Hỏi về xe buýt và đường đi",
+"vi": "Đi xe buýt"
+},
+{
+"id": "taxi",
+"zh": "你去哪儿？",
+"goal": "Nói địa chỉ cho tài xế taxi",
+"vi": "Đi taxi"
+},
+{
+"id": "restaurant",
+"zh": "服务员，买单！",
+"goal": "Gọi món và thanh toán; ôn tập",
+"vi": "Ở nhà hàng"
+}
+],
+"series": [
+{
+"zh": "成都一周",
+"vi": "Một tuần ở Thành Đô",
+"n": 7,
+"first": "week01"
+}
+]
+},
+{
+"title_vi": "Mỗi ngày",
+"texts": 57,
+"lessons": [
+{
+"id": "myday",
+"zh": "我七点起床",
+"goal": "Kể một ngày của mình",
+"vi": "Một ngày của tôi"
+},
+{
+"id": "room",
+"zh": "桌子上有什么？",
+"goal": "Tả căn phòng",
+"vi": "Phòng của tôi"
+},
+{
+"id": "weather",
+"zh": "今天天气怎么样？",
+"goal": "Nói chuyện thời tiết",
+"vi": "Thời tiết hôm nay"
+},
+{
+"id": "hobby",
+"zh": "你喜欢做什么？",
+"goal": "Kể mình làm tốt việc gì",
+"vi": "Sở thích của tôi"
+},
+{
+"id": "lostphone",
+"zh": "我的手机不见了",
+"goal": "Nhờ giúp tìm đồ bị mất",
+"vi": "Điện thoại đâu rồi?"
+},
+{
+"id": "shoes",
+"zh": "你穿多大号？",
+"goal": "Chọn cỡ và thử giày",
+"vi": "Mua giày"
+},
+{
+"id": "haircut",
+"zh": "剪短一点儿",
+"goal": "Nói với thợ cắt tóc mình muốn gì",
+"vi": "Đi cắt tóc"
+},
+{
+"id": "doctor1",
+"zh": "我肚子疼",
+"goal": "Nói với bác sĩ mình đau ở đâu",
+"vi": "Đi khám bệnh"
+},
+{
+"id": "bday1",
+"zh": "生日快乐！",
+"goal": "Nói ngày tháng, chúc mừng sinh nhật",
+"vi": "Sinh nhật của tôi"
+},
+{
+"id": "weekendplan1",
+"zh": "你周末做什么？",
+"goal": "Hẹn nhau cuối tuần; ôn tập",
+"vi": "Kế hoạch cuối tuần"
+}
+],
+"series": [
+{
+"zh": "三个室友",
+"vi": "Ba người bạn cùng nhà",
+"n": 15,
+"first": "flat01"
+}
+]
+},
+{
+"title_vi": "Chuyến đi Trung Quốc",
+"texts": 26,
+"lessons": [
+{
+"id": "trip",
+"zh": "你去过中国吗？",
+"goal": "Kể mình đã đi đâu và sắp đi đâu",
+"vi": "Đi du lịch"
+},
+{
+"id": "anna01",
+"zh": "我到了！",
+"goal": "Đi từ sân bay về thành phố",
+"vi": "Anna ở Bắc Kinh (1/15): Đến Bắc Kinh"
+},
+{
+"id": "hotel1",
+"zh": "我的房间在几楼？",
+"goal": "Nhận phòng và hỏi về phòng",
+"vi": "Ở khách sạn"
+},
+{
+"id": "anna03",
+"zh": "我要买手机卡",
+"goal": "Mua thẻ SIM, cài thanh toán di động",
+"vi": "Anna ở Bắc Kinh (3/15): Thẻ SIM"
+},
+{
+"id": "anna05",
+"zh": "下一站是哪儿？",
+"goal": "Đi tàu điện ngầm",
+"vi": "Anna ở Bắc Kinh (5/15): Tàu điện ngầm"
+},
+{
+"id": "anna07",
+"zh": "去银行怎么走？",
+"goal": "Hỏi đường",
+"vi": "Anna ở Bắc Kinh (7/15): Hỏi đường"
+},
+{
+"id": "anna08",
+"zh": "一天吃几次？",
+"goal": "Mua thuốc, hiểu liều dùng",
+"vi": "Anna ở Bắc Kinh (8/15): Hiệu thuốc"
+},
+{
+"id": "anna11",
+"zh": "便宜一点儿吧",
+"goal": "Mặc cả",
+"vi": "Anna ở Bắc Kinh (11/15): Mặc cả"
+},
+{
+"id": "trainride1",
+"zh": "火车几点到？",
+"goal": "Đi tàu hỏa",
+"vi": "Đi tàu hỏa"
+},
+{
+"id": "anna15",
+"zh": "我会了！",
+"goal": "Viết bưu thiếp; tổng kết khóa học",
+"vi": "Anna ở Bắc Kinh (15/15): Một tấm bưu thiếp"
+}
+],
+"series": [
+{
+"zh": "安娜在北京",
+"vi": "Anna ở Bắc Kinh",
+"n": 15,
+"first": "anna01"
+}
+]
+},
+{
+"title_vi": "Tin tức và điều kỳ thú khắp thế giới",
+"texts": 90,
+"lessons": [],
+"series": []
+}
+]
+},
+{
+"id": "c2",
+"hsk": 2,
+"title_vi": "Cuộc sống ở Trung Quốc",
+"subtitle_vi": "Thuê nhà, đi làm, ngân hàng, bác sĩ: lo liệu việc thường ngày",
+"cover_id": "trip",
+"modules": [
+{
+"title_vi": "Nhà cửa và hàng xóm",
+"texts": 38,
+"lessons": [
+{
+"id": "newhome",
+"zh": "我要租房子",
+"goal": "Chọn căn hộ để thuê",
+"vi": "Tìm nhà"
+},
+{
+"id": "roommate",
+"zh": "我的室友",
+"goal": "Kể hai người ở chung thế nào",
+"vi": "Bạn cùng phòng của tôi"
+},
+{
+"id": "chores",
+"zh": "我正在打扫房间",
+"goal": "Nói mình đang bận làm gì",
+"vi": "Dọn phòng"
+},
+{
+"id": "noisyneighbor",
+"zh": "能小声一点儿吗？",
+"goal": "Phàn nàn một cách lịch sự",
+"vi": "Hàng xóm quá ồn"
+},
+{
+"id": "elevatorbroken",
+"zh": "电梯坏了",
+"goal": "Báo hỏng",
+"vi": "Thang máy hỏng rồi"
+},
+{
+"id": "blackout",
+"zh": "停电了！",
+"goal": "Xoay xở khi mất điện",
+"vi": "Mất điện"
+},
+{
+"id": "recycling",
+"zh": "这是什么垃圾？",
+"goal": "Phân loại rác cho đúng",
+"vi": "Phân loại rác"
+},
+{
+"id": "umbrella",
+"zh": "借我一把伞吧",
+"goal": "Mượn đồ và cho mượn đồ",
+"vi": "Quên mang ô"
+},
+{
+"id": "delivery",
+"zh": "我点了外卖",
+"goal": "Đặt đồ ăn về nhà",
+"vi": "Đặt đồ ăn ngoài"
+},
+{
+"id": "flat09",
+"zh": "房东来了",
+"goal": "Thương lượng với chủ nhà; ôn tập",
+"vi": "Ba người bạn cùng nhà (9/15): Chủ nhà đến"
+}
+],
+"series": [
+{
+"zh": "熊猫一家",
+"vi": "Gia đình gấu trúc",
+"n": 15,
+"first": "panda01"
+}
+]
+},
+{
+"title_vi": "Học tập và công việc",
+"texts": 27,
+"lessons": [
+{
+"id": "studyinchina2",
+"zh": "我来中国留学",
+"goal": "Giải thích vì sao mình sang đây",
+"vi": "Sang Trung Quốc du học"
+},
+{
+"id": "library",
+"zh": "这本书能借多久？",
+"goal": "Mượn sách ở thư viện",
+"vi": "Ở thư viện"
+},
+{
+"id": "exam",
+"zh": "你准备好了吗？",
+"goal": "Nói chuyện thi cử",
+"vi": "Kỳ thi"
+},
+{
+"id": "tutor",
+"zh": "慢慢来",
+"goal": "Giảng bài và khen học trò",
+"vi": "Làm gia sư"
+},
+{
+"id": "resume",
+"zh": "我快毕业了",
+"goal": "Kể kinh nghiệm của mình",
+"vi": "Viết CV xin việc"
+},
+{
+"id": "firstday",
+"zh": "请多关照",
+"goal": "Tự giới thiệu ở chỗ làm mới",
+"vi": "Ngày đầu đi làm"
+},
+{
+"id": "job",
+"zh": "我在公司工作",
+"goal": "Mô tả công việc của mình",
+"vi": "Công việc của tôi"
+},
+{
+"id": "colleague",
+"zh": "你是从哪儿来的？",
+"goal": "Giúp đỡ đồng nghiệp mới",
+"vi": "Đồng nghiệp mới"
+},
+{
+"id": "traffic",
+"zh": "我可能要晚到",
+"goal": "Báo mình sẽ đến muộn",
+"vi": "Tắc đường"
+},
+{
+"id": "homesick",
+"zh": "我有点儿想家",
+"goal": "Nói về cảm xúc; ôn tập",
+"vi": "Nhớ nhà"
+}
+],
+"series": []
+},
+{
+"title_vi": "Thành phố và dịch vụ",
+"texts": 25,
+"lessons": [
+{
+"id": "grocery",
+"zh": "我要买的东西太多了",
+"goal": "Mua sắm theo danh sách",
+"vi": "Đi siêu thị"
+},
+{
+"id": "online",
+"zh": "我想换一件小的",
+"goal": "Đổi hàng đã mua",
+"vi": "Mua hàng trên mạng"
+},
+{
+"id": "bankcard",
+"zh": "我想开银行卡",
+"goal": "Mở thẻ ngân hàng",
+"vi": "Mở thẻ ngân hàng"
+},
+{
+"id": "parcel",
+"zh": "我要寄包裹",
+"goal": "Gửi bưu kiện",
+"vi": "Gửi bưu kiện"
+},
+{
+"id": "sharedbike",
+"zh": "车怎么骑走？",
+"goal": "Thuê xe đạp công cộng",
+"vi": "Đi xe đạp công cộng"
+},
+{
+"id": "phonerepair",
+"zh": "我的手机打不开了",
+"goal": "Giải thích máy hỏng chỗ nào",
+"vi": "Điện thoại hỏng"
+},
+{
+"id": "complaint",
+"zh": "我要投诉",
+"goal": "Khiếu nại một cách bình tĩnh",
+"vi": "Khiếu nại"
+},
+{
+"id": "borrowmoney",
+"zh": "能借我一点儿钱吗？",
+"goal": "Nhờ người khác giúp một việc khó nói",
+"vi": "Vay tiền"
+},
+{
+"id": "lostwallet",
+"zh": "您看见我的钱包了吗？",
+"goal": "Tìm lại đồ đã mất",
+"vi": "Mất ví"
+},
+{
+"id": "cinema",
+"zh": "两张票，谢谢",
+"goal": "Đi xem phim; ôn tập",
+"vi": "Đi xem phim"
+}
+],
+"series": []
+},
+{
+"title_vi": "Sức khỏe, bạn bè, du lịch",
+"texts": 25,
+"lessons": [
+{
+"id": "hospital",
+"zh": "你哪儿不舒服？",
+"goal": "Kể triệu chứng",
+"vi": "Ở bệnh viện"
+},
+{
+"id": "dentist",
+"zh": "我的牙很疼",
+"goal": "Đi khám răng",
+"vi": "Đi khám răng"
+},
+{
+"id": "allergy",
+"zh": "我对海鲜过敏",
+"goal": "Báo trước mình bị dị ứng",
+"vi": "Dị ứng"
+},
+{
+"id": "gym",
+"zh": "我想办一张卡",
+"goal": "Đăng ký tập gym",
+"vi": "Đi tập gym"
+},
+{
+"id": "birthday",
+"zh": "祝你生日快乐！",
+"goal": "Chúc mừng và tặng quà",
+"vi": "Tiệc sinh nhật"
+},
+{
+"id": "karaoke",
+"zh": "轮到你了！",
+"goal": "Hát karaoke cùng mọi người",
+"vi": "Đi hát karaoke"
+},
+{
+"id": "visa",
+"zh": "我需要办签证",
+"goal": "Nộp hồ sơ xin visa",
+"vi": "Xin visa"
+},
+{
+"id": "rentcar",
+"zh": "我想租一辆车",
+"goal": "Thuê xe",
+"vi": "Thuê xe"
+},
+{
+"id": "lost",
+"zh": "我迷路了",
+"goal": "Nhờ giúp khi lạc đường",
+"vi": "Lạc đường"
+},
+{
+"id": "holiday",
+"zh": "新年快乐！",
+"goal": "Chúc Tết; tổng kết khóa học",
+"vi": "Tết Nguyên đán"
+}
+],
+"series": []
+},
+{
+"title_vi": "Tin tức và điều kỳ thú khắp thế giới",
+"texts": 60,
+"lessons": [],
+"series": []
+}
+]
+},
+{
+"id": "c3",
+"hsk": 3,
+"title_vi": "Những câu chuyện và lựa chọn",
+"subtitle_vi": "Một con người, một khó khăn: chuyện gì xảy ra và họ đã làm gì",
+"cover_id": "campus",
+"modules": [
+{
+"title_vi": "Học tập",
+"texts": 24,
+"lessons": [
+{
+"id": "campus",
+"zh": "食堂阿姨",
+"goal": "Kể về một thói quen và một người tốt với mình",
+"vi": "Dì nhà ăn"
+},
+{
+"id": "driving",
+"zh": "我的学生当了教练",
+"goal": "Nói điều gì làm mình lo và điều gì đã giúp mình",
+"vi": "Học trò cũ thành thầy dạy lái"
+},
+{
+"id": "famoususy3",
+"zh": "差两分",
+"goal": "Kể về một ước mơ và điều còn thiếu",
+"vi": "Thiếu hai điểm"
+},
+{
+"id": "world3_kyushoku",
+"zh": "日本学校的午饭",
+"goal": "Mô tả các bước làm và việc của từng người",
+"vi": "Bữa trưa ở trường học Nhật Bản"
+},
+{
+"id": "world3_chinesebridge",
+"zh": "汉语桥",
+"goal": "Kể mình say mê điều gì và vì sao",
+"vi": "Nhịp cầu Hán ngữ"
+}
+],
+"series": []
+},
+{
+"title_vi": "Nhà và gia đình",
+"texts": 27,
+"lessons": [
+{
+"id": "xiaoming02",
+"zh": "小明洗碗",
+"goal": "Hướng dẫn từng bước",
+"vi": "Tiểu Minh học cách sống (2/15): Rửa bát"
+},
+{
+"id": "landlord",
+"zh": "按照合同",
+"goal": "Dựa vào hợp đồng để tìm cách giải quyết",
+"vi": "Theo hợp đồng"
+},
+{
+"id": "noisycity3",
+"zh": "楼上的小提琴",
+"goal": "Tả âm thanh và cảm nhận của mình",
+"vi": "Tiếng vĩ cầm trên tầng"
+},
+{
+"id": "bike",
+"zh": "车铃",
+"goal": "Kể hai việc xảy ra cùng lúc",
+"vi": "Tiếng chuông xe"
+},
+{
+"id": "moving",
+"zh": "搬不动的箱子",
+"goal": "Nói việc gì mình làm nổi, việc gì không",
+"vi": "Cái thùng không bê nổi"
+}
+],
+"series": [
+{
+"zh": "小明学过日子",
+"vi": "Tiểu Minh học cách sống",
+"n": 15,
+"first": "xiaoming01"
+}
+]
+},
+{
+"title_vi": "Công việc và tiền bạc",
+"texts": 38,
+"lessons": [
+{
+"id": "oddjobs01",
+"zh": "排队替身",
+"goal": "Mô tả một nghề khác thường",
+"vi": "Nghề kỳ lạ (1/20): Người xếp hàng thuê"
+},
+{
+"id": "oddjobs02",
+"zh": "闻香师",
+"goal": "Nói về mục tiêu và những điều phải kiêng",
+"vi": "Nghề kỳ lạ (2/20): Chuyên gia ngửi hương"
+},
+{
+"id": "promotion",
+"zh": "一杯咖啡",
+"goal": "Cảm ơn người dìu dắt mình",
+"vi": "Một cốc cà phê"
+},
+{
+"id": "parttime",
+"zh": "那条围巾",
+"goal": "Chọn một trong hai",
+"vi": "Chiếc khăn quàng"
+},
+{
+"id": "interview",
+"zh": "真话",
+"goal": "Trả lời thật về điểm yếu",
+"vi": "Nói thật"
+}
+],
+"series": [
+{
+"zh": "奇怪的职业",
+"vi": "Những nghề kỳ lạ",
+"n": 20,
+"first": "oddjobs01"
+}
+]
+},
+{
+"title_vi": "Sức khỏe và thể thao",
+"texts": 10,
+"lessons": [
+{
+"id": "marathon",
+"zh": "终点的牌子",
+"goal": "Kể về một mục tiêu khó",
+"vi": "Tấm biển ở đích"
+},
+{
+"id": "tcm",
+"zh": "老板推荐的中医",
+"goal": "Thuật lại lời khuyên của thầy thuốc",
+"vi": "Thầy thuốc sếp giới thiệu"
+},
+{
+"id": "tcmtheory3",
+"zh": "医生开的药方",
+"goal": "Nói về giấc ngủ và nếp sinh hoạt",
+"vi": "Đơn thuốc của thầy thuốc"
+},
+{
+"id": "basketball",
+"zh": "第二个罚球",
+"goal": "Kể về một lần thất bại và sự động viên",
+"vi": "Quả ném phạt thứ hai"
+},
+{
+"id": "world3_fuji",
+"zh": "半夜爬富士山",
+"goal": "Tả chuyến leo núi và cảm xúc",
+"vi": "Leo núi Phú Sĩ lúc nửa đêm"
+}
+],
+"series": []
+},
+{
+"title_vi": "Ẩm thực và lễ hội",
+"texts": 28,
+"lessons": [
+{
+"id": "cooking",
+"zh": "一盘甜的，一盘咸的",
+"goal": "Giải thích công thức và so sánh hương vị",
+"vi": "Một đĩa ngọt, một đĩa mặn"
+},
+{
+"id": "festivals01",
+"zh": "小年：灶王爷上天",
+"goal": "Kể về một phong tục ngày Tết",
+"vi": "Một năm qua các ngày lễ (1/15): Tiểu niên và ông Táo"
+},
+{
+"id": "festivals02",
+"zh": "除夕：年夜饭",
+"goal": "Tả mâm cơm ngày Tết",
+"vi": "Một năm qua các ngày lễ (2/15): Bữa cơm tất niên đêm Giao thừa"
+},
+{
+"id": "hometownfood",
+"zh": "两杯奶茶",
+"goal": "Kể về hương vị quê nhà",
+"vi": "Hai cốc trà sữa"
+},
+{
+"id": "nightmarket",
+"zh": "夜市里的发夹",
+"goal": "Tả một buổi dạo chợ và món đồ tìm được",
+"vi": "Những chiếc kẹp tóc ở chợ đêm"
+}
+],
+"series": [
+{
+"zh": "节日里的一年",
+"vi": "Một năm qua các ngày lễ",
+"n": 15,
+"first": "festivals01"
+}
+]
+},
+{
+"title_vi": "Du lịch",
+"texts": 20,
+"lessons": [
+{
+"id": "applyvisa3",
+"zh": "奶奶缝的护照套",
+"goal": "Kể về giấy tờ và nỗi hồi hộp",
+"vi": "Chiếc bao hộ chiếu bà khâu"
+},
+{
+"id": "airport",
+"zh": "两个机场",
+"goal": "Xử lý khi chuyến bay bị hoãn",
+"vi": "Hai sân bay"
+},
+{
+"id": "camping",
+"zh": "没有信号的山",
+"goal": "Bàn chuyện đi chơi cùng cả nhóm",
+"vi": "Ngọn núi không có sóng"
+},
+{
+"id": "museum",
+"zh": "手指印",
+"goal": "Để ý đến một chi tiết nhỏ",
+"vi": "Dấu vân tay"
+},
+{
+"id": "world3_ryokan",
+"zh": "住在日本的老宾馆",
+"goal": "Giải thích quy định của một nơi",
+"vi": "Nghỉ tại lữ quán truyền thống Nhật Bản"
+}
+],
+"series": []
+},
+{
+"title_vi": "Công nghệ và an toàn",
+"texts": 31,
+"lessons": [
+{
+"id": "onlinescam3",
+"zh": "九块九",
+"goal": "Nhận ra trò lừa và cảnh báo người khác",
+"vi": "Chín tệ chín hào"
+},
+{
+"id": "romancescam3",
+"zh": "每天晚上的电话",
+"goal": "Khéo léo cảnh báo người thân",
+"vi": "Cuộc gọi mỗi tối"
+},
+{
+"id": "aitranslate3",
+"zh": "“随便”",
+"goal": "Giải thích ý mình thật sự muốn nói",
+"vi": "“Tùy”"
+},
+{
+"id": "dataprivacy3",
+"zh": "唯一没有关的权限",
+"goal": "Giải thích mình cho phép ứng dụng những gì",
+"vi": "Quyền duy nhất tôi không tắt"
+},
+{
+"id": "world3_esports",
+"zh": "打游戏也能拿冠军",
+"goal": "Phản bác và đưa ví dụ",
+"vi": "Chơi game cũng giành được chức vô địch"
+}
+],
+"series": [
+{
+"zh": "网络新词小故事",
+"vi": "Từ lóng mới, chuyện mới",
+"n": 20,
+"first": "modernslang01"
+}
+]
+},
+{
+"title_vi": "Ngôn ngữ và văn hóa",
+"texts": 95,
+"lessons": [
+{
+"id": "riddles01",
+"zh": "太阳刚过地平线",
+"goal": "Giải thích cấu tạo một chữ Hán",
+"vi": "Câu chuyện chữ Hán (1/20): Mặt trời vừa qua đường chân trời"
+},
+{
+"id": "idioms01",
+"zh": "狐假虎威",
+"goal": "Kể lại một câu chuyện thành ngữ và vận dụng",
+"vi": "Câu chuyện đằng sau thành ngữ (1/15): Cáo mượn oai hùm"
+},
+{
+"id": "idioms02",
+"zh": "亡羊补牢",
+"goal": "Thuyết phục rằng sửa sai chưa bao giờ muộn",
+"vi": "Câu chuyện đằng sau thành ngữ (2/15): Mất dê mới sửa chuồng"
+},
+{
+"id": "kidrhymes02",
+"zh": "丢手绢：给小读者的一封信",
+"goal": "Giải thích luật chơi",
+"vi": "Vỗ tay nào (2/15): Đánh rơi khăn – lá thư gửi các bạn đọc nhỏ"
+},
+{
+"id": "artfamily01",
+"zh": "父亲的画室",
+"goal": "Tả một phòng vẽ và một con người",
+"vi": "Mực và ánh sáng (1/15): Phòng vẽ của cha"
+}
+],
+"series": [
+{
+"zh": "汉字的故事",
+"vi": "Câu chuyện chữ Hán",
+"n": 20,
+"first": "riddles01"
+},
+{
+"zh": "成语背后的故事",
+"vi": "Câu chuyện đằng sau thành ngữ",
+"n": 15,
+"first": "idioms01"
+},
+{
+"zh": "拍手歌：中国的童谣和游戏",
+"vi": "Vỗ tay nào: Đồng dao và trò chơi trẻ em Trung Quốc",
+"n": 15,
+"first": "kidrhymes01"
+},
+{
+"zh": "墨与光",
+"vi": "Mực và ánh sáng: Ba thế hệ nghệ sĩ",
+"n": 15,
+"first": "artfamily01"
+},
+{
+"zh": "未来的神话",
+"vi": "Thần thoại về tương lai",
+"n": 15,
+"first": "future01"
+}
+]
+}
+]
+},
+{
+"id": "c4",
+"hsk": 4,
+"title_vi": "Ý kiến và tranh luận, phần 1",
+"subtitle_vi": "Gia đình, tình yêu, công việc, thành phố: những câu hỏi gây tranh luận",
+"cover_id": "love01",
+"modules": [
+{
+"title_vi": "Gia đình và các thế hệ",
+"texts": 9,
+"lessons": [
+{
+"id": "letter",
+"zh": "给阿遥的信",
+"goal": "Sống xa gia đình có dễ không?",
+"vi": "Thư gửi A Dao"
+},
+{
+"id": "generationgap",
+"zh": "只有一个人能看见",
+"goal": "Ai nên nhường ai, cha mẹ hay con cái?",
+"vi": "Chỉ một người xem được"
+},
+{
+"id": "environment",
+"zh": "奶奶的塑料袋",
+"goal": "Những việc nhỏ có thay đổi được gì không?",
+"vi": "Những chiếc túi ni lông của bà"
+},
+{
+"id": "eldercare_companion4",
+"zh": "按小时收费",
+"goal": "Sự chăm sóc có mua được không?",
+"vi": "Tính tiền theo giờ"
+},
+{
+"id": "ai",
+"zh": "爸爸的搜索记录",
+"goal": "Máy móc có thay được cuộc gọi của con trai không?",
+"vi": "Những câu bố hỏi máy"
+}
+],
+"series": []
+},
+{
+"title_vi": "Tình yêu và các mối quan hệ",
+"texts": 34,
+"lessons": [
+{
+"id": "love01",
+"zh": "人民公园的相亲角",
+"goal": "Trong hôn nhân, điều kiện hay tình cảm quan trọng hơn?",
+"vi": "Tình yêu kiểu Trung Quốc (1/15): Chợ mai mối ở Công viên Nhân Dân"
+},
+{
+"id": "love02",
+"zh": "相亲饭",
+"goal": "Ai trả tiền trong buổi hẹn đầu tiên?",
+"vi": "Tình yêu kiểu Trung Quốc (2/15): Bữa tối xem mắt"
+},
+{
+"id": "quarrel02",
+"zh": "第二条：怎样开始一场架",
+"goal": "Những cuộc cãi vã thật ra bắt đầu từ đâu?",
+"vi": "Bí kíp cãi nhau (2/15): Làm sao để gây sự"
+},
+{
+"id": "love08",
+"zh": "见家长",
+"goal": "Làm sao để bố mẹ người yêu quý mình?",
+"vi": "Tình yêu kiểu Trung Quốc (8/15): Ra mắt bố mẹ"
+},
+{
+"id": "friendship_distance",
+"zh": "三个星期没有点赞",
+"goal": "Tình bạn có vượt qua được khoảng cách không?",
+"vi": "Ba tuần không một lượt thích"
+}
+],
+"series": [
+{
+"zh": "中国式爱情",
+"vi": "Tình yêu kiểu Trung Quốc",
+"n": 15,
+"first": "love01"
+},
+{
+"zh": "吵架秘籍（千万别学）",
+"vi": "Bí kíp cãi nhau (đừng học theo)",
+"n": 15,
+"first": "quarrel01"
+}
+]
+},
+{
+"title_vi": "Học hành và chọn đường",
+"texts": 42,
+"lessons": [
+{
+"id": "subject01",
+"zh": "数字里的光",
+"goal": "Có cần bằng cấp mới thành nhà khoa học không?",
+"vi": "Môn học yêu thích (1/15): Ánh sáng trong những con số"
+},
+{
+"id": "unichoice01",
+"zh": "一碗面和一千二百九十万人",
+"goal": "Ai chọn trường đại học, con cái hay bố mẹ?",
+"vi": "Học đại học ở đâu (1/15): Một bát mì và 12,9 triệu người"
+},
+{
+"id": "gapyear",
+"zh": "儿子的间隔年",
+"goal": "Một năm tạm nghỉ là nghỉ ngơi hay phí thời gian?",
+"vi": "Năm nghỉ giữa chừng của con trai"
+},
+{
+"id": "studylife4",
+"zh": "宿舍里的除夕",
+"goal": "Đón Tết xa nhà thế nào?",
+"vi": "Đêm giao thừa trong ký túc xá"
+},
+{
+"id": "charpairs4",
+"zh": "辫子",
+"goal": "Vì sao chỉ một chữ mà đổi cả ý nghĩa?",
+"vi": "Bím tóc"
+}
+],
+"series": [
+{
+"zh": "去哪儿上大学：父子俩的环球教育之旅",
+"vi": "Học đại học ở đâu: Hai cha con đi vòng quanh các trường trên thế giới",
+"n": 15,
+"first": "unichoice01"
+},
+{
+"zh": "我最喜欢的科目",
+"vi": "Môn học tôi yêu thích nhất",
+"n": 15,
+"first": "subject01"
+}
+]
+},
+{
+"title_vi": "Công việc và tiền bạc",
+"texts": 9,
+"lessons": [
+{
+"id": "overtime",
+"zh": "晚上十一点的消息",
+"goal": "Nhân viên giỏi có bắt buộc phải làm thêm giờ không?",
+"vi": "Những tin nhắn lúc mười một giờ đêm"
+},
+{
+"id": "courierlife",
+"zh": "最后一单",
+"goal": "Khách hàng có luôn luôn đúng không?",
+"vi": "Đơn cuối cùng"
+},
+{
+"id": "livestream",
+"zh": "晚上八点的直播间",
+"goal": "Vì sao người ta thích xem bán hàng trực tiếp?",
+"vi": "Phiên livestream lúc tám giờ tối"
+},
+{
+"id": "investmentscam4",
+"zh": "我的果园",
+"goal": "Vì sao người thông minh vẫn mắc bẫy lừa đảo?",
+"vi": "Vườn cây của tôi"
+},
+{
+"id": "ai_jobs4",
+"zh": "最后一个柜台",
+"goal": "Nên học gì khi máy móc làm thay việc của bạn?",
+"vi": "Quầy giao dịch cuối cùng"
+}
+],
+"series": []
+},
+{
+"title_vi": "Sức khỏe và giúp đỡ người khác",
+"texts": 39,
+"lessons": [
+{
+"id": "tcm01",
+"zh": "拜师学医",
+"goal": "Có nên bỏ một công việc tốt để theo đam mê?",
+"vi": "Bác sĩ Lâm (1/15): Bái sư học y"
+},
+{
+"id": "tcm02",
+"zh": "失眠的王叔叔",
+"goal": "Vì sao chúng ta mất ngủ?",
+"vi": "Bác sĩ Lâm (2/15): Chú Vương mất ngủ"
+},
+{
+"id": "firstaid01",
+"zh": "第一课：打电话",
+"goal": "Gọi cấp cứu thì phải nói gì?",
+"vi": "Lớp sơ cứu (1/20): Gọi cấp cứu thế nào"
+},
+{
+"id": "firstaid05",
+"zh": "第五课：按下去，别停",
+"goal": "Bạn có sẵn sàng giúp một người lạ không?",
+"vi": "Lớp sơ cứu (5/20): Ấn xuống, đừng dừng"
+},
+{
+"id": "slowliving",
+"zh": "走着走着",
+"goal": "Có cần phải làm kịp mọi thứ không?",
+"vi": "Đi mãi, đi mãi"
+}
+],
+"series": [
+{
+"zh": "急救课",
+"vi": "Lớp sơ cứu",
+"n": 20,
+"first": "firstaid01"
+},
+{
+"zh": "林医生的中医故事",
+"vi": "Chuyện Đông y của bác sĩ Lâm",
+"n": 15,
+"first": "tcm01"
+}
+]
+},
+{
+"title_vi": "Thành phố, làng quê, những chuyến đi",
+"texts": 11,
+"lessons": [
+{
+"id": "train",
+"zh": "最后十公里",
+"goal": "Có nên bắt chuyện với người ngồi cạnh trên tàu?",
+"vi": "Mười cây số cuối cùng"
+},
+{
+"id": "ev",
+"zh": "安静的车里",
+"goal": "Xe điện là tiện lợi hay chỉ là mốt?",
+"vi": "Trong chiếc xe yên tĩnh"
+},
+{
+"id": "citycountry",
+"zh": "网店里的辣椒酱",
+"goal": "Thành phố lớn hay quê nhà?",
+"vi": "Tương ớt trong cửa hàng online"
+},
+{
+"id": "greatwall",
+"zh": "砖上的手印",
+"goal": "Con người để lại gì cho lịch sử?",
+"vi": "Dấu tay trên viên gạch"
+},
+{
+"id": "ruralrevival",
+"zh": "村口的灯",
+"goal": "Người trẻ có trở về làng không?",
+"vi": "Ngọn đèn đầu làng"
+}
+],
+"series": []
+},
+{
+"title_vi": "Đời sống số",
+"texts": 22,
+"lessons": [
+{
+"id": "wechat",
+"zh": "没带手机的一天",
+"goal": "Bạn sống một ngày không có điện thoại được không?",
+"vi": "Một ngày quên điện thoại"
+},
+{
+"id": "shortvideo",
+"zh": "我是推荐算法",
+"goal": "Ai chọn những gì chúng ta xem?",
+"vi": "Tôi là thuật toán gợi ý"
+},
+{
+"id": "privacy",
+"zh": "搜索记录",
+"goal": "Đâu là ranh giới giữa quan tâm và theo dõi?",
+"vi": "Lịch sử tìm kiếm"
+},
+{
+"id": "deepfakescam4",
+"zh": "他从来不说“我想你”",
+"goal": "Làm sao biết đúng là con trai mình gọi?",
+"vi": "Nó chưa bao giờ nói “con nhớ bố”"
+},
+{
+"id": "games01",
+"zh": "公园里的车马炮",
+"goal": "Một bàn cờ dạy ta điều gì?",
+"vi": "Trò chơi nhân gian (1/15): Xe, Mã, Pháo trong công viên"
+}
+],
+"series": [
+{
+"zh": "游戏人间",
+"vi": "Trò chơi nhân gian: Người Trung Quốc chơi gì",
+"n": 15,
+"first": "games01"
+}
+]
+},
+{
+"title_vi": "Truyền thống và truyền thuyết",
+"texts": 52,
+"lessons": [
+{
+"id": "tea01",
+"zh": "拜师学茶",
+"goal": "Có học được cách thưởng thức không?",
+"vi": "Chuyện về trà (1/15): Bái sư học trà"
+},
+{
+"id": "midautumn",
+"zh": "被我一个人吃光的月饼",
+"goal": "Vì sao một vị mình không thích lại thành thân thương?",
+"vi": "Hộp bánh Trung thu tôi ăn hết một mình"
+},
+{
+"id": "chengyu_spear4",
+"zh": "矛和盾又打起来了",
+"goal": "Bạn đã bao giờ tự mâu thuẫn với mình chưa?",
+"vi": "Mâu và thuẫn lại đánh nhau rồi"
+},
+{
+"id": "soundtales01",
+"zh": "脖子上的大饼",
+"goal": "Truyện này buồn cười hay đáng sợ?",
+"vi": "Ùng ục, sụp soạp, hắt xì! Truyện dân gian rộn ràng âm thanh (1/15): Chiếc bánh trên cổ"
+},
+{
+"id": "journey01",
+"zh": "石头里蹦出来的猴子",
+"goal": "Vì sao ai cũng yêu Tôn Ngộ Không?",
+"vi": "Tây du ký (1/15): Chú khỉ nhảy ra từ hòn đá"
+}
+],
+"series": [
+{
+"zh": "茶的故事",
+"vi": "Chuyện về trà",
+"n": 15,
+"first": "tea01"
+},
+{
+"zh": "西游记",
+"vi": "Tây du ký",
+"n": 15,
+"first": "journey01"
+},
+{
+"zh": "咕噜咕噜：有声音的民间故事",
+"vi": "Ùng ục: truyện dân gian đầy âm thanh",
+"n": 15,
+"first": "soundtales01"
+}
+]
+}
+]
+},
+{
+"id": "c5",
+"hsk": 4,
+"title_vi": "Ý kiến và tranh luận, phần 2",
+"subtitle_vi": "Phần tiếp theo: truyện mới và câu hỏi mới",
+"cover_id": "unichoice02",
+"modules": [
+{
+"title_vi": "Gia đình và các thế hệ",
+"texts": 8,
+"lessons": [
+{
+"id": "petculture",
+"zh": "点赞最多的是猫",
+"goal": "Thú cưng là người nhà hay đồ chơi?",
+"vi": "Mèo được nhiều lượt thích nhất"
+},
+{
+"id": "opera",
+"zh": "唱得不对，可是有人听",
+"goal": "Có cần hiểu thì mới thưởng thức được không?",
+"vi": "Hát sai, nhưng có người nghe"
+},
+{
+"id": "parenting",
+"zh": "妈妈没有问出口的话",
+"goal": "Có nên ép con học không?",
+"vi": "Câu hỏi mẹ chưa từng nói ra"
+},
+{
+"id": "reading_habits",
+"zh": "爸爸的借书证",
+"goal": "Nghe sách nói có phải là đọc sách không?",
+"vi": "Thẻ thư viện của bố"
+},
+{
+"id": "housework_roles",
+"zh": "四十七件事",
+"goal": "Chia việc nhà thế nào cho công bằng?",
+"vi": "Bốn mươi bảy việc"
+}
+],
+"series": []
+},
+{
+"title_vi": "Tình yêu và các mối quan hệ",
+"texts": 7,
+"lessons": [
+{
+"id": "quarrel13",
+"zh": "第十三条：学会双标",
+"goal": "Ta có dễ dãi với mình hơn với người khác không?",
+"vi": "Bí kíp cãi nhau (13/15): Học cách tiêu chuẩn kép"
+},
+{
+"id": "love09",
+"zh": "彩礼",
+"goal": "Nói chuyện yêu mà nhắc đến tiền có hợp không?",
+"vi": "Tình yêu kiểu Trung Quốc (9/15): Sính lễ"
+},
+{
+"id": "quarrel10",
+"zh": "第十条：和父母顶嘴",
+"goal": "Vì sao chúng ta cãi nhau với bố mẹ?",
+"vi": "Bí kíp cãi nhau (10/15): Cãi lại bố mẹ"
+},
+{
+"id": "dating",
+"zh": "相亲角",
+"goal": "Chợ mai mối có giúp được gì không?",
+"vi": "Góc xem mắt"
+},
+{
+"id": "genderinequality4",
+"zh": "我没有问的那个问题",
+"goal": "Khi phỏng vấn, câu nào không được hỏi?",
+"vi": "Câu hỏi tôi đã không hỏi"
+}
+],
+"series": []
+},
+{
+"title_vi": "Học hành và chọn đường",
+"texts": 13,
+"lessons": [
+{
+"id": "unichoice02",
+"zh": "芬兰：课间的雪",
+"goal": "Trẻ con có cần thi cử không?",
+"vi": "Học đại học ở đâu (2/15): Phần Lan – tuyết giờ ra chơi"
+},
+{
+"id": "subject09",
+"zh": "刘翔讲体育",
+"goal": "Ngoài thể thao, thể thao còn dạy ta điều gì?",
+"vi": "Môn học yêu thích (9/15): Lưu Tường nói về thể dục"
+},
+{
+"id": "spacedrepetition4",
+"zh": "总是记不住的那个词",
+"goal": "Sáu mươi tuổi học ngoại ngữ có muộn không?",
+"vi": "Cái từ mãi không nhớ nổi"
+},
+{
+"id": "choosinguni4",
+"zh": "凌晨两点的回答",
+"goal": "Chọn trường theo xếp hạng hay theo đam mê?",
+"vi": "Câu trả lời lúc hai giờ sáng"
+},
+{
+"id": "toneconfusion4",
+"zh": "问和吻",
+"goal": "Bạn đã bao giờ nói nhầm một câu buồn cười chưa?",
+"vi": "Hỏi và hôn"
+}
+],
+"series": []
+},
+{
+"title_vi": "Công việc và tiền bạc",
+"texts": 9,
+"lessons": [
+{
+"id": "economiccrisis4",
+"zh": "爸爸的钢厂",
+"goal": "Có học được từ sai lầm của người khác không?",
+"vi": "Nhà máy thép của bố"
+},
+{
+"id": "happinessofficer4",
+"zh": "首席幸福官的加班",
+"goal": "Điều gì khiến người ta hạnh phúc ở chỗ làm?",
+"vi": "Giờ làm thêm của Giám đốc Hạnh phúc"
+},
+{
+"id": "life_xianyu",
+"zh": "闲鱼上什么都能买",
+"goal": "Bạn sẵn sàng trả tiền cho người lạ để làm gì?",
+"vi": "Trên Xianyu cái gì cũng mua được"
+},
+{
+"id": "taobaocun",
+"zh": "东风村的远方",
+"goal": "Một người thay đổi cả làng bằng cách nào?",
+"vi": "Phương xa của làng Đông Phong"
+},
+{
+"id": "digitalnomad",
+"zh": "互相羡慕",
+"goal": "Ai tự do hơn, người ở văn phòng hay người đi khắp nơi?",
+"vi": "Ghen tị lẫn nhau"
+}
+],
+"series": []
+},
+{
+"title_vi": "Sức khỏe và giúp đỡ người khác",
+"texts": 35,
+"lessons": [
+{
+"id": "sports01",
+"zh": "足球：给我一脚好球",
+"goal": "Vì sao hàng triệu người mê xem đá bóng?",
+"vi": "Bí mật của các môn thể thao (1/15): Bóng đá: Cho tôi một cú sút đẹp"
+},
+{
+"id": "wakeup01",
+"zh": "他睡着了",
+"goal": "Làm sao để nâng đỡ gia đình người bệnh?",
+"vi": "Chờ em tỉnh lại (1/15): Em chỉ đang ngủ thôi"
+},
+{
+"id": "tcm07",
+"zh": "望闻问切",
+"goal": "Không có máy móc, thầy thuốc nhìn thấy gì?",
+"vi": "Bác sĩ Lâm (7/15): Vọng, văn, vấn, thiết"
+},
+{
+"id": "noisehealth4",
+"zh": "听不见的声音",
+"goal": "Ta có nhận ra cái hại mình đã quen không?",
+"vi": "Những âm thanh không nghe thấy"
+},
+{
+"id": "story4_tennis",
+"zh": "网球场上的约会",
+"goal": "Có nên tìm lại bạn cũ không?",
+"vi": "Cuộc hẹn trên sân quần vợt"
+}
+],
+"series": [
+{
+"zh": "等你醒来",
+"vi": "Chờ em tỉnh lại: Những câu chuyện về lòng dũng cảm",
+"n": 15,
+"first": "wakeup01"
+},
+{
+"zh": "运动的秘密",
+"vi": "Bí mật của các môn thể thao",
+"n": 15,
+"first": "sports01"
+}
+]
+},
+{
+"title_vi": "Thành phố, làng quê, những chuyến đi",
+"texts": 25,
+"lessons": [
+{
+"id": "tulou",
+"zh": "石头的书，泥土的城",
+"goal": "Bạn có muốn cả họ cùng ở một nhà không?",
+"vi": "Cuốn sách bằng đá, tòa thành bằng đất"
+},
+{
+"id": "minimalism",
+"zh": "搬家七次的人",
+"goal": "Ta cần bao nhiêu đồ đạc?",
+"vi": "Người chuyển nhà bảy lần"
+},
+{
+"id": "chinatown",
+"zh": "格兰特街的名字",
+"goal": "Một người có thể có bao nhiêu cái tên?",
+"vi": "Một cái tên trên phố Grant"
+},
+{
+"id": "story4_wolf",
+"zh": "零下四十度",
+"goal": "Khi nào lùi bước là khôn ngoan?",
+"vi": "Âm bốn mươi độ"
+},
+{
+"id": "story4_bees",
+"zh": "救蜜蜂的女孩",
+"goal": "Một đứa trẻ có cứu được thiên nhiên không?",
+"vi": "Cô bé cứu những chú ong"
+}
+],
+"series": [
+{
+"zh": "动物在想什么",
+"vi": "Động vật đang nghĩ gì?",
+"n": 15,
+"first": "animalminds01"
+}
+]
+},
+{
+"title_vi": "Đời sống số",
+"texts": 7,
+"lessons": [
+{
+"id": "socialmedia",
+"zh": "电梯里的几十秒",
+"goal": "Ta trốn tránh điều gì trong chiếc điện thoại?",
+"vi": "Mấy chục giây trong thang máy"
+},
+{
+"id": "ai_companion4",
+"zh": "明天会下雨吗",
+"goal": "Một cái máy có thể bầu bạn với ta không?",
+"vi": "Mai có mưa không"
+},
+{
+"id": "digital_divide4",
+"zh": "屏幕上的毕业典礼",
+"goal": "Ai giúp người già dùng công nghệ?",
+"vi": "Lễ tốt nghiệp trên màn hình"
+},
+{
+"id": "games06",
+"zh": "星期五晚上八点",
+"goal": "Một thiếu niên nói gì khi đang chơi game?",
+"vi": "Trò chơi nhân gian (6/15): Tám giờ tối thứ Sáu"
+},
+{
+"id": "datacenter_carbon4",
+"zh": "在贵州算出来的回答",
+"goal": "Một câu hỏi cho máy tốn kém đến mức nào?",
+"vi": "Câu trả lời được tính ra ở Quý Châu"
+}
+],
+"series": []
+},
+{
+"title_vi": "Truyền thống và truyền thuyết",
+"texts": 65,
+"lessons": [
+{
+"id": "hanfu",
+"zh": "一件衣服的奥兰多",
+"goal": "Bộ áo ngày xưa là mốt hay ký ức?",
+"vi": "Orlando của một tấm áo"
+},
+{
+"id": "erhu",
+"zh": "湖边的二胡",
+"goal": "Nhạc công có cần chung một ngôn ngữ không?",
+"vi": "Cây đàn nhị bên hồ"
+},
+{
+"id": "chopsticks",
+"zh": "插在饭里的筷子",
+"goal": "Lỗi nào trên bàn ăn là ngượng nhất?",
+"vi": "Đôi đũa cắm vào bát cơm"
+},
+{
+"id": "popsongs10",
+"zh": "林俊杰：唱“江南”的新加坡人",
+"goal": "Một bài hát có kể được về một thành phố không?",
+"vi": "Nhạc pop Hoa ngữ (10/20): Lâm Tuấn Kiệt, chàng trai Singapore hát “Giang Nam”"
+},
+{
+"id": "mythancient01",
+"zh": "少了九个太阳",
+"goal": "Vì sao con người cần thần thoại về mặt trời?",
+"vi": "Thám tử Bạch Trạch: Thần thoại thượng cổ (1/8): Chín mặt trời mất tích"
+}
+],
+"series": [
+{
+"zh": "四大美女与三国",
+"vi": "Kinh điển Trung Hoa: Tứ đại mỹ nhân và Tam Quốc",
+"n": 15,
+"first": "classics01"
+},
+{
+"zh": "神探白泽：上古神话",
+"vi": "Thám tử Bạch Trạch: Thần thoại thượng cổ",
+"n": 8,
+"first": "mythancient01"
+},
+{
+"zh": "神探白泽",
+"vi": "Thám tử Bạch Trạch: Những vụ án từ thần thoại Trung Hoa",
+"n": 15,
+"first": "mythdetective01"
+},
+{
+"zh": "中国流行歌曲的故事",
+"vi": "Chuyện về nhạc pop Hoa ngữ",
+"n": 20,
+"first": "popsongs01"
+}
+]
+}
+]
+},
+{
+"id": "h5",
+"hsk": 5,
+"title_vi": "Chủ đề tự chọn",
+"subtitle_vi": "Chọn chủ đề bạn thích: lịch sử, viễn tưởng, tiền bạc, đời sống hôm nay",
+"cover_id": "redchamber01",
+"modules": [
+{
+"title_vi": "Lịch sử và thành phố",
+"texts": 35,
+"lessons": [],
+"series": [
+{
+"zh": "中国通史：从传说到今天",
+"vi": "Lịch sử Trung Quốc: Từ truyền thuyết đến hôm nay",
+"n": 20,
+"first": "dynasties01"
+},
+{
+"zh": "中国名城",
+"vi": "Những thành phố nổi tiếng của Trung Quốc",
+"n": 15,
+"first": "cities01"
+}
+]
+},
+{
+"title_vi": "Văn học cổ điển và chuyện kỳ ảo",
+"texts": 85,
+"lessons": [],
+"series": [
+{
+"zh": "红楼梦新说",
+"vi": "Hồng lâu mộng kể lại",
+"n": 20,
+"first": "redchamber01"
+},
+{
+"zh": "水浒传",
+"vi": "Thủy hử",
+"n": 15,
+"first": "shuihu01"
+},
+{
+"zh": "聊斋故事",
+"vi": "Chuyện Liêu Trai",
+"n": 15,
+"first": "liaozhai01"
+},
+{
+"zh": "聊斋故事（续）",
+"vi": "Chuyện Liêu Trai (phần 2)",
+"n": 15,
+"first": "liaozhai2_01"
+},
+{
+"zh": "诗词与歌曲的故事",
+"vi": "Chuyện đằng sau những bài thơ và bài hát nổi tiếng",
+"n": 20,
+"first": "classicpoems01"
+}
+]
+},
+{
+"title_vi": "Phá án và viễn tưởng",
+"texts": 50,
+"lessons": [],
+"series": [
+{
+"zh": "神探办案",
+"vi": "Thần thám phá án: Những vụ án ở Trung Quốc",
+"n": 15,
+"first": "detectives01"
+},
+{
+"zh": "科幻故事新编",
+"vi": "Khoa học viễn tưởng Trung Quốc",
+"n": 20,
+"first": "scifi01"
+},
+{
+"zh": "爷爷讲老行当",
+"vi": "Ông kể chuyện nghề xưa",
+"n": 15,
+"first": "oldjobs01"
+}
+]
+},
+{
+"title_vi": "Tiền bạc, tâm hồn, tay nghề",
+"texts": 45,
+"lessons": [],
+"series": [
+{
+"zh": "钱的学问",
+"vi": "Học về tiền",
+"n": 15,
+"first": "money01"
+},
+{
+"zh": "诊室笔记：一位精神科医生的故事",
+"vi": "Ghi chép phòng khám: Chuyện của một bác sĩ tâm thần",
+"n": 15,
+"first": "mindclinic01"
+},
+{
+"zh": "传艺：师父领进门",
+"vi": "Truyền nghề: Thầy dẫn vào cửa",
+"n": 15,
+"first": "craft01"
+}
+]
+},
+{
+"title_vi": "Đời sống hôm nay",
+"texts": 115,
+"lessons": [],
+"series": [
+{
+"zh": "当代文学故事",
+"vi": "Chuyện Trung Quốc đương đại",
+"n": 20,
+"first": "ruraltales01"
+},
+{
+"zh": "生活趣事",
+"vi": "Chuyện vui đời thường",
+"n": 20,
+"first": "funnytales01"
+}
+]
+},
+{
+"title_vi": "Món ngon và tin vui",
+"texts": 40,
+"lessons": [],
+"series": [
+{
+"zh": "中国美食做法",
+"vi": "Nấu món Trung Hoa",
+"n": 20,
+"first": "recipes01"
+},
+{
+"zh": "世界好消息",
+"vi": "Tin vui khắp thế giới",
+"n": 20,
+"first": "worldnews01"
+}
+]
+},
+{
+"title_vi": "Suy ngẫm và ngôn từ",
+"texts": 50,
+"lessons": [],
+"series": [
+{
+"zh": "文心：宋老师的写作课",
+"vi": "Văn tâm: Lớp tập làm văn của cô Tống",
+"n": 15,
+"first": "wenxin01"
+},
+{
+"zh": "很久很久以前：童话、梦和故事的力量",
+"vi": "Ngày xửa ngày xưa: Cổ tích, giấc mơ và những câu chuyện chữa lành",
+"n": 15,
+"first": "tales01"
+},
+{
+"zh": "现代禅",
+"vi": "Thiền hiện đại: Từ công án đến vật lý lượng tử",
+"n": 20,
+"first": "modernzen01"
+}
+]
+}
+]
+},
+{
+"id": "h6",
+"hsk": 6,
+"title_vi": "Nghề nghiệp và những chủ đề lớn",
+"subtitle_vi": "Tiếng Trung cho nghề nghiệp, kinh doanh và những câu chuyện lớn",
+"cover_id": "destinations01",
+"modules": [
+{
+"title_vi": "Tiếng Trung cho nghề nghiệp",
+"texts": 80,
+"lessons": [],
+"series": [
+{
+"zh": "医院与药店的故事",
+"vi": "Bác sĩ và nhà thuốc",
+"n": 20,
+"first": "medicine01"
+},
+{
+"zh": "法庭故事",
+"vi": "Tại phiên tòa: chuyện và từ vựng pháp luật",
+"n": 20,
+"first": "courtcases01"
+},
+{
+"zh": "科技与工程故事",
+"vi": "Công nghệ, máy tính và kỹ thuật",
+"n": 20,
+"first": "engineering01"
+},
+{
+"zh": "职业故事",
+"vi": "Nghề nghiệp: chuyện và từ vựng",
+"n": 20,
+"first": "professions01"
+}
+]
+},
+{
+"title_vi": "Kinh doanh và những công trình lớn",
+"texts": 60,
+"lessons": [],
+"series": [
+{
+"zh": "中国企业家的故事",
+"vi": "Doanh nghiệp Trung Quốc và người sáng lập",
+"n": 20,
+"first": "corporations01"
+},
+{
+"zh": "中国港口的故事",
+"vi": "Cảng biển Trung Quốc khắp thế giới",
+"n": 20,
+"first": "ports01"
+},
+{
+"zh": "中国建筑奇迹",
+"vi": "Kỳ quan công trình Trung Quốc",
+"n": 20,
+"first": "construction01"
+}
+]
+},
+{
+"title_vi": "Xã hội và tư tưởng",
+"texts": 75,
+"lessons": [],
+"series": [
+{
+"zh": "心理学小故事",
+"vi": "Tâm lý học dễ hiểu",
+"n": 20,
+"first": "psychology01"
+},
+{
+"zh": "人工智能的故事",
+"vi": "Trí tuệ nhân tạo: chủ đề nóng",
+"n": 20,
+"first": "aitopics01"
+},
+{
+"zh": "权力在谁手中：世界各国的政治制度",
+"vi": "Quyền lực trong tay ai: Thể chế chính trị các nước",
+"n": 20,
+"first": "govsystems01"
+},
+{
+"zh": "让人思考的书",
+"vi": "Những cuốn sách khiến ta suy ngẫm",
+"n": 15,
+"first": "thinkbooks01"
+}
+]
+},
+{
+"title_vi": "Lịch sử và màn ảnh",
+"texts": 75,
+"lessons": [],
+"series": [
+{
+"zh": "中国历史故事",
+"vi": "Lịch sử Trung Quốc: từ thời cổ đến hôm nay",
+"n": 20,
+"first": "chinahistory01"
+},
+{
+"zh": "宿舍夜话：深宫里的太监",
+"vi": "Chuyện đêm ký túc xá: Bí mật thái giám chốn thâm cung",
+"n": 15,
+"first": "palace01"
+},
+{
+"zh": "中国电视剧的故事",
+"vi": "Phim truyền hình Trung Quốc",
+"n": 20,
+"first": "dramas01"
+},
+{
+"zh": "中国名人故事",
+"vi": "Người Trung Quốc nổi tiếng",
+"n": 20,
+"first": "celebrities01"
+}
+]
+},
+{
+"title_vi": "Du lịch và ẩm thực",
+"texts": 60,
+"lessons": [],
+"series": [
+{
+"zh": "中国旅游胜地",
+"vi": "Những nơi đẹp ở Trung Quốc",
+"n": 20,
+"first": "destinations01"
+},
+{
+"zh": "著名餐厅",
+"vi": "Nhà hàng và quán ăn nổi tiếng",
+"n": 20,
+"first": "eateries01"
+},
+{
+"zh": "世界节俗深描",
+"vi": "Phong tục thế giới: Nhìn cận cảnh",
+"n": 20,
+"first": "worldrites01"
+}
+]
+},
+{
+"title_vi": "Hài hước và tương lai",
+"texts": 40,
+"lessons": [],
+"series": [
+{
+"zh": "中国幽默故事",
+"vi": "Chuyện cười Trung Quốc",
+"n": 20,
+"first": "humour01"
+},
+{
+"zh": "未来的样子",
+"vi": "Tương lai trong mắt các nền văn hóa",
+"n": 20,
+"first": "futurevisions01"
+}
+]
+},
+{
+"title_vi": "Ngôn ngữ đời sống",
+"texts": 57,
+"lessons": [],
+"series": []
+}
+]
+}
+]

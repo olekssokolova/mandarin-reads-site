@@ -1,0 +1,2346 @@
+[
+{
+"id": "c1",
+"hsk": 1,
+"title_ko": "첫 대화",
+"subtitle_ko": "인사부터 주문까지, 쉬운 상황 40가지",
+"cover_id": "cafe",
+"modules": [
+{
+"title_ko": "첫 만남",
+"texts": 25,
+"lessons": [
+{
+"id": "intro",
+"zh": "你好吗？",
+"goal": "인사하고 이름과 나라 말하기",
+"ko": "자기소개",
+"level": 1,
+"free": true
+},
+{
+"id": "intro",
+"zh": "我住在北京",
+"goal": "나이, 사는 곳, 취미 말하기",
+"ko": "자기소개",
+"level": 1,
+"free": true
+},
+{
+"id": "family",
+"zh": "你家有几口人？",
+"goal": "가족 소개하기",
+"ko": "우리 가족",
+"level": 1,
+"free": true
+},
+{
+"id": "friend",
+"zh": "她是谁？",
+"goal": "친구 소개하기",
+"ko": "제 친구",
+"level": 1,
+"free": true
+},
+{
+"id": "papa",
+"zh": "他在哪儿工作？",
+"goal": "어디에서 일하는지 말하기",
+"ko": "우리 아빠",
+"level": 1,
+"free": true
+},
+{
+"id": "cat",
+"zh": "它叫什么名字？",
+"goal": "반려동물 이야기하기",
+"ko": "제 아기 고양이",
+"level": 1,
+"free": true
+},
+{
+"id": "clock",
+"zh": "现在几点？",
+"goal": "시간 묻고 답하기",
+"ko": "지금 몇 시예요?",
+"level": 1,
+"free": true
+},
+{
+"id": "learnzh",
+"zh": "你会说汉语吗？",
+"goal": "할 줄 아는 것 말하기",
+"ko": "중국어 공부",
+"level": 1,
+"free": true
+},
+{
+"id": "phone",
+"zh": "你今天有时间吗？",
+"goal": "전화로 약속 잡기",
+"ko": "전화하기",
+"level": 1,
+"free": true
+},
+{
+"id": "newfriend1",
+"zh": "你是哪国人？",
+"goal": "새 친구 사귀기, 단원 복습",
+"ko": "외국인 친구",
+"level": 1,
+"free": true
+}
+],
+"series": []
+},
+{
+"title_ko": "음식, 쇼핑, 거리",
+"texts": 23,
+"lessons": [
+{
+"id": "cafe",
+"zh": "我想喝咖啡",
+"goal": "음료 주문하고 계산하기",
+"ko": "커피숍에서",
+"level": 1,
+"free": true
+},
+{
+"id": "breakfast",
+"zh": "你早上吃什么？",
+"goal": "무엇을 먹고 마시는지 말하기",
+"ko": "아침밥",
+"level": 1,
+"free": false
+},
+{
+"id": "fruit",
+"zh": "苹果多少钱一斤？",
+"goal": "무게로 사고 거스름돈 알아듣기",
+"ko": "과일을 사요",
+"level": 1,
+"free": false
+},
+{
+"id": "shop",
+"zh": "太贵了！",
+"goal": "값을 묻고 깎아 달라고 하기",
+"ko": "가게에서",
+"level": 1,
+"free": false
+},
+{
+"id": "convenience",
+"zh": "附近有便利店吗？",
+"goal": "편의점에서 필요한 것 찾기",
+"ko": "편의점",
+"level": 1,
+"free": false
+},
+{
+"id": "favoritefood",
+"zh": "我最喜欢吃饺子",
+"goal": "좋아하는 음식 말하기",
+"ko": "제가 가장 좋아하는 음식",
+"level": 1,
+"free": false
+},
+{
+"id": "tea1",
+"zh": "喝杯茶吧",
+"goal": "차 권하고 취향 말하기",
+"ko": "차 마시기",
+"level": 1,
+"free": false
+},
+{
+"id": "bus",
+"zh": "这是几路车？",
+"goal": "버스와 길 묻기",
+"ko": "버스를 타요",
+"level": 1,
+"free": false
+},
+{
+"id": "taxi",
+"zh": "你去哪儿？",
+"goal": "택시 기사에게 목적지 말하기",
+"ko": "택시 타기",
+"level": 1,
+"free": false
+},
+{
+"id": "restaurant",
+"zh": "服务员，买单！",
+"goal": "식사 주문하고 계산하기, 단원 복습",
+"ko": "식당에서",
+"level": 2,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "하루하루",
+"texts": 40,
+"lessons": [
+{
+"id": "myday",
+"zh": "我七点起床",
+"goal": "하루 일과 말하기",
+"ko": "저의 하루",
+"level": 1,
+"free": false
+},
+{
+"id": "room",
+"zh": "桌子上有什么？",
+"goal": "방 안 묘사하기",
+"ko": "내 방",
+"level": 1,
+"free": false
+},
+{
+"id": "weather",
+"zh": "今天天气怎么样？",
+"goal": "날씨 이야기하기",
+"ko": "오늘 날씨",
+"level": 1,
+"free": false
+},
+{
+"id": "hobby",
+"zh": "你喜欢做什么？",
+"goal": "잘하는 것과 취미 말하기",
+"ko": "제 취미",
+"level": 1,
+"free": false
+},
+{
+"id": "lostphone",
+"zh": "我的手机不见了",
+"goal": "물건을 잃어버렸을 때 도움 청하기",
+"ko": "휴대폰이 없어졌어요",
+"level": 2,
+"free": false
+},
+{
+"id": "shoes",
+"zh": "你穿多大号？",
+"goal": "사이즈 고르고 신어 보기",
+"ko": "신발 사기",
+"level": 1,
+"free": false
+},
+{
+"id": "haircut",
+"zh": "剪短一点儿",
+"goal": "원하는 머리 모양 설명하기",
+"ko": "머리를 잘라요",
+"level": 1,
+"free": false
+},
+{
+"id": "doctor1",
+"zh": "我肚子疼",
+"goal": "의사에게 아픈 곳 말하기",
+"ko": "병원에 가요",
+"level": 1,
+"free": true
+},
+{
+"id": "bday1",
+"zh": "生日快乐！",
+"goal": "날짜 말하고 축하하기",
+"ko": "제 생일",
+"level": 1,
+"free": false
+},
+{
+"id": "weekendplan1",
+"zh": "你周末做什么？",
+"goal": "주말 약속 정하기, 단원 복습",
+"ko": "주말 계획",
+"level": 1,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "중국 여행",
+"texts": 17,
+"lessons": [
+{
+"id": "trip",
+"zh": "你去过中国吗？",
+"goal": "가 본 곳과 가고 싶은 곳 말하기",
+"ko": "여행 가기",
+"level": 2,
+"free": true
+},
+{
+"id": "airport1",
+"zh": "我第一次坐飞机",
+"goal": "공항에서 출발하기",
+"ko": "공항에 가요",
+"level": 1,
+"free": false
+},
+{
+"id": "hotel1",
+"zh": "我的房间在几楼？",
+"goal": "호텔 체크인하고 방 묻기",
+"ko": "호텔에 묵어요",
+"level": 1,
+"free": false
+},
+{
+"id": "bank1",
+"zh": "我想开一个账户",
+"goal": "은행에서 계좌 만들기",
+"ko": "은행에 가요",
+"level": 1,
+"free": false
+},
+{
+"id": "subway1",
+"zh": "要换乘吗？",
+"goal": "지하철 타고 갈아타기",
+"ko": "지하철 타기",
+"level": 1,
+"free": false
+},
+{
+"id": "city",
+"zh": "河边有很多树",
+"goal": "도시의 모습과 위치 설명하기",
+"ko": "우리 도시",
+"level": 1,
+"free": false
+},
+{
+"id": "sick",
+"zh": "我有点儿咳嗽",
+"goal": "증상을 말하고 약 먹기",
+"ko": "저 아파요",
+"level": 1,
+"free": false
+},
+{
+"id": "gift",
+"zh": "我想买一个礼物",
+"goal": "선물 고르고 카드 쓰기",
+"ko": "생일 선물",
+"level": 1,
+"free": false
+},
+{
+"id": "trainride1",
+"zh": "火车几点到？",
+"goal": "기차 여행하기",
+"ko": "기차 타기",
+"level": 1,
+"free": false
+},
+{
+"id": "videocall1",
+"zh": "我过几天就回来",
+"goal": "영상 통화로 안부 전하기, 코스 마무리",
+"ko": "영상 통화",
+"level": 1,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "세계의 소식과 신기한 이야기",
+"texts": 94,
+"lessons": [],
+"series": []
+}
+]
+},
+{
+"id": "c2",
+"hsk": 2,
+"title_ko": "중국에서 살아가기",
+"subtitle_ko": "집, 직장, 은행, 병원의 일상",
+"cover_id": "trip",
+"modules": [
+{
+"title_ko": "집과 이웃",
+"texts": 22,
+"lessons": [
+{
+"id": "newhome",
+"zh": "我要租房子",
+"goal": "살 집 고르기",
+"ko": "집 구하기",
+"level": 2,
+"free": true
+},
+{
+"id": "roommate",
+"zh": "我的室友",
+"goal": "룸메이트와 함께 사는 이야기하기",
+"ko": "제 룸메이트",
+"level": 2,
+"free": false
+},
+{
+"id": "chores",
+"zh": "我正在打扫房间",
+"goal": "지금 하고 있는 일 말하기",
+"ko": "방 청소",
+"level": 2,
+"free": false
+},
+{
+"id": "noisyneighbor",
+"zh": "能小声一点儿吗？",
+"goal": "정중하게 불편 말하기",
+"ko": "시끄러운 이웃",
+"level": 2,
+"free": false
+},
+{
+"id": "elevatorbroken",
+"zh": "电梯坏了",
+"goal": "고장 알리기",
+"ko": "엘리베이터가 고장 났어요",
+"level": 2,
+"free": false
+},
+{
+"id": "blackout",
+"zh": "停电了！",
+"goal": "정전에 대처하기",
+"ko": "정전",
+"level": 2,
+"free": false
+},
+{
+"id": "recycling",
+"zh": "这是什么垃圾？",
+"goal": "분리배출 하는 법 알아보기",
+"ko": "쓰레기 분리배출",
+"level": 2,
+"free": false
+},
+{
+"id": "umbrella",
+"zh": "借我一把伞吧",
+"goal": "물건 빌리고 빌려주기",
+"ko": "우산을 깜빡했어요",
+"level": 2,
+"free": false
+},
+{
+"id": "delivery",
+"zh": "我点了外卖",
+"goal": "배달 음식 시키기",
+"ko": "배달 음식 시키기",
+"level": 2,
+"free": false
+},
+{
+"id": "dorm2",
+"zh": "宿舍住几个人？",
+"goal": "기숙사 생활 소개하기, 단원 복습",
+"ko": "대학 기숙사",
+"level": 2,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "공부와 일",
+"texts": 27,
+"lessons": [
+{
+"id": "studyinchina2",
+"zh": "我来中国留学",
+"goal": "유학 온 이유 말하기",
+"ko": "중국 유학",
+"level": 2,
+"free": false
+},
+{
+"id": "library",
+"zh": "这本书能借多久？",
+"goal": "책 빌리기",
+"ko": "도서관에서",
+"level": 2,
+"free": false
+},
+{
+"id": "exam",
+"zh": "你准备好了吗？",
+"goal": "시험 이야기하기",
+"ko": "시험",
+"level": 2,
+"free": false
+},
+{
+"id": "tutor",
+"zh": "慢慢来",
+"goal": "설명하고 칭찬하기",
+"ko": "과외 선생님",
+"level": 2,
+"free": false
+},
+{
+"id": "resume",
+"zh": "我快毕业了",
+"goal": "경력과 경험 말하기",
+"ko": "이력서 쓰기",
+"level": 2,
+"free": false
+},
+{
+"id": "firstday",
+"zh": "请多关照",
+"goal": "첫 출근 날 인사하기",
+"ko": "첫 출근",
+"level": 2,
+"free": false
+},
+{
+"id": "job",
+"zh": "我在公司工作",
+"goal": "하는 일 설명하기",
+"ko": "제 일",
+"level": 2,
+"free": false
+},
+{
+"id": "colleague",
+"zh": "你是从哪儿来的？",
+"goal": "새 동료 도와주기",
+"ko": "새 동료",
+"level": 2,
+"free": false
+},
+{
+"id": "traffic",
+"zh": "我可能要晚到",
+"goal": "늦는다고 미리 알리기",
+"ko": "길이 막혀요",
+"level": 2,
+"free": false
+},
+{
+"id": "homesick",
+"zh": "我有点儿想家",
+"goal": "마음을 표현하기, 단원 복습",
+"ko": "집이 그리워요",
+"level": 2,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "도시 생활",
+"texts": 25,
+"lessons": [
+{
+"id": "grocery",
+"zh": "我要买的东西太多了",
+"goal": "목록대로 장보기",
+"ko": "마트에서 장보기",
+"level": 2,
+"free": false
+},
+{
+"id": "online",
+"zh": "我想换一件小的",
+"goal": "산 물건 교환하기",
+"ko": "인터넷 쇼핑",
+"level": 2,
+"free": false
+},
+{
+"id": "bankcard",
+"zh": "我想开银行卡",
+"goal": "은행 카드 만들기",
+"ko": "은행 카드 만들기",
+"level": 2,
+"free": false
+},
+{
+"id": "parcel",
+"zh": "我要寄包裹",
+"goal": "소포 보내기",
+"ko": "소포 부치기",
+"level": 2,
+"free": false
+},
+{
+"id": "sharedbike",
+"zh": "车怎么骑走？",
+"goal": "공유 자전거 빌리기",
+"ko": "공유 자전거 타기",
+"level": 2,
+"free": false
+},
+{
+"id": "phonerepair",
+"zh": "我的手机打不开了",
+"goal": "고장 난 곳 설명하기",
+"ko": "휴대폰이 고장 났어요",
+"level": 2,
+"free": false
+},
+{
+"id": "complaint",
+"zh": "我要投诉",
+"goal": "차분하게 불만 접수하기",
+"ko": "불만 접수",
+"level": 2,
+"free": false
+},
+{
+"id": "borrowmoney",
+"zh": "能借我一点儿钱吗？",
+"goal": "어려운 부탁하기",
+"ko": "돈 빌리기",
+"level": 2,
+"free": false
+},
+{
+"id": "lostwallet",
+"zh": "您看见我的钱包了吗？",
+"goal": "잃어버린 물건 되찾기",
+"ko": "지갑을 잃어버렸어요",
+"level": 2,
+"free": false
+},
+{
+"id": "cinema",
+"zh": "两张票，谢谢",
+"goal": "영화 보러 가기, 단원 복습",
+"ko": "영화 보기",
+"level": 2,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "건강, 친구, 여행",
+"texts": 30,
+"lessons": [
+{
+"id": "hospital",
+"zh": "你哪儿不舒服？",
+"goal": "증상 설명하기",
+"ko": "병원에서",
+"level": 2,
+"free": true
+},
+{
+"id": "dentist",
+"zh": "我的牙很疼",
+"goal": "치과 진료 받기",
+"ko": "치과에 가요",
+"level": 2,
+"free": false
+},
+{
+"id": "allergy",
+"zh": "我对海鲜过敏",
+"goal": "알레르기 알리기",
+"ko": "알레르기",
+"level": 2,
+"free": false
+},
+{
+"id": "gym",
+"zh": "我想办一张卡",
+"goal": "헬스장 등록하기",
+"ko": "헬스장에 가요",
+"level": 2,
+"free": false
+},
+{
+"id": "birthday",
+"zh": "祝你生日快乐！",
+"goal": "축하하고 선물 건네기",
+"ko": "생일 파티",
+"level": 2,
+"free": false
+},
+{
+"id": "karaoke",
+"zh": "轮到你了！",
+"goal": "함께 어울려 놀기",
+"ko": "노래방",
+"level": 2,
+"free": false
+},
+{
+"id": "visa",
+"zh": "我需要办签证",
+"goal": "서류 준비하고 제출하기",
+"ko": "비자 받기",
+"level": 2,
+"free": false
+},
+{
+"id": "rentcar",
+"zh": "我想租一辆车",
+"goal": "차 빌리기",
+"ko": "렌터카",
+"level": 2,
+"free": false
+},
+{
+"id": "lost",
+"zh": "我迷路了",
+"goal": "길을 잃었을 때 도움 청하기",
+"ko": "길을 잃었어요",
+"level": 2,
+"free": false
+},
+{
+"id": "holiday",
+"zh": "新年快乐！",
+"goal": "명절 인사하기, 코스 마무리",
+"ko": "춘절",
+"level": 2,
+"free": false
+}
+],
+"series": [
+{
+"zh": "旅行小妙招",
+"ko": "여행 꿀팁",
+"n": 6,
+"first": "traveltips01"
+}
+]
+},
+{
+"title_ko": "세계의 소식과 신기한 이야기",
+"texts": 66,
+"lessons": [],
+"series": []
+}
+]
+},
+{
+"id": "c3",
+"hsk": 3,
+"title_ko": "이야기와 선택",
+"subtitle_ko": "어려움 앞에 선 사람들의 이야기",
+"cover_id": "campus",
+"modules": [
+{
+"title_ko": "공부",
+"texts": 25,
+"lessons": [
+{
+"id": "campus",
+"zh": "食堂阿姨",
+"goal": "나의 습관과 친절한 사람 이야기하기",
+"ko": "식당 아주머니",
+"level": 3,
+"free": true
+},
+{
+"id": "driving",
+"zh": "我的学生当了教练",
+"goal": "걱정되는 일과 힘이 된 것 설명하기",
+"ko": "내 제자가 강사가 되었다",
+"level": 3,
+"free": true
+},
+{
+"id": "famoususy3",
+"zh": "差两分",
+"goal": "꿈과 아쉽게 모자랐던 순간 이야기하기",
+"ko": "2점 차이",
+"level": 3,
+"free": true
+},
+{
+"id": "world3_kyushoku",
+"zh": "日本学校的午饭",
+"goal": "순서와 맡은 일 설명하기",
+"ko": "일본 학교의 급식",
+"level": 3,
+"free": false
+},
+{
+"id": "world3_chinesebridge",
+"zh": "汉语桥",
+"goal": "좋아하게 된 것과 그 이유 말하기",
+"ko": "한어교",
+"level": 3,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "집과 가족",
+"texts": 11,
+"lessons": [
+{
+"id": "grandparents",
+"zh": "奶奶的群",
+"goal": "생각과 달랐던 가족의 하루 전하기",
+"ko": "할머니의 단톡방",
+"level": 3,
+"free": false
+},
+{
+"id": "landlord",
+"zh": "按照合同",
+"goal": "계약서를 근거로 해결책 찾기",
+"ko": "계약서대로",
+"level": 3,
+"free": false
+},
+{
+"id": "noisycity3",
+"zh": "楼上的小提琴",
+"goal": "소리를 묘사하고 내 느낌 말하기",
+"ko": "위층의 바이올린",
+"level": 3,
+"free": false
+},
+{
+"id": "bike",
+"zh": "车铃",
+"goal": "동시에 하는 두 가지 일 말하기",
+"ko": "자전거 벨",
+"level": 3,
+"free": false
+},
+{
+"id": "moving",
+"zh": "搬不动的箱子",
+"goal": "할 수 있는 것과 없는 것 말하기",
+"ko": "들 수 없는 상자",
+"level": 3,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "일과 돈",
+"texts": 39,
+"lessons": [
+{
+"id": "oddjobs01",
+"zh": "排队替身",
+"goal": "색다른 직업 소개하기",
+"ko": "이색 직업 (1/20): 줄 서기 대행",
+"level": 3,
+"free": true
+},
+{
+"id": "oddjobs02",
+"zh": "闻香师",
+"goal": "목표와 지켜야 할 제한 설명하기",
+"ko": "이색 직업 (2/20): 조향사",
+"level": 3,
+"free": true
+},
+{
+"id": "promotion",
+"zh": "一杯咖啡",
+"goal": "이끌어 준 사람에게 고마움 전하기",
+"ko": "커피 한 잔",
+"level": 3,
+"free": false
+},
+{
+"id": "parttime",
+"zh": "那条围巾",
+"goal": "둘 중 하나를 고르고 이유 말하기",
+"ko": "그 목도리",
+"level": 3,
+"free": false
+},
+{
+"id": "interview",
+"zh": "真话",
+"goal": "나의 약점을 솔직하게 답하기",
+"ko": "솔직한 대답",
+"level": 3,
+"free": false
+}
+],
+"series": [
+{
+"zh": "奇怪的职业",
+"ko": "이색 직업",
+"n": 20,
+"first": "oddjobs01"
+}
+]
+},
+{
+"title_ko": "건강과 운동",
+"texts": 10,
+"lessons": [
+{
+"id": "marathon",
+"zh": "终点的牌子",
+"goal": "힘든 목표 이야기하기",
+"ko": "결승선의 피켓",
+"level": 3,
+"free": true
+},
+{
+"id": "tcm",
+"zh": "老板推荐的中医",
+"goal": "의사의 조언 전하기",
+"ko": "사장님이 추천한 중의사",
+"level": 3,
+"free": false
+},
+{
+"id": "tcmtheory3",
+"zh": "医生开的药方",
+"goal": "잠과 생활 습관 이야기하기",
+"ko": "의사가 써 준 처방",
+"level": 3,
+"free": false
+},
+{
+"id": "basketball",
+"zh": "第二个罚球",
+"goal": "실패와 응원 이야기하기",
+"ko": "두 번째 자유투",
+"level": 3,
+"free": false
+},
+{
+"id": "world3_fuji",
+"zh": "半夜爬富士山",
+"goal": "산에 오른 과정과 느낌 묘사하기",
+"ko": "한밤중에 후지산 오르기",
+"level": 3,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "음식과 명절",
+"texts": 13,
+"lessons": [
+{
+"id": "cooking",
+"zh": "一盘甜的，一盘咸的",
+"goal": "요리법을 설명하고 맛 비교하기",
+"ko": "단 접시 하나, 짠 접시 하나",
+"level": 3,
+"free": true
+},
+{
+"id": "vegetarian",
+"zh": "一桌子素菜",
+"goal": "달라진 식성과 가족의 마음 이야기하기",
+"ko": "채소 반찬만 가득한 밥상",
+"level": 3,
+"free": false
+},
+{
+"id": "world3_xmascake",
+"zh": "日本的圣诞节",
+"goal": "다른 나라의 명절 풍습 소개하기",
+"ko": "일본의 크리스마스",
+"level": 3,
+"free": false
+},
+{
+"id": "hometownfood",
+"zh": "两杯奶茶",
+"goal": "고향의 맛 이야기하기",
+"ko": "밀크티 두 잔",
+"level": 3,
+"free": false
+},
+{
+"id": "nightmarket",
+"zh": "夜市里的发夹",
+"goal": "나들이와 뜻밖의 발견 묘사하기",
+"ko": "야시장의 머리핀",
+"level": 3,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "여행",
+"texts": 20,
+"lessons": [
+{
+"id": "applyvisa3",
+"zh": "奶奶缝的护照套",
+"goal": "서류 준비와 떨리는 마음 이야기하기",
+"ko": "할머니가 만들어 준 여권 커버",
+"level": 3,
+"free": false
+},
+{
+"id": "airport",
+"zh": "两个机场",
+"goal": "비행기 지연에 대처하기",
+"ko": "두 공항",
+"level": 3,
+"free": false
+},
+{
+"id": "camping",
+"zh": "没有信号的山",
+"goal": "여럿이 함께 여행 계획하기",
+"ko": "신호가 없는 산",
+"level": 3,
+"free": false
+},
+{
+"id": "museum",
+"zh": "手指印",
+"goal": "작은 부분을 눈여겨보고 설명하기",
+"ko": "손가락 자국",
+"level": 3,
+"free": false
+},
+{
+"id": "world3_ryokan",
+"zh": "住在日本的老宾馆",
+"goal": "그곳의 규칙 설명하기",
+"ko": "일본의 전통 여관에 묵다",
+"level": 3,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "기술과 안전",
+"texts": 33,
+"lessons": [
+{
+"id": "onlinescam3",
+"zh": "九块九",
+"goal": "사기를 알아채고 주의 주기",
+"ko": "9.9위안",
+"level": 3,
+"free": false
+},
+{
+"id": "romancescam3",
+"zh": "每天晚上的电话",
+"goal": "가까운 사람을 부드럽게 말리기",
+"ko": "매일 밤의 전화",
+"level": 3,
+"free": false
+},
+{
+"id": "aitranslate3",
+"zh": "“随便”",
+"goal": "내 말의 뜻을 다시 설명하기",
+"ko": "“아무거나”",
+"level": 3,
+"free": false
+},
+{
+"id": "dataprivacy3",
+"zh": "唯一没有关的权限",
+"goal": "허용하는 권한 설명하기",
+"ko": "끄지 않은 단 하나의 권한",
+"level": 3,
+"free": false
+},
+{
+"id": "world3_esports",
+"zh": "打游戏也能拿冠军",
+"goal": "반대 의견을 말하고 예 들기",
+"ko": "게임으로도 챔피언이 될 수 있다",
+"level": 3,
+"free": false
+}
+],
+"series": [
+{
+"zh": "网络新词小故事",
+"ko": "신조어 이야기",
+"n": 20,
+"first": "modernslang01"
+}
+]
+},
+{
+"title_ko": "언어와 문화",
+"texts": 80,
+"lessons": [
+{
+"id": "riddles01",
+"zh": "太阳刚过地平线",
+"goal": "한자의 짜임 설명하기",
+"ko": "한자 이야기 (1/20): 지평선 위로 막 떠오른 해",
+"level": 3,
+"free": true
+},
+{
+"id": "chengyu3_3",
+"zh": "画蛇添足",
+"goal": "사족(蛇足) 이야기를 전하고 활용하기",
+"ko": "뱀에 다리를 그리면",
+"level": 3,
+"free": false
+},
+{
+"id": "chengyu4_3",
+"zh": "井底之蛙",
+"goal": "우물 안 개구리 이야기로 생각 바꾸기",
+"ko": "우물 안 개구리",
+"level": 3,
+"free": false
+},
+{
+"id": "kidrhymes02",
+"zh": "丢手绢：给小读者的一封信",
+"goal": "놀이 규칙 설명하기",
+"ko": "손뼉 치며 부르는 노래 (2/15): 수건돌리기: 어린 독자에게 보내는 편지",
+"level": 3,
+"free": true
+},
+{
+"id": "artfamily01",
+"zh": "父亲的画室",
+"goal": "화실과 인물 묘사하기",
+"ko": "먹과 빛 (1/15): 아버지의 화실",
+"level": 3,
+"free": true
+}
+],
+"series": [
+{
+"zh": "墨与光",
+"ko": "먹과 빛: 삼대에 걸친 예술가 가족",
+"n": 15,
+"first": "artfamily01"
+},
+{
+"zh": "汉字谜语",
+"ko": "한자 이야기",
+"n": 20,
+"first": "riddles01"
+},
+{
+"zh": "拍手歌：中国的童谣和游戏",
+"ko": "손뼉 치며 부르는 노래: 중국의 동요와 놀이",
+"n": 15,
+"first": "kidrhymes01"
+},
+{
+"zh": "未来的神话",
+"ko": "미래의 신화",
+"n": 15,
+"first": "future01"
+}
+]
+}
+]
+},
+{
+"id": "c4",
+"hsk": 4,
+"title_ko": "생각과 토론 1",
+"subtitle_ko": "가족, 사랑, 일에 관한 여러 생각",
+"cover_id": "letter",
+"modules": [
+{
+"title_ko": "가족과 세대",
+"texts": 8,
+"lessons": [
+{
+"id": "letter",
+"zh": "给阿遥的信",
+"goal": "가족과 멀리 떨어져 살아도 괜찮을까?",
+"ko": "아야오에게 보내는 편지",
+"level": 4,
+"free": true
+},
+{
+"id": "generationgap",
+"zh": "只有一个人能看见",
+"goal": "부모와 자식, 누가 양보해야 할까?",
+"ko": "단 한 사람만 볼 수 있는",
+"level": 4,
+"free": false
+},
+{
+"id": "environment",
+"zh": "奶奶的塑料袋",
+"goal": "작은 실천이 무언가를 바꿀까?",
+"ko": "할머니의 비닐봉지",
+"level": 4,
+"free": false
+},
+{
+"id": "eldercare_companion4",
+"zh": "按小时收费",
+"goal": "돌봄을 돈으로 살 수 있을까?",
+"ko": "시간당 요금",
+"level": 4,
+"free": false
+},
+{
+"id": "ai",
+"zh": "爸爸的搜索记录",
+"goal": "기술이 자식의 전화를 대신할 수 있을까?",
+"ko": "아빠의 검색 기록",
+"level": 4,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "사랑과 관계",
+"texts": 20,
+"lessons": [
+{
+"id": "love_raopingru",
+"zh": "平如画美棠",
+"goal": "평생 가는 사랑은 무엇으로 이루어질까?",
+"ko": "핑루가 그린 메이탕",
+"level": 4,
+"free": false
+},
+{
+"id": "life_prenup",
+"zh": "结婚前，先签合同",
+"goal": "결혼 전에 돈 이야기를 해도 될까?",
+"ko": "결혼 전에 계약서부터",
+"level": 4,
+"free": false
+},
+{
+"id": "quarrel02",
+"zh": "第二条：怎样开始一场架",
+"goal": "싸움은 사실 무엇에서 시작될까?",
+"ko": "말싸움 비법 (2/15): 둘째, 싸움은 이렇게 시작한다",
+"level": 4,
+"free": true
+},
+{
+"id": "love_statue",
+"zh": "图书馆前的铜像",
+"goal": "사랑은 말로 해야만 전해질까?",
+"ko": "도서관 앞의 동상",
+"level": 4,
+"free": false
+},
+{
+"id": "friendship_distance",
+"zh": "三个星期没有点赞",
+"goal": "우정은 거리를 이겨 낼까?",
+"ko": "3주 동안 없던 좋아요",
+"level": 4,
+"free": false
+}
+],
+"series": [
+{
+"zh": "吵架秘籍（千万别学）",
+"ko": "말싸움 비법 (절대 따라 하지 마세요)",
+"n": 15,
+"first": "quarrel01"
+}
+]
+},
+{
+"title_ko": "공부와 진로",
+"texts": 42,
+"lessons": [
+{
+"id": "subject01",
+"zh": "数字里的光",
+"goal": "과학자가 되려면 꼭 학위가 필요할까?",
+"ko": "내가 좋아하는 과목 (1/15): 숫자 속의 빛",
+"level": 4,
+"free": true
+},
+{
+"id": "unichoice01",
+"zh": "一碗面和一千二百九十万人",
+"goal": "대학은 누가 골라야 할까, 자녀일까 부모일까?",
+"ko": "어디서 공부할까 (1/15): 국수 한 그릇과 1,290만 명",
+"level": 4,
+"free": true
+},
+{
+"id": "gapyear",
+"zh": "儿子的间隔年",
+"goal": "갭이어는 휴식일까, 시간 낭비일까?",
+"ko": "아들의 갭이어",
+"level": 4,
+"free": false
+},
+{
+"id": "studylife4",
+"zh": "宿舍里的除夕",
+"goal": "집을 떠나 맞는 명절, 어떻게 보낼까?",
+"ko": "기숙사의 섣달그믐",
+"level": 4,
+"free": false
+},
+{
+"id": "charpairs4",
+"zh": "辫子",
+"goal": "한자 하나가 왜 뜻을 모두 바꿀까?",
+"ko": "땋은 머리",
+"level": 4,
+"free": true
+}
+],
+"series": [
+{
+"zh": "去哪儿上大学：父子俩的环球教育之旅",
+"ko": "어디서 공부할까: 아버지와 아들의 세계 교육 여행",
+"n": 15,
+"first": "unichoice01"
+},
+{
+"zh": "我最喜欢的科目",
+"ko": "내가 좋아하는 과목",
+"n": 15,
+"first": "subject01"
+}
+]
+},
+{
+"title_ko": "일과 돈",
+"texts": 8,
+"lessons": [
+{
+"id": "overtime",
+"zh": "晚上十一点的消息",
+"goal": "좋은 직원은 꼭 야근해야 할까?",
+"ko": "밤 열한 시의 메시지",
+"level": 4,
+"free": false
+},
+{
+"id": "courierlife",
+"zh": "最后一单",
+"goal": "손님은 언제나 옳을까?",
+"ko": "마지막 주문",
+"level": 4,
+"free": false
+},
+{
+"id": "livestream",
+"zh": "晚上八点的直播间",
+"goal": "사람들은 왜 라이브 쇼핑을 볼까?",
+"ko": "저녁 여덟 시의 라이브 방송",
+"level": 4,
+"free": false
+},
+{
+"id": "investmentscam4",
+"zh": "我的果园",
+"goal": "똑똑한 사람도 왜 사기를 당할까?",
+"ko": "나의 과수원",
+"level": 4,
+"free": false
+},
+{
+"id": "ai_jobs4",
+"zh": "最后一个柜台",
+"goal": "기계가 내 일을 한다면 무엇을 배워야 할까?",
+"ko": "마지막 창구",
+"level": 4,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "건강과 도움",
+"texts": 38,
+"lessons": [
+{
+"id": "tcm01",
+"zh": "拜师学医",
+"goal": "소명을 위해 좋은 직장을 그만둬도 될까?",
+"ko": "린 선생님 (1/15): 제자가 되다",
+"level": 4,
+"free": true
+},
+{
+"id": "tcm02",
+"zh": "失眠的王叔叔",
+"goal": "우리는 왜 잠들지 못할까?",
+"ko": "린 선생님 (2/15): 잠 못 드는 왕 아저씨",
+"level": 4,
+"free": true
+},
+{
+"id": "firstaid01",
+"zh": "第一课：打电话",
+"goal": "구급차를 부를 때 무엇을 말해야 할까?",
+"ko": "응급처치 교실 (1/20): 전화 걸기",
+"level": 4,
+"free": true
+},
+{
+"id": "firstaid05",
+"zh": "第五课：按下去，别停",
+"goal": "모르는 사람을 도울 준비가 되어 있을까?",
+"ko": "응급처치 교실 (5/20): 꾹 누르고, 멈추지 마세요",
+"level": 4,
+"free": false
+},
+{
+"id": "slowliving",
+"zh": "走着走着",
+"goal": "모든 일을 다 해내야 할까?",
+"ko": "걷다 보니",
+"level": 4,
+"free": false
+}
+],
+"series": [
+{
+"zh": "急救课",
+"ko": "응급처치 교실",
+"n": 20,
+"first": "firstaid01"
+},
+{
+"zh": "林医生的中医故事",
+"ko": "린 선생님의 중의학 이야기",
+"n": 15,
+"first": "tcm01"
+}
+]
+},
+{
+"title_ko": "도시, 시골, 길",
+"texts": 9,
+"lessons": [
+{
+"id": "train",
+"zh": "最后十公里",
+"goal": "옆자리 사람과 이야기를 나눌까?",
+"ko": "마지막 10킬로미터",
+"level": 4,
+"free": false
+},
+{
+"id": "ev",
+"zh": "安静的车里",
+"goal": "전기차는 편리함일까, 유행일까?",
+"ko": "조용한 차 안에서",
+"level": 4,
+"free": false
+},
+{
+"id": "citycountry",
+"zh": "网店里的辣椒酱",
+"goal": "대도시와 고향, 어디에서 살까?",
+"ko": "온라인 가게의 고추 소스",
+"level": 4,
+"free": false
+},
+{
+"id": "greatwall",
+"zh": "砖上的手印",
+"goal": "역사에 사람의 무엇이 남을까?",
+"ko": "벽돌 위의 손자국",
+"level": 4,
+"free": false
+},
+{
+"id": "ruralrevival",
+"zh": "村口的灯",
+"goal": "젊은이들이 시골로 돌아올까?",
+"ko": "마을 어귀의 등불",
+"level": 4,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "디지털 생활",
+"texts": 22,
+"lessons": [
+{
+"id": "wechat",
+"zh": "没带手机的一天",
+"goal": "휴대폰 없이 하루를 살 수 있을까?",
+"ko": "휴대폰 없이 보낸 하루",
+"level": 4,
+"free": true
+},
+{
+"id": "shortvideo",
+"zh": "我是推荐算法",
+"goal": "우리가 볼 것을 누가 고를까?",
+"ko": "나는 추천 알고리즘이다",
+"level": 4,
+"free": false
+},
+{
+"id": "privacy",
+"zh": "搜索记录",
+"goal": "관심과 감시의 경계는 어디일까?",
+"ko": "검색 기록",
+"level": 4,
+"free": false
+},
+{
+"id": "deepfakescam4",
+"zh": "他从来不说“我想你”",
+"goal": "전화한 사람이 정말 아들인지 어떻게 확인할까?",
+"ko": "아들은 “보고 싶어요”라고 말한 적이 없다",
+"level": 4,
+"free": false
+},
+{
+"id": "games01",
+"zh": "公园里的车马炮",
+"goal": "보드게임은 무엇을 가르쳐 줄까?",
+"ko": "게임 온 (1/15): 공원의 차·마·포",
+"level": 4,
+"free": true
+}
+],
+"series": [
+{
+"zh": "游戏人间",
+"ko": "게임 온: 중국인은 어떻게 노는가",
+"n": 15,
+"first": "games01"
+}
+]
+},
+{
+"title_ko": "전통과 전설",
+"texts": 51,
+"lessons": [
+{
+"id": "tea01",
+"zh": "拜师学茶",
+"goal": "맛을 보는 법도 배울 수 있을까?",
+"ko": "차 이야기 (1/15): 차를 배우러 스승을 찾다",
+"level": 4,
+"free": true
+},
+{
+"id": "midautumn",
+"zh": "被我一个人吃光的月饼",
+"goal": "좋아하지 않던 맛이 왜 그리워질까?",
+"ko": "혼자 다 먹어 버린 월병",
+"level": 4,
+"free": true
+},
+{
+"id": "chengyu_spear4",
+"zh": "矛和盾又打起来了",
+"goal": "앞뒤가 맞지 않는 말을 한 적이 있을까?",
+"ko": "창과 방패가 또 싸운다",
+"level": 4,
+"free": true
+},
+{
+"id": "soundtales01",
+"zh": "脖子上的大饼",
+"goal": "이 이야기는 웃길까, 무서울까?",
+"ko": "꼬르륵, 후루룩, 에취! (1/15): 목에 건 커다란 떡",
+"level": 4,
+"free": true
+},
+{
+"id": "classics01",
+"zh": "浣纱女与两国的命运",
+"goal": "한 사람이 두 나라의 운명을 바꿀 수 있을까?",
+"ko": "중국 4대 미인 (1/15): 빨래하던 여인과 두 나라의 운명",
+"level": 4,
+"free": true
+}
+],
+"series": [
+{
+"zh": "茶的故事",
+"ko": "차 이야기",
+"n": 15,
+"first": "tea01"
+},
+{
+"zh": "咕噜咕噜：有声音的民间故事",
+"ko": "꼬르륵, 후루룩, 에취! 소리가 들리는 중국 옛이야기",
+"n": 15,
+"first": "soundtales01"
+},
+{
+"zh": "四大美女与三国",
+"ko": "중국 고전: 4대 미인과 삼국지",
+"n": 15,
+"first": "classics01"
+}
+]
+}
+]
+},
+{
+"id": "c5",
+"hsk": 4,
+"title_ko": "생각과 토론 2",
+"subtitle_ko": "새로운 이야기, 새로운 질문",
+"cover_id": "unichoice02",
+"modules": [
+{
+"title_ko": "가족과 세대",
+"texts": 7,
+"lessons": [
+{
+"id": "petculture",
+"zh": "点赞最多的是猫",
+"goal": "반려동물은 가족일까, 장난감일까?",
+"ko": "‘좋아요’를 가장 많이 받은 건 고양이",
+"level": 4,
+"free": false
+},
+{
+"id": "opera",
+"zh": "唱得不对，可是有人听",
+"goal": "이해해야만 즐길 수 있을까?",
+"ko": "틀리게 불러도 듣는 사람이 있다",
+"level": 4,
+"free": false
+},
+{
+"id": "parenting",
+"zh": "妈妈没有问出口的话",
+"goal": "아이에게 공부를 시켜야 할까?",
+"ko": "엄마가 끝내 묻지 못한 말",
+"level": 4,
+"free": false
+},
+{
+"id": "reading_habits",
+"zh": "爸爸的借书证",
+"goal": "오디오북도 독서일까?",
+"ko": "아버지의 도서 대출증",
+"level": 4,
+"free": false
+},
+{
+"id": "housework_roles",
+"zh": "四十七件事",
+"goal": "집안일은 어떻게 나눠야 공평할까?",
+"ko": "마흔일곱 가지 일",
+"level": 4,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "사랑과 관계",
+"texts": 6,
+"lessons": [
+{
+"id": "quarrel13",
+"zh": "第十三条：学会双标",
+"goal": "우리는 자신에게 더 너그러울까?",
+"ko": "말싸움 비법 (13/15): 열셋째, 내로남불을 배워라",
+"level": 4,
+"free": false
+},
+{
+"id": "life_fictomarriage",
+"zh": "和虚拟歌手结婚的人",
+"goal": "가상의 존재를 사랑할 수 있을까?",
+"ko": "가상 가수와 결혼한 남자",
+"level": 4,
+"free": false
+},
+{
+"id": "quarrel10",
+"zh": "第十条：和父母顶嘴",
+"goal": "우리는 왜 부모님께 말대꾸할까?",
+"ko": "말싸움 비법 (10/15): 열째, 부모님께 말대꾸하라",
+"level": 4,
+"free": false
+},
+{
+"id": "dating",
+"zh": "相亲角",
+"goal": "맞선 시장이 도움이 될까?",
+"ko": "맞선 코너",
+"level": 4,
+"free": false
+},
+{
+"id": "genderinequality4",
+"zh": "我没有问的那个问题",
+"goal": "면접에서 해서는 안 되는 질문은 무엇일까?",
+"ko": "내가 하지 않은 질문",
+"level": 4,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "공부와 진로",
+"texts": 13,
+"lessons": [
+{
+"id": "unichoice02",
+"zh": "芬兰：课间的雪",
+"goal": "아이들에게 시험이 필요할까?",
+"ko": "어디서 공부할까 (2/15): 핀란드: 쉬는 시간의 눈",
+"level": 4,
+"free": true
+},
+{
+"id": "subject09",
+"zh": "刘翔讲体育",
+"goal": "체육은 운동 말고 무엇을 가르쳐 줄까?",
+"ko": "내가 좋아하는 과목 (9/15): 류샹의 체육 이야기",
+"level": 4,
+"free": false
+},
+{
+"id": "spacedrepetition4",
+"zh": "总是记不住的那个词",
+"goal": "나이 들어 언어를 배우면 늦을까?",
+"ko": "끝내 외워지지 않던 그 단어",
+"level": 4,
+"free": false
+},
+{
+"id": "choosinguni4",
+"zh": "凌晨两点的回答",
+"goal": "대학 순위와 적성, 무엇이 먼저일까?",
+"ko": "새벽 두 시의 대답",
+"level": 4,
+"free": false
+},
+{
+"id": "toneconfusion4",
+"zh": "问和吻",
+"goal": "외국어로 우스운 실수를 한 적이 있을까?",
+"ko": "물어봐도(问) 될까요, 뽀뽀해도(吻) 될까요",
+"level": 4,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "일과 돈",
+"texts": 8,
+"lessons": [
+{
+"id": "economiccrisis4",
+"zh": "爸爸的钢厂",
+"goal": "남의 실수에서 배울 수 있을까?",
+"ko": "아빠의 제철소",
+"level": 4,
+"free": false
+},
+{
+"id": "happinessofficer4",
+"zh": "首席幸福官的加班",
+"goal": "직장에서 사람을 행복하게 하는 것은 무엇일까?",
+"ko": "최고행복책임자의 야근",
+"level": 4,
+"free": false
+},
+{
+"id": "life_xianyu",
+"zh": "闲鱼上什么都能买",
+"goal": "모르는 사람에게 어떤 일까지 돈을 낼까?",
+"ko": "셴위에서는 무엇이든 살 수 있다",
+"level": 4,
+"free": false
+},
+{
+"id": "singlesday",
+"zh": "我是一个购物车",
+"goal": "할인은 정말 돈을 아껴 줄까?",
+"ko": "나는 장바구니다",
+"level": 4,
+"free": false
+},
+{
+"id": "digitalnomad",
+"zh": "互相羡慕",
+"goal": "사무실과 길 위, 누가 더 자유로울까?",
+"ko": "서로 부러워하다",
+"level": 4,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "건강과 도움",
+"texts": 21,
+"lessons": [
+{
+"id": "tcm_debate4",
+"zh": "两杯水",
+"goal": "양의학과 중의학은 함께할 수 있을까?",
+"ko": "물 두 잔",
+"level": 4,
+"free": false
+},
+{
+"id": "wakeup01",
+"zh": "他睡着了",
+"goal": "아픈 사람의 가족을 어떻게 위로할까?",
+"ko": "네가 깨어나기를 기다리며 (1/15): 그는 잠들어 있다",
+"level": 4,
+"free": true
+},
+{
+"id": "tcm07",
+"zh": "望闻问切",
+"goal": "의사는 기계 없이 무엇을 볼 수 있을까?",
+"ko": "린 선생님 (7/15): 망문문절",
+"level": 4,
+"free": false
+},
+{
+"id": "noisehealth4",
+"zh": "听不见的声音",
+"goal": "익숙해진 해로움을 우리는 알아챌까?",
+"ko": "들리지 않는 소리",
+"level": 4,
+"free": false
+},
+{
+"id": "story4_tennis",
+"zh": "网球场上的约会",
+"goal": "옛 친구를 다시 찾아야 할까?",
+"ko": "테니스 코트에서의 약속",
+"level": 4,
+"free": false
+}
+],
+"series": [
+{
+"zh": "等你醒来",
+"ko": "네가 깨어나기를 기다리며: 용기에 관한 이야기",
+"n": 15,
+"first": "wakeup01"
+}
+]
+},
+{
+"title_ko": "도시, 시골, 길",
+"texts": 23,
+"lessons": [
+{
+"id": "hometown",
+"zh": "听不见的奶奶",
+"goal": "말이 통하지 않아도 마음이 통할까?",
+"ko": "듣지 못하는 할머니",
+"level": 4,
+"free": false
+},
+{
+"id": "minimalism",
+"zh": "搬家七次的人",
+"goal": "우리에게 물건은 얼마나 필요할까?",
+"ko": "일곱 번 이사한 사람",
+"level": 4,
+"free": false
+},
+{
+"id": "globalinequality4",
+"zh": "两个小时的山路",
+"goal": "숫자 뒤에 있는 사람을 어떻게 볼까?",
+"ko": "두 시간의 산길",
+"level": 4,
+"free": false
+},
+{
+"id": "story4_wolf",
+"zh": "零下四十度",
+"goal": "언제 물러서는 것이 더 현명할까?",
+"ko": "영하 40도",
+"level": 4,
+"free": false
+},
+{
+"id": "story4_bees",
+"zh": "救蜜蜂的女孩",
+"goal": "아이가 자연을 구할 수 있을까?",
+"ko": "꿀벌을 구한 소녀",
+"level": 4,
+"free": false
+}
+],
+"series": [
+{
+"zh": "动物在想什么",
+"ko": "동물의 마음: 동물은 무슨 생각을 할까",
+"n": 15,
+"first": "animalminds01"
+}
+]
+},
+{
+"title_ko": "디지털 생활",
+"texts": 7,
+"lessons": [
+{
+"id": "socialmedia",
+"zh": "电梯里的几十秒",
+"goal": "우리는 휴대폰 속으로 무엇을 피해 숨을까?",
+"ko": "엘리베이터 안의 몇십 초",
+"level": 4,
+"free": false
+},
+{
+"id": "ai_companion4",
+"zh": "明天会下雨吗",
+"goal": "기계가 이야기 상대가 될 수 있을까?",
+"ko": "내일 비가 올까?",
+"level": 4,
+"free": false
+},
+{
+"id": "digital_divide4",
+"zh": "屏幕上的毕业典礼",
+"goal": "어르신의 디지털 생활은 누가 도울까?",
+"ko": "화면 속 졸업식",
+"level": 4,
+"free": false
+},
+{
+"id": "games06",
+"zh": "星期五晚上八点",
+"goal": "게임하는 십 대는 무슨 이야기를 할까?",
+"ko": "게임 온 (6/15): 금요일 밤 여덟 시",
+"level": 4,
+"free": false
+},
+{
+"id": "datacenter_carbon4",
+"zh": "在贵州算出来的回答",
+"goal": "AI에게 던진 질문 하나의 값은 얼마일까?",
+"ko": "구이저우에서 계산된 대답",
+"level": 4,
+"free": false
+}
+],
+"series": []
+},
+{
+"title_ko": "전통과 전설",
+"texts": 49,
+"lessons": [
+{
+"id": "traditions_fading",
+"zh": "手机里的年夜饭",
+"goal": "방식이 바뀌어도 명절은 명절일까?",
+"ko": "휴대폰 속 설날 저녁상",
+"level": 4,
+"free": false
+},
+{
+"id": "chengyu_cowlute4",
+"zh": "牛棚里的古琴",
+"goal": "아무도 알아주지 않아도 계속해야 할까?",
+"ko": "외양간의 고금",
+"level": 4,
+"free": false
+},
+{
+"id": "chopsticks",
+"zh": "插在饭里的筷子",
+"goal": "식탁에서 가장 민망한 실수는 무엇일까?",
+"ko": "밥에 꽂은 젓가락",
+"level": 4,
+"free": false
+},
+{
+"id": "popsongs10",
+"zh": "林俊杰：唱“江南”的新加坡人",
+"goal": "노래가 한 지역을 이야기할 수 있을까?",
+"ko": "중국 대중가요 (10/20): 린쥔제, ‘강남’을 노래한 싱가포르 사람",
+"level": 4,
+"free": false
+},
+{
+"id": "mythancient01",
+"zh": "少了九个太阳",
+"goal": "사람들은 왜 태양의 신화를 만들었을까?",
+"ko": "명탐정 백택: 상고 신화 (1/8): 사라진 아홉 개의 해",
+"level": 4,
+"free": true
+}
+],
+"series": [
+{
+"zh": "神探白泽：上古神话",
+"ko": "명탐정 백택: 상고 신화",
+"n": 8,
+"first": "mythancient01"
+},
+{
+"zh": "神探白泽",
+"ko": "명탐정 백택: 중국 신화 사건 파일",
+"n": 15,
+"first": "mythdetective01"
+},
+{
+"zh": "中国流行歌曲的故事",
+"ko": "중국 대중가요 이야기",
+"n": 20,
+"first": "popsongs01"
+}
+]
+}
+]
+},
+{
+"id": "h5",
+"hsk": 5,
+"title_ko": "골라 읽는 주제",
+"subtitle_ko": "역사, 추리, 마음, 현대 생활",
+"cover_id": "redchamber01",
+"modules": [
+{
+"title_ko": "역사",
+"texts": 20,
+"lessons": [],
+"series": [
+{
+"zh": "中国通史：从传说到今天",
+"ko": "중국 왕조 이야기: 전설에서 오늘까지",
+"n": 20,
+"first": "dynasties01"
+}
+]
+},
+{
+"title_ko": "고전과 시",
+"texts": 40,
+"lessons": [],
+"series": [
+{
+"zh": "红楼梦新说",
+"ko": "다시 읽는 홍루몽",
+"n": 20,
+"first": "redchamber01"
+},
+{
+"zh": "诗词与歌曲的故事",
+"ko": "명시와 노래에 얽힌 이야기",
+"n": 20,
+"first": "classicpoems01"
+}
+]
+},
+{
+"title_ko": "추리와 SF",
+"texts": 50,
+"lessons": [],
+"series": [
+{
+"zh": "神探办案",
+"ko": "중국 명탐정: 중국의 범죄 이야기",
+"n": 15,
+"first": "detectives01"
+},
+{
+"zh": "科幻故事新编",
+"ko": "중국 SF",
+"n": 20,
+"first": "scifi01"
+},
+{
+"zh": "爷爷讲老行当",
+"ko": "할아버지의 옛 직업",
+"n": 15,
+"first": "oldjobs01"
+}
+]
+},
+{
+"title_ko": "마음과 장인 정신",
+"texts": 30,
+"lessons": [],
+"series": [
+{
+"zh": "诊室笔记：一位精神科医生的故事",
+"ko": "진료실 노트: 한 정신과 의사의 이야기",
+"n": 15,
+"first": "mindclinic01"
+},
+{
+"zh": "传艺：师父领进门",
+"ko": "장인의 길: 스승이 문을 열어 주다",
+"n": 15,
+"first": "craft01"
+}
+]
+},
+{
+"title_ko": "현대 생활",
+"texts": 108,
+"lessons": [],
+"series": [
+{
+"zh": "当代文学故事",
+"ko": "현대 중국 이야기",
+"n": 20,
+"first": "ruraltales01"
+},
+{
+"zh": "生活趣事",
+"ko": "생활 속 재미있는 이야기",
+"n": 20,
+"first": "funnytales01"
+}
+]
+},
+{
+"title_ko": "요리와 세계의 좋은 소식",
+"texts": 40,
+"lessons": [],
+"series": [
+{
+"zh": "中国美食做法",
+"ko": "중국 요리 만들기",
+"n": 20,
+"first": "recipes01"
+},
+{
+"zh": "世界好消息",
+"ko": "세계의 좋은 소식",
+"n": 20,
+"first": "worldnews01"
+}
+]
+},
+{
+"title_ko": "생각과 글",
+"texts": 50,
+"lessons": [],
+"series": [
+{
+"zh": "文心：宋老师的写作课",
+"ko": "글쓰기 교실: 쑹 선생님의 작문 수업",
+"n": 15,
+"first": "wenxin01"
+},
+{
+"zh": "很久很久以前：童话、梦和故事的力量",
+"ko": "옛날 옛적에: 동화와 꿈과 이야기의 힘",
+"n": 15,
+"first": "tales01"
+},
+{
+"zh": "现代禅",
+"ko": "현대의 선(禪): 공안에서 양자 물리학까지",
+"n": 20,
+"first": "modernzen01"
+}
+]
+}
+]
+},
+{
+"id": "h6",
+"hsk": 6,
+"title_ko": "전문 분야와 큰 주제",
+"subtitle_ko": "직업, 비즈니스, 깊은 대화",
+"cover_id": "destinations01",
+"modules": [
+{
+"title_ko": "직업 중국어",
+"texts": 80,
+"lessons": [],
+"series": [
+{
+"zh": "医院与药店的故事",
+"ko": "병원과 약국",
+"n": 20,
+"first": "medicine01"
+},
+{
+"zh": "法庭故事",
+"ko": "법정 이야기: 이야기로 배우는 법률 어휘",
+"n": 20,
+"first": "courtcases01"
+},
+{
+"zh": "科技与工程故事",
+"ko": "과학기술과 공학 이야기",
+"n": 20,
+"first": "engineering01"
+},
+{
+"zh": "职业故事",
+"ko": "직업 이야기: 일과 어휘",
+"n": 20,
+"first": "professions01"
+}
+]
+},
+{
+"title_ko": "비즈니스와 대형 건설",
+"texts": 56,
+"lessons": [],
+"series": [
+{
+"zh": "中国企业家的故事",
+"ko": "중국 기업과 창업자 이야기",
+"n": 20,
+"first": "corporations01"
+},
+{
+"zh": "中国港口的故事",
+"ko": "세계 속 중국의 항구",
+"n": 18,
+"first": "ports01"
+},
+{
+"zh": "中国建筑奇迹",
+"ko": "중국 건축의 기적",
+"n": 18,
+"first": "construction01"
+}
+]
+},
+{
+"title_ko": "사회와 사상",
+"texts": 75,
+"lessons": [],
+"series": [
+{
+"zh": "心理学小故事",
+"ko": "쉬운 심리학",
+"n": 20,
+"first": "psychology01"
+},
+{
+"zh": "人工智能的故事",
+"ko": "인공지능: 뜨거운 화제",
+"n": 20,
+"first": "aitopics01"
+},
+{
+"zh": "权力在谁手中：世界各国的政治制度",
+"ko": "권력은 누구에게: 세계 각국의 정치 제도",
+"n": 20,
+"first": "govsystems01"
+},
+{
+"zh": "让人思考的书",
+"ko": "생각하게 하는 책",
+"n": 15,
+"first": "thinkbooks01"
+}
+]
+},
+{
+"title_ko": "역사와 드라마",
+"texts": 74,
+"lessons": [],
+"series": [
+{
+"zh": "中国历史故事",
+"ko": "중국 역사: 고대부터 오늘까지",
+"n": 20,
+"first": "chinahistory01"
+},
+{
+"zh": "宿舍夜话：深宫里的太监",
+"ko": "기숙사 야화: 궁궐 환관의 비밀",
+"n": 15,
+"first": "palace01"
+},
+{
+"zh": "中国电视剧的故事",
+"ko": "중국 드라마",
+"n": 19,
+"first": "dramas01"
+},
+{
+"zh": "中国名人故事",
+"ko": "중국의 유명인",
+"n": 20,
+"first": "celebrities01"
+}
+]
+},
+{
+"title_ko": "여행과 맛",
+"texts": 59,
+"lessons": [],
+"series": [
+{
+"zh": "中国旅游胜地",
+"ko": "중국 명소",
+"n": 19,
+"first": "destinations01"
+},
+{
+"zh": "著名餐厅",
+"ko": "유명 식당과 맛집",
+"n": 20,
+"first": "eateries01"
+},
+{
+"zh": "世界节俗深描",
+"ko": "두꺼운 기술: 가까이에서 본 세계의 전통",
+"n": 20,
+"first": "worldrites01"
+}
+]
+},
+{
+"title_ko": "유머와 미래",
+"texts": 40,
+"lessons": [],
+"series": [
+{
+"zh": "中国幽默故事",
+"ko": "일상 스케치",
+"n": 20,
+"first": "humour01"
+},
+{
+"zh": "未来的样子",
+"ko": "문화마다 다른 미래의 모습",
+"n": 20,
+"first": "futurevisions01"
+}
+]
+},
+{
+"title_ko": "살아 있는 중국어",
+"texts": 50,
+"lessons": [],
+"series": []
+}
+]
+}
+]
