@@ -4,6 +4,8 @@ Sources of mandarinreads.com. Run gen.py from a folder next to the app repositor
 
 `courses_ru.py`: course blocks of the Russian section (ru/kursy.html, home section, menu link «Курсы»), from the app's courses.json. LIVE since 25 Dec 2026. Run it again after new Russian pages are built: `python3 _src/courses_ru.py <chitay-kitay repo>`.
 
+`add_series_en.py`: adds a NEW app series to the English section in place (pages of episodes 1-2, menu, subscriber list, sitemap); run it again once the recordings are live, then run courses_en.py.
+
 `courses_en.py`: course blocks of the English section (courses.html, home section, menu link "Courses"), from the app's courses.json. Run again on the current pages after the app's courses.json changes. Published 25 Dec 2026.
 
 `courses_vi.py`: course blocks of the Vietnamese section (vi/khoa-hoc.html, home section, menu link «Khóa học»), from Đọc Hoa's courses.json; twin of `courses_ru.py`. LIVE since 26 Dec 2026. Run it again after new Vietnamese pages are built: `python3 _src/courses_vi.py <doc-hoa repo>`.

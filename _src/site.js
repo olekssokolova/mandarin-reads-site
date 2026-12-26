@@ -56,7 +56,7 @@ document.documentElement.classList.add('js');
   function fmt(s){s=Math.floor(s||0);return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
   function init(){
     due();art=$('reader');ws=art.querySelectorAll('.zh ruby');st=art.dataset.w.split(',').map(Number);end=+art.dataset.e;k=1;cur=-1;
-    A.pause();loaded='';bar.querySelector('.er').hidden=true;$('tm').textContent=fmt(end/100);bar.querySelector('.pg i').style.width=0;ticks();view();
+    A.pause();loaded='';bar.querySelector('.er').hidden=true;$('tm').textContent=fmt(end/100);bar.querySelector('.bc').style.visibility=end>1?'':'hidden';bar.querySelector('.pg i').style.width=0;ticks();view();
   }
   /* some recordings were slowed after the word times were made: stretch the times to fit */
   A.addEventListener('loadedmetadata',function(){var q=A.duration*100/end;k=q>1.15&&q<2?q:1;A.playbackRate=sp});
