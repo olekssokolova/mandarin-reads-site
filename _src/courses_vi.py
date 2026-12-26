@@ -16,7 +16,7 @@ PLAY = 'https://play.google.com/store/apps/details?id=com.dochoa.doc_hoa&amp;ref
 APPLE = 'https://apps.apple.com/vn/app/%C4%91%E1%BB%8Dc-hoa/id6840551376'
 TITLE = 'Khóa học tiếng Trung qua truyện: HSK 1–6, học theo thứ tự | Đọc Hoa'
 DESC = 'Khóa học tiếng Trung qua truyện ngắn: năm khóa, mỗi khóa 40 bài cho HSK 1–4 và các chủ đề cho HSK 5, 6. Làm quen, ăn uống, đi lại, công việc, du lịch Trung Quốc.'
-CSS = '<link rel="stylesheet" href="/vi/khoa-hoc.css?v=1">'
+CSS = '<link rel="stylesheet" href="/vi/khoa-hoc.css?v=2">'
 
 
 def story(l):  # the story's own page on the site, or None (premium)
@@ -44,7 +44,7 @@ def read_app(repo):
         for m in c['modules']:
             ids = {l['text_id'] for l in m['lessons']} | set(m['more']) | {i for s in m['series'] for i in eps[s]}
             ms.append({'title_vi': m['title_vi'], 'texts': len(ids),
-                       'lessons': [{'id': l['text_id'], 'zh': l['title_zh'], 'goal': l['goal_vi'], 'vi': T[l['text_id']]['title_vi']} for l in m['lessons']],
+                       'lessons': [{'id': l['text_id'], 'zh': l['title_zh'], 'goal': l['goal_vi'], 'vi': T[l['text_id']]['title_vi'], 'free': T[l['text_id']]['free']} for l in m['lessons']],
                        'series': [{'zh': S[s]['title_zh'], 'vi': S[s]['title_vi'], 'n': len(eps[s]), 'first': min(eps[s], key=lambda i: T[i]['episode'])} for s in m['series']]})
         out.append({k: c[k] for k in ('id', 'hsk', 'title_vi', 'subtitle_vi', 'cover_id')} | {'modules': ms})
     D.write_text(json.dumps(out, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
@@ -71,7 +71,7 @@ def course(c, i):
         li = ''
         for l in m['lessons']:
             no += 1; h = link(l['id'], c['hsk'])
-            body = f'<b lang="zh-Hans">{esc(l["zh"])}</b>{esc(l["goal"])}<small>Truyện: {esc(l["vi"])}</small>'
+            body = f'<b lang="zh-Hans">{esc(l["zh"])}</b>{esc(l["goal"])}<small>Truyện: {esc(l["vi"])}</small>' + ('' if h or not l.get('free') else '<small class="kf">Miễn phí trong ứng dụng</small>')
             li += f'<li value="{no}">' + (f'<a href="{h}">{body}<u>Đọc miễn phí</u></a>' if h else f'<div>{body}</div>') + '</li>'
         sr = ''
         for s in m['series']:

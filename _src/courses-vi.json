@@ -14,61 +14,71 @@
 "id": "intro",
 "zh": "你好吗？",
 "goal": "Chào hỏi, nói tên và nước của mình",
-"vi": "Giới thiệu bản thân"
+"vi": "Giới thiệu bản thân",
+"free": true
 },
 {
 "id": "intro",
 "zh": "我住在北京",
 "goal": "Nói tuổi, nơi ở và sở thích",
-"vi": "Giới thiệu bản thân"
+"vi": "Giới thiệu bản thân",
+"free": true
 },
 {
 "id": "family",
 "zh": "你家有几口人？",
 "goal": "Kể về gia đình",
-"vi": "Gia đình tôi"
+"vi": "Gia đình tôi",
+"free": true
 },
 {
 "id": "friend",
 "zh": "她是谁？",
 "goal": "Giới thiệu một người bạn",
-"vi": "Bạn của tôi"
+"vi": "Bạn của tôi",
+"free": true
 },
 {
 "id": "papa",
 "zh": "他在哪儿工作？",
 "goal": "Nói ai đó làm việc ở đâu",
-"vi": "Bố tôi"
+"vi": "Bố tôi",
+"free": true
 },
 {
 "id": "cat",
 "zh": "它叫什么名字？",
 "goal": "Kể về con vật nuôi",
-"vi": "Mèo con của tôi"
+"vi": "Mèo con của tôi",
+"free": true
 },
 {
 "id": "clock",
 "zh": "现在几点？",
 "goal": "Hỏi giờ và nói giờ",
-"vi": "Bây giờ là mấy giờ?"
+"vi": "Bây giờ là mấy giờ?",
+"free": true
 },
 {
 "id": "learnzh",
 "zh": "你会说汉语吗？",
 "goal": "Nói mình biết làm gì",
-"vi": "Học tiếng Trung"
+"vi": "Học tiếng Trung",
+"free": true
 },
 {
 "id": "phone",
 "zh": "你今天有时间吗？",
 "goal": "Gọi điện rủ bạn",
-"vi": "Gọi điện thoại"
+"vi": "Gọi điện thoại",
+"free": true
 },
 {
 "id": "flat01",
 "zh": "没问题！",
 "goal": "Ôn tập phần này",
-"vi": "Ba người bạn cùng nhà (1/15): Bạn cùng nhà mới"
+"vi": "Ba người bạn cùng nhà (1/15): Bạn cùng nhà mới",
+"free": true
 }
 ],
 "series": []
@@ -81,61 +91,71 @@
 "id": "cafe",
 "zh": "我想喝咖啡",
 "goal": "Gọi đồ uống và trả tiền",
-"vi": "Ở quán cà phê"
+"vi": "Ở quán cà phê",
+"free": true
 },
 {
 "id": "breakfast",
 "zh": "你早上吃什么？",
 "goal": "Nói mình ăn gì, uống gì",
-"vi": "Bữa sáng"
+"vi": "Bữa sáng",
+"free": false
 },
 {
 "id": "fruit",
 "zh": "苹果多少钱一斤？",
 "goal": "Mua theo cân, hiểu tiền thối lại",
-"vi": "Mua hoa quả"
+"vi": "Mua hoa quả",
+"free": false
 },
 {
 "id": "shop",
 "zh": "太贵了！",
 "goal": "Hỏi giá và xin giảm giá",
-"vi": "Ở cửa hàng"
+"vi": "Ở cửa hàng",
+"free": false
 },
 {
 "id": "week01",
 "zh": "扫一扫",
 "goal": "Trả tiền bằng điện thoại",
-"vi": "Một tuần ở Thành Đô (1/7): Thứ Hai: Quét mã"
+"vi": "Một tuần ở Thành Đô (1/7): Thứ Hai: Quét mã",
+"free": true
 },
 {
 "id": "week02",
 "zh": "微辣，谢谢",
 "goal": "Nói mình ăn cay đến mức nào",
-"vi": "Một tuần ở Thành Đô (2/7): Thứ Ba: Cay quá"
+"vi": "Một tuần ở Thành Đô (2/7): Thứ Ba: Cay quá",
+"free": true
 },
 {
 "id": "week03",
 "zh": "慢慢喝",
 "goal": "Ngồi chơi ở quán trà",
-"vi": "Một tuần ở Thành Đô (3/7): Thứ Tư: Quán trà"
+"vi": "Một tuần ở Thành Đô (3/7): Thứ Tư: Quán trà",
+"free": false
 },
 {
 "id": "bus",
 "zh": "这是几路车？",
 "goal": "Hỏi về xe buýt và đường đi",
-"vi": "Đi xe buýt"
+"vi": "Đi xe buýt",
+"free": false
 },
 {
 "id": "taxi",
 "zh": "你去哪儿？",
 "goal": "Nói địa chỉ cho tài xế taxi",
-"vi": "Đi taxi"
+"vi": "Đi taxi",
+"free": false
 },
 {
 "id": "restaurant",
 "zh": "服务员，买单！",
 "goal": "Gọi món và thanh toán; ôn tập",
-"vi": "Ở nhà hàng"
+"vi": "Ở nhà hàng",
+"free": false
 }
 ],
 "series": [
@@ -155,61 +175,71 @@
 "id": "myday",
 "zh": "我七点起床",
 "goal": "Kể một ngày của mình",
-"vi": "Một ngày của tôi"
+"vi": "Một ngày của tôi",
+"free": false
 },
 {
 "id": "room",
 "zh": "桌子上有什么？",
 "goal": "Tả căn phòng",
-"vi": "Phòng của tôi"
+"vi": "Phòng của tôi",
+"free": false
 },
 {
 "id": "weather",
 "zh": "今天天气怎么样？",
 "goal": "Nói chuyện thời tiết",
-"vi": "Thời tiết hôm nay"
+"vi": "Thời tiết hôm nay",
+"free": false
 },
 {
 "id": "hobby",
 "zh": "你喜欢做什么？",
 "goal": "Kể mình làm tốt việc gì",
-"vi": "Sở thích của tôi"
+"vi": "Sở thích của tôi",
+"free": false
 },
 {
 "id": "lostphone",
 "zh": "我的手机不见了",
 "goal": "Nhờ giúp tìm đồ bị mất",
-"vi": "Điện thoại đâu rồi?"
+"vi": "Điện thoại đâu rồi?",
+"free": false
 },
 {
 "id": "shoes",
 "zh": "你穿多大号？",
 "goal": "Chọn cỡ và thử giày",
-"vi": "Mua giày"
+"vi": "Mua giày",
+"free": false
 },
 {
 "id": "haircut",
 "zh": "剪短一点儿",
 "goal": "Nói với thợ cắt tóc mình muốn gì",
-"vi": "Đi cắt tóc"
+"vi": "Đi cắt tóc",
+"free": false
 },
 {
 "id": "doctor1",
 "zh": "我肚子疼",
 "goal": "Nói với bác sĩ mình đau ở đâu",
-"vi": "Đi khám bệnh"
+"vi": "Đi khám bệnh",
+"free": true
 },
 {
 "id": "bday1",
 "zh": "生日快乐！",
 "goal": "Nói ngày tháng, chúc mừng sinh nhật",
-"vi": "Sinh nhật của tôi"
+"vi": "Sinh nhật của tôi",
+"free": false
 },
 {
 "id": "weekendplan1",
 "zh": "你周末做什么？",
 "goal": "Hẹn nhau cuối tuần; ôn tập",
-"vi": "Kế hoạch cuối tuần"
+"vi": "Kế hoạch cuối tuần",
+"free": false
 }
 ],
 "series": [
@@ -229,61 +259,71 @@
 "id": "trip",
 "zh": "你去过中国吗？",
 "goal": "Kể mình đã đi đâu và sắp đi đâu",
-"vi": "Đi du lịch"
+"vi": "Đi du lịch",
+"free": true
 },
 {
 "id": "anna01",
 "zh": "我到了！",
 "goal": "Đi từ sân bay về thành phố",
-"vi": "Anna ở Bắc Kinh (1/15): Đến Bắc Kinh"
+"vi": "Anna ở Bắc Kinh (1/15): Đến Bắc Kinh",
+"free": true
 },
 {
 "id": "hotel1",
 "zh": "我的房间在几楼？",
 "goal": "Nhận phòng và hỏi về phòng",
-"vi": "Ở khách sạn"
+"vi": "Ở khách sạn",
+"free": false
 },
 {
 "id": "anna03",
 "zh": "我要买手机卡",
 "goal": "Mua thẻ SIM, cài thanh toán di động",
-"vi": "Anna ở Bắc Kinh (3/15): Thẻ SIM"
+"vi": "Anna ở Bắc Kinh (3/15): Thẻ SIM",
+"free": false
 },
 {
 "id": "anna05",
 "zh": "下一站是哪儿？",
 "goal": "Đi tàu điện ngầm",
-"vi": "Anna ở Bắc Kinh (5/15): Tàu điện ngầm"
+"vi": "Anna ở Bắc Kinh (5/15): Tàu điện ngầm",
+"free": false
 },
 {
 "id": "anna07",
 "zh": "去银行怎么走？",
 "goal": "Hỏi đường",
-"vi": "Anna ở Bắc Kinh (7/15): Hỏi đường"
+"vi": "Anna ở Bắc Kinh (7/15): Hỏi đường",
+"free": false
 },
 {
 "id": "anna08",
 "zh": "一天吃几次？",
 "goal": "Mua thuốc, hiểu liều dùng",
-"vi": "Anna ở Bắc Kinh (8/15): Hiệu thuốc"
+"vi": "Anna ở Bắc Kinh (8/15): Hiệu thuốc",
+"free": false
 },
 {
 "id": "anna11",
 "zh": "便宜一点儿吧",
 "goal": "Mặc cả",
-"vi": "Anna ở Bắc Kinh (11/15): Mặc cả"
+"vi": "Anna ở Bắc Kinh (11/15): Mặc cả",
+"free": false
 },
 {
 "id": "trainride1",
 "zh": "火车几点到？",
 "goal": "Đi tàu hỏa",
-"vi": "Đi tàu hỏa"
+"vi": "Đi tàu hỏa",
+"free": false
 },
 {
 "id": "anna15",
 "zh": "我会了！",
 "goal": "Viết bưu thiếp; tổng kết khóa học",
-"vi": "Anna ở Bắc Kinh (15/15): Một tấm bưu thiếp"
+"vi": "Anna ở Bắc Kinh (15/15): Một tấm bưu thiếp",
+"free": false
 }
 ],
 "series": [
@@ -318,61 +358,71 @@
 "id": "newhome",
 "zh": "我要租房子",
 "goal": "Chọn căn hộ để thuê",
-"vi": "Tìm nhà"
+"vi": "Tìm nhà",
+"free": false
 },
 {
 "id": "roommate",
 "zh": "我的室友",
 "goal": "Kể hai người ở chung thế nào",
-"vi": "Bạn cùng phòng của tôi"
+"vi": "Bạn cùng phòng của tôi",
+"free": false
 },
 {
 "id": "chores",
 "zh": "我正在打扫房间",
 "goal": "Nói mình đang bận làm gì",
-"vi": "Dọn phòng"
+"vi": "Dọn phòng",
+"free": false
 },
 {
 "id": "noisyneighbor",
 "zh": "能小声一点儿吗？",
 "goal": "Phàn nàn một cách lịch sự",
-"vi": "Hàng xóm quá ồn"
+"vi": "Hàng xóm quá ồn",
+"free": false
 },
 {
 "id": "elevatorbroken",
 "zh": "电梯坏了",
 "goal": "Báo hỏng",
-"vi": "Thang máy hỏng rồi"
+"vi": "Thang máy hỏng rồi",
+"free": false
 },
 {
 "id": "blackout",
 "zh": "停电了！",
 "goal": "Xoay xở khi mất điện",
-"vi": "Mất điện"
+"vi": "Mất điện",
+"free": false
 },
 {
 "id": "recycling",
 "zh": "这是什么垃圾？",
 "goal": "Phân loại rác cho đúng",
-"vi": "Phân loại rác"
+"vi": "Phân loại rác",
+"free": false
 },
 {
 "id": "umbrella",
 "zh": "借我一把伞吧",
 "goal": "Mượn đồ và cho mượn đồ",
-"vi": "Quên mang ô"
+"vi": "Quên mang ô",
+"free": false
 },
 {
 "id": "delivery",
 "zh": "我点了外卖",
 "goal": "Đặt đồ ăn về nhà",
-"vi": "Đặt đồ ăn ngoài"
+"vi": "Đặt đồ ăn ngoài",
+"free": false
 },
 {
 "id": "flat09",
 "zh": "房东来了",
 "goal": "Thương lượng với chủ nhà; ôn tập",
-"vi": "Ba người bạn cùng nhà (9/15): Chủ nhà đến"
+"vi": "Ba người bạn cùng nhà (9/15): Chủ nhà đến",
+"free": false
 }
 ],
 "series": [
@@ -392,61 +442,71 @@
 "id": "studyinchina2",
 "zh": "我来中国留学",
 "goal": "Giải thích vì sao mình sang đây",
-"vi": "Sang Trung Quốc du học"
+"vi": "Sang Trung Quốc du học",
+"free": false
 },
 {
 "id": "library",
 "zh": "这本书能借多久？",
 "goal": "Mượn sách ở thư viện",
-"vi": "Ở thư viện"
+"vi": "Ở thư viện",
+"free": false
 },
 {
 "id": "exam",
 "zh": "你准备好了吗？",
 "goal": "Nói chuyện thi cử",
-"vi": "Kỳ thi"
+"vi": "Kỳ thi",
+"free": false
 },
 {
 "id": "tutor",
 "zh": "慢慢来",
 "goal": "Giảng bài và khen học trò",
-"vi": "Làm gia sư"
+"vi": "Làm gia sư",
+"free": false
 },
 {
 "id": "resume",
 "zh": "我快毕业了",
 "goal": "Kể kinh nghiệm của mình",
-"vi": "Viết CV xin việc"
+"vi": "Viết CV xin việc",
+"free": false
 },
 {
 "id": "firstday",
 "zh": "请多关照",
 "goal": "Tự giới thiệu ở chỗ làm mới",
-"vi": "Ngày đầu đi làm"
+"vi": "Ngày đầu đi làm",
+"free": false
 },
 {
 "id": "job",
 "zh": "我在公司工作",
 "goal": "Mô tả công việc của mình",
-"vi": "Công việc của tôi"
+"vi": "Công việc của tôi",
+"free": false
 },
 {
 "id": "colleague",
 "zh": "你是从哪儿来的？",
 "goal": "Giúp đỡ đồng nghiệp mới",
-"vi": "Đồng nghiệp mới"
+"vi": "Đồng nghiệp mới",
+"free": false
 },
 {
 "id": "traffic",
 "zh": "我可能要晚到",
 "goal": "Báo mình sẽ đến muộn",
-"vi": "Tắc đường"
+"vi": "Tắc đường",
+"free": false
 },
 {
 "id": "homesick",
 "zh": "我有点儿想家",
 "goal": "Nói về cảm xúc; ôn tập",
-"vi": "Nhớ nhà"
+"vi": "Nhớ nhà",
+"free": false
 }
 ],
 "series": []
@@ -459,61 +519,71 @@
 "id": "grocery",
 "zh": "我要买的东西太多了",
 "goal": "Mua sắm theo danh sách",
-"vi": "Đi siêu thị"
+"vi": "Đi siêu thị",
+"free": false
 },
 {
 "id": "online",
 "zh": "我想换一件小的",
 "goal": "Đổi hàng đã mua",
-"vi": "Mua hàng trên mạng"
+"vi": "Mua hàng trên mạng",
+"free": false
 },
 {
 "id": "bankcard",
 "zh": "我想开银行卡",
 "goal": "Mở thẻ ngân hàng",
-"vi": "Mở thẻ ngân hàng"
+"vi": "Mở thẻ ngân hàng",
+"free": false
 },
 {
 "id": "parcel",
 "zh": "我要寄包裹",
 "goal": "Gửi bưu kiện",
-"vi": "Gửi bưu kiện"
+"vi": "Gửi bưu kiện",
+"free": false
 },
 {
 "id": "sharedbike",
 "zh": "车怎么骑走？",
 "goal": "Thuê xe đạp công cộng",
-"vi": "Đi xe đạp công cộng"
+"vi": "Đi xe đạp công cộng",
+"free": false
 },
 {
 "id": "phonerepair",
 "zh": "我的手机打不开了",
 "goal": "Giải thích máy hỏng chỗ nào",
-"vi": "Điện thoại hỏng"
+"vi": "Điện thoại hỏng",
+"free": false
 },
 {
 "id": "complaint",
 "zh": "我要投诉",
 "goal": "Khiếu nại một cách bình tĩnh",
-"vi": "Khiếu nại"
+"vi": "Khiếu nại",
+"free": false
 },
 {
 "id": "borrowmoney",
 "zh": "能借我一点儿钱吗？",
 "goal": "Nhờ người khác giúp một việc khó nói",
-"vi": "Vay tiền"
+"vi": "Vay tiền",
+"free": false
 },
 {
 "id": "lostwallet",
 "zh": "您看见我的钱包了吗？",
 "goal": "Tìm lại đồ đã mất",
-"vi": "Mất ví"
+"vi": "Mất ví",
+"free": false
 },
 {
 "id": "cinema",
 "zh": "两张票，谢谢",
 "goal": "Đi xem phim; ôn tập",
-"vi": "Đi xem phim"
+"vi": "Đi xem phim",
+"free": false
 }
 ],
 "series": []
@@ -526,61 +596,71 @@
 "id": "hospital",
 "zh": "你哪儿不舒服？",
 "goal": "Kể triệu chứng",
-"vi": "Ở bệnh viện"
+"vi": "Ở bệnh viện",
+"free": true
 },
 {
 "id": "dentist",
 "zh": "我的牙很疼",
 "goal": "Đi khám răng",
-"vi": "Đi khám răng"
+"vi": "Đi khám răng",
+"free": false
 },
 {
 "id": "allergy",
 "zh": "我对海鲜过敏",
 "goal": "Báo trước mình bị dị ứng",
-"vi": "Dị ứng"
+"vi": "Dị ứng",
+"free": false
 },
 {
 "id": "gym",
 "zh": "我想办一张卡",
 "goal": "Đăng ký tập gym",
-"vi": "Đi tập gym"
+"vi": "Đi tập gym",
+"free": false
 },
 {
 "id": "birthday",
 "zh": "祝你生日快乐！",
 "goal": "Chúc mừng và tặng quà",
-"vi": "Tiệc sinh nhật"
+"vi": "Tiệc sinh nhật",
+"free": false
 },
 {
 "id": "karaoke",
 "zh": "轮到你了！",
 "goal": "Hát karaoke cùng mọi người",
-"vi": "Đi hát karaoke"
+"vi": "Đi hát karaoke",
+"free": false
 },
 {
 "id": "visa",
 "zh": "我需要办签证",
 "goal": "Nộp hồ sơ xin visa",
-"vi": "Xin visa"
+"vi": "Xin visa",
+"free": false
 },
 {
 "id": "rentcar",
 "zh": "我想租一辆车",
 "goal": "Thuê xe",
-"vi": "Thuê xe"
+"vi": "Thuê xe",
+"free": false
 },
 {
 "id": "lost",
 "zh": "我迷路了",
 "goal": "Nhờ giúp khi lạc đường",
-"vi": "Lạc đường"
+"vi": "Lạc đường",
+"free": false
 },
 {
 "id": "holiday",
 "zh": "新年快乐！",
 "goal": "Chúc Tết; tổng kết khóa học",
-"vi": "Tết Nguyên đán"
+"vi": "Tết Nguyên đán",
+"free": false
 }
 ],
 "series": []
@@ -608,31 +688,36 @@
 "id": "campus",
 "zh": "食堂阿姨",
 "goal": "Kể về một thói quen và một người tốt với mình",
-"vi": "Dì nhà ăn"
+"vi": "Dì nhà ăn",
+"free": true
 },
 {
 "id": "driving",
 "zh": "我的学生当了教练",
 "goal": "Nói điều gì làm mình lo và điều gì đã giúp mình",
-"vi": "Học trò cũ thành thầy dạy lái"
+"vi": "Học trò cũ thành thầy dạy lái",
+"free": true
 },
 {
 "id": "famoususy3",
 "zh": "差两分",
 "goal": "Kể về một ước mơ và điều còn thiếu",
-"vi": "Thiếu hai điểm"
+"vi": "Thiếu hai điểm",
+"free": true
 },
 {
 "id": "world3_kyushoku",
 "zh": "日本学校的午饭",
 "goal": "Mô tả các bước làm và việc của từng người",
-"vi": "Bữa trưa ở trường học Nhật Bản"
+"vi": "Bữa trưa ở trường học Nhật Bản",
+"free": false
 },
 {
 "id": "world3_chinesebridge",
 "zh": "汉语桥",
 "goal": "Kể mình say mê điều gì và vì sao",
-"vi": "Nhịp cầu Hán ngữ"
+"vi": "Nhịp cầu Hán ngữ",
+"free": false
 }
 ],
 "series": []
@@ -645,31 +730,36 @@
 "id": "xiaoming02",
 "zh": "小明洗碗",
 "goal": "Hướng dẫn từng bước",
-"vi": "Tiểu Minh học cách sống (2/15): Rửa bát"
+"vi": "Tiểu Minh học cách sống (2/15): Rửa bát",
+"free": true
 },
 {
 "id": "landlord",
 "zh": "按照合同",
 "goal": "Dựa vào hợp đồng để tìm cách giải quyết",
-"vi": "Theo hợp đồng"
+"vi": "Theo hợp đồng",
+"free": false
 },
 {
 "id": "noisycity3",
 "zh": "楼上的小提琴",
 "goal": "Tả âm thanh và cảm nhận của mình",
-"vi": "Tiếng vĩ cầm trên tầng"
+"vi": "Tiếng vĩ cầm trên tầng",
+"free": false
 },
 {
 "id": "bike",
 "zh": "车铃",
 "goal": "Kể hai việc xảy ra cùng lúc",
-"vi": "Tiếng chuông xe"
+"vi": "Tiếng chuông xe",
+"free": false
 },
 {
 "id": "moving",
 "zh": "搬不动的箱子",
 "goal": "Nói việc gì mình làm nổi, việc gì không",
-"vi": "Cái thùng không bê nổi"
+"vi": "Cái thùng không bê nổi",
+"free": false
 }
 ],
 "series": [
@@ -689,31 +779,36 @@
 "id": "oddjobs01",
 "zh": "排队替身",
 "goal": "Mô tả một nghề khác thường",
-"vi": "Nghề kỳ lạ (1/20): Người xếp hàng thuê"
+"vi": "Nghề kỳ lạ (1/20): Người xếp hàng thuê",
+"free": true
 },
 {
 "id": "oddjobs02",
 "zh": "闻香师",
 "goal": "Nói về mục tiêu và những điều phải kiêng",
-"vi": "Nghề kỳ lạ (2/20): Chuyên gia ngửi hương"
+"vi": "Nghề kỳ lạ (2/20): Chuyên gia ngửi hương",
+"free": true
 },
 {
 "id": "promotion",
 "zh": "一杯咖啡",
 "goal": "Cảm ơn người dìu dắt mình",
-"vi": "Một cốc cà phê"
+"vi": "Một cốc cà phê",
+"free": false
 },
 {
 "id": "parttime",
 "zh": "那条围巾",
 "goal": "Chọn một trong hai",
-"vi": "Chiếc khăn quàng"
+"vi": "Chiếc khăn quàng",
+"free": false
 },
 {
 "id": "interview",
 "zh": "真话",
 "goal": "Trả lời thật về điểm yếu",
-"vi": "Nói thật"
+"vi": "Nói thật",
+"free": false
 }
 ],
 "series": [
@@ -733,31 +828,36 @@
 "id": "marathon",
 "zh": "终点的牌子",
 "goal": "Kể về một mục tiêu khó",
-"vi": "Tấm biển ở đích"
+"vi": "Tấm biển ở đích",
+"free": true
 },
 {
 "id": "tcm",
 "zh": "老板推荐的中医",
 "goal": "Thuật lại lời khuyên của thầy thuốc",
-"vi": "Thầy thuốc sếp giới thiệu"
+"vi": "Thầy thuốc sếp giới thiệu",
+"free": false
 },
 {
 "id": "tcmtheory3",
 "zh": "医生开的药方",
 "goal": "Nói về giấc ngủ và nếp sinh hoạt",
-"vi": "Đơn thuốc của thầy thuốc"
+"vi": "Đơn thuốc của thầy thuốc",
+"free": false
 },
 {
 "id": "basketball",
 "zh": "第二个罚球",
 "goal": "Kể về một lần thất bại và sự động viên",
-"vi": "Quả ném phạt thứ hai"
+"vi": "Quả ném phạt thứ hai",
+"free": false
 },
 {
 "id": "world3_fuji",
 "zh": "半夜爬富士山",
 "goal": "Tả chuyến leo núi và cảm xúc",
-"vi": "Leo núi Phú Sĩ lúc nửa đêm"
+"vi": "Leo núi Phú Sĩ lúc nửa đêm",
+"free": false
 }
 ],
 "series": []
@@ -770,31 +870,36 @@
 "id": "cooking",
 "zh": "一盘甜的，一盘咸的",
 "goal": "Giải thích công thức và so sánh hương vị",
-"vi": "Một đĩa ngọt, một đĩa mặn"
+"vi": "Một đĩa ngọt, một đĩa mặn",
+"free": true
 },
 {
 "id": "festivals01",
 "zh": "小年：灶王爷上天",
 "goal": "Kể về một phong tục ngày Tết",
-"vi": "Một năm qua các ngày lễ (1/15): Tiểu niên và ông Táo"
+"vi": "Một năm qua các ngày lễ (1/15): Tiểu niên và ông Táo",
+"free": true
 },
 {
 "id": "festivals02",
 "zh": "除夕：年夜饭",
 "goal": "Tả mâm cơm ngày Tết",
-"vi": "Một năm qua các ngày lễ (2/15): Bữa cơm tất niên đêm Giao thừa"
+"vi": "Một năm qua các ngày lễ (2/15): Bữa cơm tất niên đêm Giao thừa",
+"free": true
 },
 {
 "id": "hometownfood",
 "zh": "两杯奶茶",
 "goal": "Kể về hương vị quê nhà",
-"vi": "Hai cốc trà sữa"
+"vi": "Hai cốc trà sữa",
+"free": false
 },
 {
 "id": "nightmarket",
 "zh": "夜市里的发夹",
 "goal": "Tả một buổi dạo chợ và món đồ tìm được",
-"vi": "Những chiếc kẹp tóc ở chợ đêm"
+"vi": "Những chiếc kẹp tóc ở chợ đêm",
+"free": false
 }
 ],
 "series": [
@@ -814,31 +919,36 @@
 "id": "applyvisa3",
 "zh": "奶奶缝的护照套",
 "goal": "Kể về giấy tờ và nỗi hồi hộp",
-"vi": "Chiếc bao hộ chiếu bà khâu"
+"vi": "Chiếc bao hộ chiếu bà khâu",
+"free": false
 },
 {
 "id": "airport",
 "zh": "两个机场",
 "goal": "Xử lý khi chuyến bay bị hoãn",
-"vi": "Hai sân bay"
+"vi": "Hai sân bay",
+"free": false
 },
 {
 "id": "camping",
 "zh": "没有信号的山",
 "goal": "Bàn chuyện đi chơi cùng cả nhóm",
-"vi": "Ngọn núi không có sóng"
+"vi": "Ngọn núi không có sóng",
+"free": false
 },
 {
 "id": "museum",
 "zh": "手指印",
 "goal": "Để ý đến một chi tiết nhỏ",
-"vi": "Dấu vân tay"
+"vi": "Dấu vân tay",
+"free": false
 },
 {
 "id": "world3_ryokan",
 "zh": "住在日本的老宾馆",
 "goal": "Giải thích quy định của một nơi",
-"vi": "Nghỉ tại lữ quán truyền thống Nhật Bản"
+"vi": "Nghỉ tại lữ quán truyền thống Nhật Bản",
+"free": false
 }
 ],
 "series": []
@@ -851,31 +961,36 @@
 "id": "onlinescam3",
 "zh": "九块九",
 "goal": "Nhận ra trò lừa và cảnh báo người khác",
-"vi": "Chín tệ chín hào"
+"vi": "Chín tệ chín hào",
+"free": false
 },
 {
 "id": "romancescam3",
 "zh": "每天晚上的电话",
 "goal": "Khéo léo cảnh báo người thân",
-"vi": "Cuộc gọi mỗi tối"
+"vi": "Cuộc gọi mỗi tối",
+"free": false
 },
 {
 "id": "aitranslate3",
 "zh": "“随便”",
 "goal": "Giải thích ý mình thật sự muốn nói",
-"vi": "“Tùy”"
+"vi": "“Tùy”",
+"free": false
 },
 {
 "id": "dataprivacy3",
 "zh": "唯一没有关的权限",
 "goal": "Giải thích mình cho phép ứng dụng những gì",
-"vi": "Quyền duy nhất tôi không tắt"
+"vi": "Quyền duy nhất tôi không tắt",
+"free": false
 },
 {
 "id": "world3_esports",
 "zh": "打游戏也能拿冠军",
 "goal": "Phản bác và đưa ví dụ",
-"vi": "Chơi game cũng giành được chức vô địch"
+"vi": "Chơi game cũng giành được chức vô địch",
+"free": false
 }
 ],
 "series": [
@@ -895,31 +1010,36 @@
 "id": "riddles01",
 "zh": "太阳刚过地平线",
 "goal": "Giải thích cấu tạo một chữ Hán",
-"vi": "Câu chuyện chữ Hán (1/20): Mặt trời vừa qua đường chân trời"
+"vi": "Câu chuyện chữ Hán (1/20): Mặt trời vừa qua đường chân trời",
+"free": true
 },
 {
 "id": "idioms01",
 "zh": "狐假虎威",
 "goal": "Kể lại một câu chuyện thành ngữ và vận dụng",
-"vi": "Câu chuyện đằng sau thành ngữ (1/15): Cáo mượn oai hùm"
+"vi": "Câu chuyện đằng sau thành ngữ (1/15): Cáo mượn oai hùm",
+"free": true
 },
 {
 "id": "idioms02",
 "zh": "亡羊补牢",
 "goal": "Thuyết phục rằng sửa sai chưa bao giờ muộn",
-"vi": "Câu chuyện đằng sau thành ngữ (2/15): Mất dê mới sửa chuồng"
+"vi": "Câu chuyện đằng sau thành ngữ (2/15): Mất dê mới sửa chuồng",
+"free": true
 },
 {
 "id": "kidrhymes02",
 "zh": "丢手绢：给小读者的一封信",
 "goal": "Giải thích luật chơi",
-"vi": "Vỗ tay nào (2/15): Đánh rơi khăn – lá thư gửi các bạn đọc nhỏ"
+"vi": "Vỗ tay nào (2/15): Đánh rơi khăn – lá thư gửi các bạn đọc nhỏ",
+"free": true
 },
 {
 "id": "artfamily01",
 "zh": "父亲的画室",
 "goal": "Tả một phòng vẽ và một con người",
-"vi": "Mực và ánh sáng (1/15): Phòng vẽ của cha"
+"vi": "Mực và ánh sáng (1/15): Phòng vẽ của cha",
+"free": true
 }
 ],
 "series": [
@@ -972,31 +1092,36 @@
 "id": "letter",
 "zh": "给阿遥的信",
 "goal": "Sống xa gia đình có dễ không?",
-"vi": "Thư gửi A Dao"
+"vi": "Thư gửi A Dao",
+"free": true
 },
 {
 "id": "generationgap",
 "zh": "只有一个人能看见",
 "goal": "Ai nên nhường ai, cha mẹ hay con cái?",
-"vi": "Chỉ một người xem được"
+"vi": "Chỉ một người xem được",
+"free": false
 },
 {
 "id": "environment",
 "zh": "奶奶的塑料袋",
 "goal": "Những việc nhỏ có thay đổi được gì không?",
-"vi": "Những chiếc túi ni lông của bà"
+"vi": "Những chiếc túi ni lông của bà",
+"free": false
 },
 {
 "id": "eldercare_companion4",
 "zh": "按小时收费",
 "goal": "Sự chăm sóc có mua được không?",
-"vi": "Tính tiền theo giờ"
+"vi": "Tính tiền theo giờ",
+"free": false
 },
 {
 "id": "ai",
 "zh": "爸爸的搜索记录",
 "goal": "Máy móc có thay được cuộc gọi của con trai không?",
-"vi": "Những câu bố hỏi máy"
+"vi": "Những câu bố hỏi máy",
+"free": false
 }
 ],
 "series": []
@@ -1009,31 +1134,36 @@
 "id": "love01",
 "zh": "人民公园的相亲角",
 "goal": "Trong hôn nhân, điều kiện hay tình cảm quan trọng hơn?",
-"vi": "Tình yêu kiểu Trung Quốc (1/15): Chợ mai mối ở Công viên Nhân Dân"
+"vi": "Tình yêu kiểu Trung Quốc (1/15): Chợ mai mối ở Công viên Nhân Dân",
+"free": true
 },
 {
 "id": "love02",
 "zh": "相亲饭",
 "goal": "Ai trả tiền trong buổi hẹn đầu tiên?",
-"vi": "Tình yêu kiểu Trung Quốc (2/15): Bữa tối xem mắt"
+"vi": "Tình yêu kiểu Trung Quốc (2/15): Bữa tối xem mắt",
+"free": true
 },
 {
 "id": "quarrel02",
 "zh": "第二条：怎样开始一场架",
 "goal": "Những cuộc cãi vã thật ra bắt đầu từ đâu?",
-"vi": "Bí kíp cãi nhau (2/15): Làm sao để gây sự"
+"vi": "Bí kíp cãi nhau (2/15): Làm sao để gây sự",
+"free": true
 },
 {
 "id": "love08",
 "zh": "见家长",
 "goal": "Làm sao để bố mẹ người yêu quý mình?",
-"vi": "Tình yêu kiểu Trung Quốc (8/15): Ra mắt bố mẹ"
+"vi": "Tình yêu kiểu Trung Quốc (8/15): Ra mắt bố mẹ",
+"free": false
 },
 {
 "id": "friendship_distance",
 "zh": "三个星期没有点赞",
 "goal": "Tình bạn có vượt qua được khoảng cách không?",
-"vi": "Ba tuần không một lượt thích"
+"vi": "Ba tuần không một lượt thích",
+"free": false
 }
 ],
 "series": [
@@ -1059,31 +1189,36 @@
 "id": "subject01",
 "zh": "数字里的光",
 "goal": "Có cần bằng cấp mới thành nhà khoa học không?",
-"vi": "Môn học yêu thích (1/15): Ánh sáng trong những con số"
+"vi": "Môn học yêu thích (1/15): Ánh sáng trong những con số",
+"free": true
 },
 {
 "id": "unichoice01",
 "zh": "一碗面和一千二百九十万人",
 "goal": "Ai chọn trường đại học, con cái hay bố mẹ?",
-"vi": "Học đại học ở đâu (1/15): Một bát mì và 12,9 triệu người"
+"vi": "Học đại học ở đâu (1/15): Một bát mì và 12,9 triệu người",
+"free": true
 },
 {
 "id": "gapyear",
 "zh": "儿子的间隔年",
 "goal": "Một năm tạm nghỉ là nghỉ ngơi hay phí thời gian?",
-"vi": "Năm nghỉ giữa chừng của con trai"
+"vi": "Năm nghỉ giữa chừng của con trai",
+"free": false
 },
 {
 "id": "studylife4",
 "zh": "宿舍里的除夕",
 "goal": "Đón Tết xa nhà thế nào?",
-"vi": "Đêm giao thừa trong ký túc xá"
+"vi": "Đêm giao thừa trong ký túc xá",
+"free": false
 },
 {
 "id": "charpairs4",
 "zh": "辫子",
 "goal": "Vì sao chỉ một chữ mà đổi cả ý nghĩa?",
-"vi": "Bím tóc"
+"vi": "Bím tóc",
+"free": true
 }
 ],
 "series": [
@@ -1109,31 +1244,36 @@
 "id": "overtime",
 "zh": "晚上十一点的消息",
 "goal": "Nhân viên giỏi có bắt buộc phải làm thêm giờ không?",
-"vi": "Những tin nhắn lúc mười một giờ đêm"
+"vi": "Những tin nhắn lúc mười một giờ đêm",
+"free": false
 },
 {
 "id": "courierlife",
 "zh": "最后一单",
 "goal": "Khách hàng có luôn luôn đúng không?",
-"vi": "Đơn cuối cùng"
+"vi": "Đơn cuối cùng",
+"free": false
 },
 {
 "id": "livestream",
 "zh": "晚上八点的直播间",
 "goal": "Vì sao người ta thích xem bán hàng trực tiếp?",
-"vi": "Phiên livestream lúc tám giờ tối"
+"vi": "Phiên livestream lúc tám giờ tối",
+"free": false
 },
 {
 "id": "investmentscam4",
 "zh": "我的果园",
 "goal": "Vì sao người thông minh vẫn mắc bẫy lừa đảo?",
-"vi": "Vườn cây của tôi"
+"vi": "Vườn cây của tôi",
+"free": false
 },
 {
 "id": "ai_jobs4",
 "zh": "最后一个柜台",
 "goal": "Nên học gì khi máy móc làm thay việc của bạn?",
-"vi": "Quầy giao dịch cuối cùng"
+"vi": "Quầy giao dịch cuối cùng",
+"free": false
 }
 ],
 "series": []
@@ -1146,31 +1286,36 @@
 "id": "tcm01",
 "zh": "拜师学医",
 "goal": "Có nên bỏ một công việc tốt để theo đam mê?",
-"vi": "Bác sĩ Lâm (1/15): Bái sư học y"
+"vi": "Bác sĩ Lâm (1/15): Bái sư học y",
+"free": true
 },
 {
 "id": "tcm02",
 "zh": "失眠的王叔叔",
 "goal": "Vì sao chúng ta mất ngủ?",
-"vi": "Bác sĩ Lâm (2/15): Chú Vương mất ngủ"
+"vi": "Bác sĩ Lâm (2/15): Chú Vương mất ngủ",
+"free": true
 },
 {
 "id": "firstaid01",
 "zh": "第一课：打电话",
 "goal": "Gọi cấp cứu thì phải nói gì?",
-"vi": "Lớp sơ cứu (1/20): Gọi cấp cứu thế nào"
+"vi": "Lớp sơ cứu (1/20): Gọi cấp cứu thế nào",
+"free": true
 },
 {
 "id": "firstaid05",
 "zh": "第五课：按下去，别停",
 "goal": "Bạn có sẵn sàng giúp một người lạ không?",
-"vi": "Lớp sơ cứu (5/20): Ấn xuống, đừng dừng"
+"vi": "Lớp sơ cứu (5/20): Ấn xuống, đừng dừng",
+"free": true
 },
 {
 "id": "slowliving",
 "zh": "走着走着",
 "goal": "Có cần phải làm kịp mọi thứ không?",
-"vi": "Đi mãi, đi mãi"
+"vi": "Đi mãi, đi mãi",
+"free": false
 }
 ],
 "series": [
@@ -1196,31 +1341,36 @@
 "id": "train",
 "zh": "最后十公里",
 "goal": "Có nên bắt chuyện với người ngồi cạnh trên tàu?",
-"vi": "Mười cây số cuối cùng"
+"vi": "Mười cây số cuối cùng",
+"free": false
 },
 {
 "id": "ev",
 "zh": "安静的车里",
 "goal": "Xe điện là tiện lợi hay chỉ là mốt?",
-"vi": "Trong chiếc xe yên tĩnh"
+"vi": "Trong chiếc xe yên tĩnh",
+"free": false
 },
 {
 "id": "citycountry",
 "zh": "网店里的辣椒酱",
 "goal": "Thành phố lớn hay quê nhà?",
-"vi": "Tương ớt trong cửa hàng online"
+"vi": "Tương ớt trong cửa hàng online",
+"free": false
 },
 {
 "id": "greatwall",
 "zh": "砖上的手印",
 "goal": "Con người để lại gì cho lịch sử?",
-"vi": "Dấu tay trên viên gạch"
+"vi": "Dấu tay trên viên gạch",
+"free": false
 },
 {
 "id": "ruralrevival",
 "zh": "村口的灯",
 "goal": "Người trẻ có trở về làng không?",
-"vi": "Ngọn đèn đầu làng"
+"vi": "Ngọn đèn đầu làng",
+"free": false
 }
 ],
 "series": []
@@ -1233,31 +1383,36 @@
 "id": "wechat",
 "zh": "没带手机的一天",
 "goal": "Bạn sống một ngày không có điện thoại được không?",
-"vi": "Một ngày quên điện thoại"
+"vi": "Một ngày quên điện thoại",
+"free": true
 },
 {
 "id": "shortvideo",
 "zh": "我是推荐算法",
 "goal": "Ai chọn những gì chúng ta xem?",
-"vi": "Tôi là thuật toán gợi ý"
+"vi": "Tôi là thuật toán gợi ý",
+"free": false
 },
 {
 "id": "privacy",
 "zh": "搜索记录",
 "goal": "Đâu là ranh giới giữa quan tâm và theo dõi?",
-"vi": "Lịch sử tìm kiếm"
+"vi": "Lịch sử tìm kiếm",
+"free": false
 },
 {
 "id": "deepfakescam4",
 "zh": "他从来不说“我想你”",
 "goal": "Làm sao biết đúng là con trai mình gọi?",
-"vi": "Nó chưa bao giờ nói “con nhớ bố”"
+"vi": "Nó chưa bao giờ nói “con nhớ bố”",
+"free": false
 },
 {
 "id": "games01",
 "zh": "公园里的车马炮",
 "goal": "Một bàn cờ dạy ta điều gì?",
-"vi": "Trò chơi nhân gian (1/15): Xe, Mã, Pháo trong công viên"
+"vi": "Trò chơi nhân gian (1/15): Xe, Mã, Pháo trong công viên",
+"free": true
 }
 ],
 "series": [
@@ -1277,31 +1432,36 @@
 "id": "tea01",
 "zh": "拜师学茶",
 "goal": "Có học được cách thưởng thức không?",
-"vi": "Chuyện về trà (1/15): Bái sư học trà"
+"vi": "Chuyện về trà (1/15): Bái sư học trà",
+"free": true
 },
 {
 "id": "midautumn",
 "zh": "被我一个人吃光的月饼",
 "goal": "Vì sao một vị mình không thích lại thành thân thương?",
-"vi": "Hộp bánh Trung thu tôi ăn hết một mình"
+"vi": "Hộp bánh Trung thu tôi ăn hết một mình",
+"free": true
 },
 {
 "id": "chengyu_spear4",
 "zh": "矛和盾又打起来了",
 "goal": "Bạn đã bao giờ tự mâu thuẫn với mình chưa?",
-"vi": "Mâu và thuẫn lại đánh nhau rồi"
+"vi": "Mâu và thuẫn lại đánh nhau rồi",
+"free": true
 },
 {
 "id": "soundtales01",
 "zh": "脖子上的大饼",
 "goal": "Truyện này buồn cười hay đáng sợ?",
-"vi": "Ùng ục, sụp soạp, hắt xì! Truyện dân gian rộn ràng âm thanh (1/15): Chiếc bánh trên cổ"
+"vi": "Ùng ục, sụp soạp, hắt xì! Truyện dân gian rộn ràng âm thanh (1/15): Chiếc bánh trên cổ",
+"free": true
 },
 {
 "id": "journey01",
 "zh": "石头里蹦出来的猴子",
 "goal": "Vì sao ai cũng yêu Tôn Ngộ Không?",
-"vi": "Tây du ký (1/15): Chú khỉ nhảy ra từ hòn đá"
+"vi": "Tây du ký (1/15): Chú khỉ nhảy ra từ hòn đá",
+"free": true
 }
 ],
 "series": [
@@ -1342,31 +1502,36 @@
 "id": "petculture",
 "zh": "点赞最多的是猫",
 "goal": "Thú cưng là người nhà hay đồ chơi?",
-"vi": "Mèo được nhiều lượt thích nhất"
+"vi": "Mèo được nhiều lượt thích nhất",
+"free": false
 },
 {
 "id": "opera",
 "zh": "唱得不对，可是有人听",
 "goal": "Có cần hiểu thì mới thưởng thức được không?",
-"vi": "Hát sai, nhưng có người nghe"
+"vi": "Hát sai, nhưng có người nghe",
+"free": false
 },
 {
 "id": "parenting",
 "zh": "妈妈没有问出口的话",
 "goal": "Có nên ép con học không?",
-"vi": "Câu hỏi mẹ chưa từng nói ra"
+"vi": "Câu hỏi mẹ chưa từng nói ra",
+"free": false
 },
 {
 "id": "reading_habits",
 "zh": "爸爸的借书证",
 "goal": "Nghe sách nói có phải là đọc sách không?",
-"vi": "Thẻ thư viện của bố"
+"vi": "Thẻ thư viện của bố",
+"free": false
 },
 {
 "id": "housework_roles",
 "zh": "四十七件事",
 "goal": "Chia việc nhà thế nào cho công bằng?",
-"vi": "Bốn mươi bảy việc"
+"vi": "Bốn mươi bảy việc",
+"free": false
 }
 ],
 "series": []
@@ -1379,31 +1544,36 @@
 "id": "quarrel13",
 "zh": "第十三条：学会双标",
 "goal": "Ta có dễ dãi với mình hơn với người khác không?",
-"vi": "Bí kíp cãi nhau (13/15): Học cách tiêu chuẩn kép"
+"vi": "Bí kíp cãi nhau (13/15): Học cách tiêu chuẩn kép",
+"free": false
 },
 {
 "id": "love09",
 "zh": "彩礼",
 "goal": "Nói chuyện yêu mà nhắc đến tiền có hợp không?",
-"vi": "Tình yêu kiểu Trung Quốc (9/15): Sính lễ"
+"vi": "Tình yêu kiểu Trung Quốc (9/15): Sính lễ",
+"free": false
 },
 {
 "id": "quarrel10",
 "zh": "第十条：和父母顶嘴",
 "goal": "Vì sao chúng ta cãi nhau với bố mẹ?",
-"vi": "Bí kíp cãi nhau (10/15): Cãi lại bố mẹ"
+"vi": "Bí kíp cãi nhau (10/15): Cãi lại bố mẹ",
+"free": false
 },
 {
 "id": "dating",
 "zh": "相亲角",
 "goal": "Chợ mai mối có giúp được gì không?",
-"vi": "Góc xem mắt"
+"vi": "Góc xem mắt",
+"free": false
 },
 {
 "id": "genderinequality4",
 "zh": "我没有问的那个问题",
 "goal": "Khi phỏng vấn, câu nào không được hỏi?",
-"vi": "Câu hỏi tôi đã không hỏi"
+"vi": "Câu hỏi tôi đã không hỏi",
+"free": false
 }
 ],
 "series": []
@@ -1416,31 +1586,36 @@
 "id": "unichoice02",
 "zh": "芬兰：课间的雪",
 "goal": "Trẻ con có cần thi cử không?",
-"vi": "Học đại học ở đâu (2/15): Phần Lan – tuyết giờ ra chơi"
+"vi": "Học đại học ở đâu (2/15): Phần Lan – tuyết giờ ra chơi",
+"free": true
 },
 {
 "id": "subject09",
 "zh": "刘翔讲体育",
 "goal": "Ngoài thể thao, thể thao còn dạy ta điều gì?",
-"vi": "Môn học yêu thích (9/15): Lưu Tường nói về thể dục"
+"vi": "Môn học yêu thích (9/15): Lưu Tường nói về thể dục",
+"free": false
 },
 {
 "id": "spacedrepetition4",
 "zh": "总是记不住的那个词",
 "goal": "Sáu mươi tuổi học ngoại ngữ có muộn không?",
-"vi": "Cái từ mãi không nhớ nổi"
+"vi": "Cái từ mãi không nhớ nổi",
+"free": false
 },
 {
 "id": "choosinguni4",
 "zh": "凌晨两点的回答",
 "goal": "Chọn trường theo xếp hạng hay theo đam mê?",
-"vi": "Câu trả lời lúc hai giờ sáng"
+"vi": "Câu trả lời lúc hai giờ sáng",
+"free": false
 },
 {
 "id": "toneconfusion4",
 "zh": "问和吻",
 "goal": "Bạn đã bao giờ nói nhầm một câu buồn cười chưa?",
-"vi": "Hỏi và hôn"
+"vi": "Hỏi và hôn",
+"free": false
 }
 ],
 "series": []
@@ -1453,31 +1628,36 @@
 "id": "economiccrisis4",
 "zh": "爸爸的钢厂",
 "goal": "Có học được từ sai lầm của người khác không?",
-"vi": "Nhà máy thép của bố"
+"vi": "Nhà máy thép của bố",
+"free": false
 },
 {
 "id": "happinessofficer4",
 "zh": "首席幸福官的加班",
 "goal": "Điều gì khiến người ta hạnh phúc ở chỗ làm?",
-"vi": "Giờ làm thêm của Giám đốc Hạnh phúc"
+"vi": "Giờ làm thêm của Giám đốc Hạnh phúc",
+"free": false
 },
 {
 "id": "life_xianyu",
 "zh": "闲鱼上什么都能买",
 "goal": "Bạn sẵn sàng trả tiền cho người lạ để làm gì?",
-"vi": "Trên Xianyu cái gì cũng mua được"
+"vi": "Trên Xianyu cái gì cũng mua được",
+"free": false
 },
 {
 "id": "taobaocun",
 "zh": "东风村的远方",
 "goal": "Một người thay đổi cả làng bằng cách nào?",
-"vi": "Phương xa của làng Đông Phong"
+"vi": "Phương xa của làng Đông Phong",
+"free": false
 },
 {
 "id": "digitalnomad",
 "zh": "互相羡慕",
 "goal": "Ai tự do hơn, người ở văn phòng hay người đi khắp nơi?",
-"vi": "Ghen tị lẫn nhau"
+"vi": "Ghen tị lẫn nhau",
+"free": false
 }
 ],
 "series": []
@@ -1490,31 +1670,36 @@
 "id": "sports01",
 "zh": "足球：给我一脚好球",
 "goal": "Vì sao hàng triệu người mê xem đá bóng?",
-"vi": "Bí mật của các môn thể thao (1/15): Bóng đá: Cho tôi một cú sút đẹp"
+"vi": "Bí mật của các môn thể thao (1/15): Bóng đá: Cho tôi một cú sút đẹp",
+"free": true
 },
 {
 "id": "wakeup01",
 "zh": "他睡着了",
 "goal": "Làm sao để nâng đỡ gia đình người bệnh?",
-"vi": "Chờ em tỉnh lại (1/15): Em chỉ đang ngủ thôi"
+"vi": "Chờ em tỉnh lại (1/15): Em chỉ đang ngủ thôi",
+"free": true
 },
 {
 "id": "tcm07",
 "zh": "望闻问切",
 "goal": "Không có máy móc, thầy thuốc nhìn thấy gì?",
-"vi": "Bác sĩ Lâm (7/15): Vọng, văn, vấn, thiết"
+"vi": "Bác sĩ Lâm (7/15): Vọng, văn, vấn, thiết",
+"free": false
 },
 {
 "id": "noisehealth4",
 "zh": "听不见的声音",
 "goal": "Ta có nhận ra cái hại mình đã quen không?",
-"vi": "Những âm thanh không nghe thấy"
+"vi": "Những âm thanh không nghe thấy",
+"free": false
 },
 {
 "id": "story4_tennis",
 "zh": "网球场上的约会",
 "goal": "Có nên tìm lại bạn cũ không?",
-"vi": "Cuộc hẹn trên sân quần vợt"
+"vi": "Cuộc hẹn trên sân quần vợt",
+"free": false
 }
 ],
 "series": [
@@ -1540,31 +1725,36 @@
 "id": "tulou",
 "zh": "石头的书，泥土的城",
 "goal": "Bạn có muốn cả họ cùng ở một nhà không?",
-"vi": "Cuốn sách bằng đá, tòa thành bằng đất"
+"vi": "Cuốn sách bằng đá, tòa thành bằng đất",
+"free": false
 },
 {
 "id": "minimalism",
 "zh": "搬家七次的人",
 "goal": "Ta cần bao nhiêu đồ đạc?",
-"vi": "Người chuyển nhà bảy lần"
+"vi": "Người chuyển nhà bảy lần",
+"free": false
 },
 {
 "id": "chinatown",
 "zh": "格兰特街的名字",
 "goal": "Một người có thể có bao nhiêu cái tên?",
-"vi": "Một cái tên trên phố Grant"
+"vi": "Một cái tên trên phố Grant",
+"free": false
 },
 {
 "id": "story4_wolf",
 "zh": "零下四十度",
 "goal": "Khi nào lùi bước là khôn ngoan?",
-"vi": "Âm bốn mươi độ"
+"vi": "Âm bốn mươi độ",
+"free": false
 },
 {
 "id": "story4_bees",
 "zh": "救蜜蜂的女孩",
 "goal": "Một đứa trẻ có cứu được thiên nhiên không?",
-"vi": "Cô bé cứu những chú ong"
+"vi": "Cô bé cứu những chú ong",
+"free": false
 }
 ],
 "series": [
@@ -1584,31 +1774,36 @@
 "id": "socialmedia",
 "zh": "电梯里的几十秒",
 "goal": "Ta trốn tránh điều gì trong chiếc điện thoại?",
-"vi": "Mấy chục giây trong thang máy"
+"vi": "Mấy chục giây trong thang máy",
+"free": false
 },
 {
 "id": "ai_companion4",
 "zh": "明天会下雨吗",
 "goal": "Một cái máy có thể bầu bạn với ta không?",
-"vi": "Mai có mưa không"
+"vi": "Mai có mưa không",
+"free": false
 },
 {
 "id": "digital_divide4",
 "zh": "屏幕上的毕业典礼",
 "goal": "Ai giúp người già dùng công nghệ?",
-"vi": "Lễ tốt nghiệp trên màn hình"
+"vi": "Lễ tốt nghiệp trên màn hình",
+"free": false
 },
 {
 "id": "games06",
 "zh": "星期五晚上八点",
 "goal": "Một thiếu niên nói gì khi đang chơi game?",
-"vi": "Trò chơi nhân gian (6/15): Tám giờ tối thứ Sáu"
+"vi": "Trò chơi nhân gian (6/15): Tám giờ tối thứ Sáu",
+"free": false
 },
 {
 "id": "datacenter_carbon4",
 "zh": "在贵州算出来的回答",
 "goal": "Một câu hỏi cho máy tốn kém đến mức nào?",
-"vi": "Câu trả lời được tính ra ở Quý Châu"
+"vi": "Câu trả lời được tính ra ở Quý Châu",
+"free": false
 }
 ],
 "series": []
@@ -1621,31 +1816,36 @@
 "id": "hanfu",
 "zh": "一件衣服的奥兰多",
 "goal": "Bộ áo ngày xưa là mốt hay ký ức?",
-"vi": "Orlando của một tấm áo"
+"vi": "Orlando của một tấm áo",
+"free": false
 },
 {
 "id": "erhu",
 "zh": "湖边的二胡",
 "goal": "Nhạc công có cần chung một ngôn ngữ không?",
-"vi": "Cây đàn nhị bên hồ"
+"vi": "Cây đàn nhị bên hồ",
+"free": false
 },
 {
 "id": "chopsticks",
 "zh": "插在饭里的筷子",
 "goal": "Lỗi nào trên bàn ăn là ngượng nhất?",
-"vi": "Đôi đũa cắm vào bát cơm"
+"vi": "Đôi đũa cắm vào bát cơm",
+"free": false
 },
 {
 "id": "popsongs10",
 "zh": "林俊杰：唱“江南”的新加坡人",
 "goal": "Một bài hát có kể được về một thành phố không?",
-"vi": "Nhạc pop Hoa ngữ (10/20): Lâm Tuấn Kiệt, chàng trai Singapore hát “Giang Nam”"
+"vi": "Nhạc pop Hoa ngữ (10/20): Lâm Tuấn Kiệt, chàng trai Singapore hát “Giang Nam”",
+"free": false
 },
 {
 "id": "mythancient01",
 "zh": "少了九个太阳",
 "goal": "Vì sao con người cần thần thoại về mặt trời?",
-"vi": "Thám tử Bạch Trạch: Thần thoại thượng cổ (1/8): Chín mặt trời mất tích"
+"vi": "Thám tử Bạch Trạch: Thần thoại thượng cổ (1/8): Chín mặt trời mất tích",
+"free": true
 }
 ],
 "series": [
