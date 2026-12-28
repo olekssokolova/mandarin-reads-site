@@ -12,3 +12,5 @@ A sentence is also listed as "waiting for a new recording" when only its pinyin 
 `courses_vi.py`: course blocks of the Vietnamese section (vi/khoa-hoc.html, home section, menu link «Khóa học»), from Đọc Hoa's courses.json; twin of `courses_ru.py`. LIVE since 26 Dec 2026. Run it again after new Vietnamese pages are built: `python3 _src/courses_vi.py <doc-hoa repo>`.
 
 `courses_ko.py`: course blocks of the Korean section (ko/courses.html, home section, menu link «코스»), from 독서한어's courses.json. LIVE since 26 Dec 2026. Run it again after new Korean pages are built: `python3 _src/courses_ko.py <chinese-reader-ko repo>`. A course title with a new syllable needs it added to fonts/myeongjo-courses.woff2 and to `unicode-range` in ko/courses.css.
+
+`account_rules.py`: writes account-rules.html in all four sections (one person per account, up to 3 devices) from each website-privacy.html and links it in the footers. Published 28 Dec 2026. Run it again after gen.py.

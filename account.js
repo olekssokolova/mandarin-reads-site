@@ -1,6 +1,7 @@
 /* Sign-in with the app's own account (Firebase e-mail + password); paid stories come through reads-web-gate. */
 (function(){
   var D=document,C=JSON.parse(D.getElementById('acfg').textContent),T=C.t,K='acc-'+C.ed,B=D.getElementById('acct'),dlg,mode='in',me=null,idt=null,idx=0,prem=null;
+  var RULES={mr:['/account-rules.html','Account rules'],ck:['/ru/account-rules.html','Правила аккаунта'],vi:['/vi/account-rules.html','Quy định về tài khoản'],ko:['/ko/account-rules.html','계정 이용 규칙']}[C.ed];
   var ID='https://identitytoolkit.googleapis.com/v1/accounts:',GATE='https://reads-web-gate.oleks-sokolova.workers.dev';
   function load(){try{return JSON.parse(localStorage.getItem(K))}catch(e){return null}}
   function save(v){try{v?localStorage.setItem(K,JSON.stringify(v)):localStorage.removeItem(K)}catch(e){}}
@@ -26,7 +27,7 @@
       b.append(el('h2',{text:T.acc}),el('p',{class:'as',text:T.as_}),el('p',{class:'ae',text:me.em}),
         el('p',{class:'st'+(prem===true?' ok':''),role:'status',text:prem===null?T.wait:prem===true?T.prem:prem==='?'?T.unk:T.free}),
         prem===false&&C.play?el('a',{class:'btn',href:C.play,text:T.app}):null||'',
-        el('p',{class:'ar'},[el('button',{type:'button',text:T.out,on:out}),el('a',{href:C.del,text:T.dele})]));return}
+        el('p',{class:'ar'},[el('button',{type:'button',text:T.out,on:out}),el('a',{href:C.del,text:T.dele}),RULES?el('a',{href:RULES[0],text:RULES[1]}):null]));return}
     var reg=mode==='up',er=el('p',{class:'ax',role:'alert'}),em=el('input',{type:'email',id:'aem',name:'email',autocomplete:'username',required:'',inputmode:'email'}),pw=el('input',{type:'password',id:'apw',name:'password',autocomplete:reg?'new-password':'current-password',required:'',minlength:reg?6:null}),go=el('button',{type:'submit',class:'btn',text:reg?T.create:T.sin});
     var f=el('form',{method:'post',novalidate:''},[el('label',{for:'aem',text:T.em}),em,el('label',{for:'apw',text:T.pw}),pw,reg?el('p',{class:'ah',text:T.min}):null,er,go]);
     f.addEventListener('submit',function(e){
@@ -45,7 +46,7 @@
           if(/EMAIL_NOT_FOUND/.test(x)){er.className='ax good';er.textContent=T.sent.replace('{}',em.value.trim())}else er.textContent=msg(x)});
       }})]);
     b.append(el('h2',{text:reg?T.create:T.sin}),el('p',{class:'ai',text:T.intro}),f,links);
-    b.append(el('p',{class:'ah'},[el('a',{href:C.sp,text:C.spt})]));
+    b.append(el('p',{class:'ah'},[el('a',{href:C.sp,text:C.spt})]));if(RULES)b.append(el('p',{class:'ah'},[el('a',{href:RULES[0],text:RULES[1]})]));
     if(reg){var s=T.agree.split('{}'),g=el('p',{class:'ah'});g.append(s[0],el('a',{href:C.priv,text:T.pp}),s[1]);b.append(g)}
   }
   function open(){
