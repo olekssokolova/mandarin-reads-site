@@ -15,8 +15,10 @@
     },function(e){if(/TOKEN_EXPIRED|USER_DISABLED|USER_NOT_FOUND|INVALID_REFRESH/.test(e))out();throw e});
   }
   function gate(p){return token().then(function(t){return fetch(GATE+p,{headers:{authorization:'Bearer '+t}})}).then(function(r){if(!r.ok)throw r.status;return r.json()})}
-  function check(){prem=null;return gate('/me/'+C.ed).then(function(j){prem=j.premium},function(){prem='?'}).then(function(){paint();if(prem===true&&window.READER)window.READER.unlock({gate:gate,uid:me.uid,more:T.more,load:T.load})})}
-  function out(){me=idt=null;prem=null;save(null);var h=/#s=/.test(location.hash);paint();if(h)location.href=location.pathname;else if(D.querySelector('.px'))location.reload()}
+  function check(){prem=null;return gate('/me/'+C.ed).then(function(j){prem=j.premium},function(){prem='?'}).then(function(){paint();if(prem===true)lessons();if(prem===true&&window.READER)window.READER.unlock({gate:gate,uid:me.uid,more:T.more,load:T.load})})}
+  /* paid audio lessons: the app's content gate checks the subscription again for every request */
+  function lessons(){D.querySelectorAll('.lk').forEach(function(b){b.replaceWith(el('audio',{controls:'',preload:'none',src:b.dataset.lk+'&uid='+encodeURIComponent(me.uid),'aria-label':b.dataset.t}))})}
+  function out(){me=idt=null;prem=null;save(null);var h=/#s=/.test(location.hash);paint();if(h)location.href=location.pathname;else if(D.querySelector('.px,audio[src*="&uid="]'))location.reload()}
   function paint(){
     B.lastChild.textContent=me?T.acc:T.sin;B.classList.toggle('in',!!me);
     if(dlg&&dlg.open)body();
@@ -56,5 +58,6 @@
     if(me&&(prem==='?'||prem===false))check();
   }
   B.addEventListener('click',open);
+  D.querySelectorAll('.lk button').forEach(function(b){b.addEventListener('click',open)});
   me=load();paint();if(me)check();
 })();
